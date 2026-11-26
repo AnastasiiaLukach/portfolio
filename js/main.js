@@ -6,7 +6,7 @@
 
   /* ---------- texts used by interactions (edit here) ---------- */
   const TEXT = {
-    mascot: ['Hi there! 👋', 'Nice here, right?', 'That tickles!', 'Check the work ↓', 'I live here 🌱'],
+    mascot: ['Hi there! 👋', 'Nice to meet you!', 'That tickles!', 'Check out my work ↓', 'Let\'s build something?'],
     facts: [
       'I can spend hours aligning a pixel grid.',
       'My favorite shortcut is ⌘ + Z (not only in Figma).',
@@ -57,62 +57,19 @@
     el.addEventListener('pointercancel', end);
   });
 
-  /* ---------- mascot ---------- */
-  const mascotWrap = $('.s-mascot');
-  const svg = $('.mascot');
-  const eyes = $$('.m-eye', svg);
-  const speech = $('.speech', mascotWrap);
-  let speechTimer;
-
-  if (!reduceMotion) {
-    window.addEventListener('pointermove', (e) => {
-      const r = svg.getBoundingClientRect();
-      const scale = r.width / 160;
-      eyes.forEach((eye) => {
-        const cx = r.left + eye.dataset.cx * scale;
-        const cy = r.top + eye.dataset.cy * scale;
-        const ang = Math.atan2(e.clientY - cy, e.clientX - cx);
-        const dist = Math.min(6, Math.hypot(e.clientX - cx, e.clientY - cy) / 30);
-        $('.m-pupil', eye).style.transform = `translate(${Math.cos(ang) * dist}px, ${Math.sin(ang) * dist}px)`;
-      });
-    }, { passive: true });
-  }
-
-  let phrase = 0;
-  mascotWrap.addEventListener('click', () => {
-    if (mascotWrap.dataset.moved) return;
-    const phrases = TEXT.mascot;
-    speech.textContent = phrases[phrase++ % phrases.length];
+  /* ---------- portrait sticker: click to say hi ---------- */
+  const me = $('.s-me');
+  const speech = $('.speech', me);
+  let speechTimer, phrase = 0;
+  me.addEventListener('click', () => {
+    if (me.dataset.moved) return;
+    speech.textContent = TEXT.mascot[phrase++ % TEXT.mascot.length];
     speech.classList.add('show');
-    mascotWrap.classList.remove('bounce'); void mascotWrap.offsetWidth; mascotWrap.classList.add('bounce');
+    me.classList.remove('bounce'); void me.offsetWidth; me.classList.add('bounce');
     clearTimeout(speechTimer);
     speechTimer = setTimeout(() => speech.classList.remove('show'), 2200);
   });
-  // say hi once on load
-  setTimeout(() => mascotWrap.click(), 1400);
-
-  /* ---------- hero stickers ---------- */
-  // component card: the switch turns the card itself dark
-  const demoSwitch = $('#demoSwitch');
-  demoSwitch.addEventListener('click', () => {
-    const on = demoSwitch.getAttribute('aria-pressed') !== 'true';
-    demoSwitch.setAttribute('aria-pressed', on);
-    demoSwitch.closest('.s-component').classList.toggle('is-dark', on);
-  });
-
-  // color tokens: hover shows the hex, click copies it
-  const hexLabel = $('.swatch-hex');
-  $$('.swatch').forEach((sw) => {
-    sw.addEventListener('mouseenter', () => { hexLabel.textContent = sw.dataset.hex; });
-    sw.addEventListener('click', async () => {
-      hexLabel.textContent = sw.dataset.hex;
-      try { await navigator.clipboard.writeText(sw.dataset.hex); showToast(`Copied ${sw.dataset.hex}`); } catch (e) {}
-    });
-  });
-
-  // light bulb: click to switch the idea on
-  const bulb = $('.s-bulb');
-  bulb.addEventListener('click', () => { if (!bulb.dataset.moved) bulb.classList.toggle('is-on'); });
+  setTimeout(() => me.click(), 1400); // say hi once on load
 
   /* ---------- magnetic buttons ---------- */
   if (finePointer && !reduceMotion) {

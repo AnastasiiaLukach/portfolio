@@ -50,91 +50,25 @@
           </div>
         </div>
 
-        <!-- draggable stickers -->
-        <div class="sticker s-note" data-drag style="--r:-6deg">
-          <span class="tape" aria-hidden="true"></span>
-          <p class="note-title">Today:</p>
-          <label class="check"><input type="checkbox" checked><span></span><em>research</em></label>
-          <label class="check"><input type="checkbox" checked><span></span><em>wireframes</em></label>
-          <label class="check"><input type="checkbox"><span></span><em>prototype</em></label>
-          <label class="check"><input type="checkbox"><span></span><em>more coffee ☕</em></label>
-        </div>
-
-        <div class="sticker s-mascot" data-drag style="--r:5deg">
+        <!-- portrait sticker -->
+        <div class="sticker s-me" data-drag style="--r:-6deg">
           <div class="speech" aria-live="polite"></div>
-          <svg class="mascot" viewBox="0 0 160 160" aria-label="Mascot">
-            <path class="m-body" d="M80 20c32 0 60 20 62 52 2 32-16 62-50 70-32 8-68-4-78-36C4 74 22 38 48 26c10-4 20-6 32-6z"/>
-            <path class="m-sprout" d="M80 21c-2-10 2-18 10-22"/>
-            <ellipse class="m-leaf" cx="96" cy="2" rx="9" ry="5" transform="rotate(-25 96 2)"/>
-            <g class="m-eye" data-cx="60" data-cy="76">
-              <circle cx="60" cy="76" r="13" class="m-white"/>
-              <circle cx="60" cy="76" r="6" class="m-pupil"/>
-            </g>
-            <g class="m-eye" data-cx="102" data-cy="76">
-              <circle cx="102" cy="76" r="13" class="m-white"/>
-              <circle cx="102" cy="76" r="6" class="m-pupil"/>
-            </g>
-            <circle cx="44" cy="100" r="8" class="m-cheek"/>
-            <circle cx="118" cy="100" r="8" class="m-cheek"/>
-            <path class="m-mouth" d="M70 104q11 12 22 0"/>
-          </svg>
+          <img src="assets/me-sticker.webp" alt="Illustrated portrait of Anastasiia" width="900" height="672" draggable="false">
         </div>
 
-        <!-- type specimen -->
-        <div class="sticker s-type" data-drag style="--r:-5deg">
-          <span class="type-aa">Aa</span>
-          <span class="type-meta"><b>Inter</b><small>Semibold · 64</small></span>
+        <!-- toolkit -->
+        <div class="toolkit">
+          <ul class="tool-stack" aria-label="Tools I use">
+            <li style="--i:0"><img src="assets/tools/figma.svg" alt="Figma" width="56" height="56"><span class="tip">Figma</span></li>
+            <li style="--i:1"><img src="assets/tools/illustrator.svg" alt="Illustrator" width="56" height="56"><span class="tip">Illustrator</span></li>
+            <li style="--i:2"><img src="assets/tools/photoshop.svg" alt="Photoshop" width="56" height="56"><span class="tip">Photoshop</span></li>
+            <li style="--i:3"><img src="assets/tools/maya.svg" alt="Maya" width="56" height="56"><span class="tip">Maya</span></li>
+            <li style="--i:4"><img src="assets/tools/blender.svg" alt="Blender" width="56" height="56"><span class="tip">Blender</span></li>
+            <li style="--i:5"><img src="assets/tools/claude.svg" alt="Claude" width="56" height="56"><span class="tip">Claude</span></li>
+            <li style="--i:6"><img src="assets/tools/mobbin.svg" alt="Mobbin" width="56" height="56"><span class="tip">Mobbin</span></li>
+          </ul>
+          <span class="toolkit-label">my toolkit</span>
         </div>
-
-        <!-- user flow -->
-        <div class="sticker s-flow" data-drag style="--r:3deg">
-          <span class="sticker-label">user flow</span>
-          <div class="flow">
-            <span class="node">Landing</span>
-            <svg class="flow-arrow" viewBox="0 0 34 12" aria-hidden="true"><path d="M1 6h29m-5-4 5 4-5 4"/></svg>
-            <span class="node node-accent">Sign up</span>
-            <svg class="flow-arrow" viewBox="0 0 34 12" aria-hidden="true"><path d="M1 6h29m-5-4 5 4-5 4"/></svg>
-            <span class="node node-done">Done ✓</span>
-          </div>
-        </div>
-
-        <!-- UI component -->
-        <div class="sticker s-component" data-drag style="--r:-4deg">
-          <span class="sticker-label">component</span>
-          <div class="comp-row">
-            <span>Dark mode</span>
-            <button type="button" class="switch" id="demoSwitch" aria-pressed="false" aria-label="Toggle dark mode on this card"><span></span></button>
-          </div>
-          <span class="comp-btn">Primary button</span>
-        </div>
-
-        <!-- color tokens -->
-        <div class="sticker s-swatch" data-drag style="--r:6deg">
-          <span class="sticker-label">color tokens</span>
-          <div class="swatches">
-            <button type="button" class="swatch" data-hex="#4F46E5" style="--c:#4F46E5" aria-label="Copy #4F46E5"></button>
-            <button type="button" class="swatch" data-hex="#141416" style="--c:#141416" aria-label="Copy #141416"></button>
-            <button type="button" class="swatch" data-hex="#DADAE0" style="--c:#DADAE0" aria-label="Copy #DADAE0"></button>
-          </div>
-          <code class="swatch-hex">#4F46E5</code>
-        </div>
-
-        <!-- die-cut doodles -->
-        <svg class="sticker s-bulb doodle" data-drag style="--r:-8deg" viewBox="0 0 60 76" aria-hidden="true">
-          <path class="bulb-glass" d="M30 6C17 6 8 16 8 28c0 9 5 14 9 19 3 3 4 6 4 10h18c0-4 1-7 4-10 4-5 9-10 9-19C52 16 43 6 30 6z"/>
-          <path d="M22 64h16M24 71h12M26 40l4 6 4-6"/>
-        </svg>
-
-        <svg class="sticker s-pencil doodle" data-drag style="--r:12deg" viewBox="0 0 80 80" aria-hidden="true">
-          <path class="pencil-body" d="M58 8l14 14-40 40-18 4 4-18z"/>
-          <path d="M50 16l14 14M18 48l14 14"/>
-          <path class="pencil-tip" d="M14 66l4-18 14 14z"/>
-        </svg>
-
-        <p class="drag-hint">
-          <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M56 6C40 4 20 10 10 30m0 0 2-11m-2 11 10-4"/></svg>
-          <span>psst… you can drag the stickers</span>
-        </p>
       </div>
     </section>
 
