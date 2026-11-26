@@ -4,24 +4,18 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-  /* ---------- i18n ---------- */
-  const dict = window.I18N;
-  let lang = 'uk';
-  try { lang = localStorage.getItem('lang') || (navigator.language.startsWith('uk') ? 'uk' : 'uk'); } catch (e) {}
-  const t = (key) => (dict[lang] && dict[lang][key]) ?? dict.uk[key] ?? key;
-
-  function applyLang(next) {
-    lang = dict[next] ? next : 'uk';
-    document.documentElement.lang = lang;
-    document.title = t('meta.title');
-    $$('[data-i18n]').forEach((el) => { el.innerHTML = t(el.dataset.i18n); });
-    $$('[data-tip-key]').forEach((el) => { $('.tip', el).textContent = t(el.dataset.tipKey); });
-    $$('.lang-switch button').forEach((b) => b.classList.toggle('is-active', b.dataset.lang === lang));
-    $('.lang-switch').dataset.active = lang;
-    try { localStorage.setItem('lang', lang); } catch (e) {}
-    moveTabIndicator();
-  }
-  $$('.lang-switch button').forEach((b) => b.addEventListener('click', () => applyLang(b.dataset.lang)));
+  /* ---------- texts used by interactions (edit here) ---------- */
+  const TEXT = {
+    mascot: ['Hi there! 👋', 'Nice here, right?', 'That tickles!', 'Check the work ↓', 'I live here 🌱'],
+    facts: [
+      'I can spend hours aligning a pixel grid.',
+      'My favorite shortcut is ⌘ + Z (not only in Figma).',
+      'I collect screenshots of beautiful interfaces.',
+      'My best ideas come during long walks.',
+      'We will replace these with your real facts.'
+    ],
+    copied: 'Email copied ✓'
+  };
 
   /* ---------- reveal on scroll ---------- */
   const io = new IntersectionObserver((entries) => {
@@ -87,7 +81,7 @@
   let phrase = 0;
   mascotWrap.addEventListener('click', () => {
     if (mascotWrap.dataset.moved) return;
-    const phrases = t('mascot');
+    const phrases = TEXT.mascot;
     speech.textContent = phrases[phrase++ % phrases.length];
     speech.classList.add('show');
     mascotWrap.classList.remove('bounce'); void mascotWrap.offsetWidth; mascotWrap.classList.add('bounce');
@@ -128,9 +122,9 @@
       bubble.style.setProperty('--y', `${e.clientY}px`);
     }, { passive: true });
 
-    $$('[data-cursor-key]').forEach((card) => {
+    $$('[data-cursor]').forEach((card) => {
       const cover = $('.project-cover', card);
-      card.addEventListener('pointerenter', () => { bubble.textContent = t(card.dataset.cursorKey); bubble.classList.add('show'); });
+      card.addEventListener('pointerenter', () => { bubble.textContent = card.dataset.cursor; bubble.classList.add('show'); });
       card.addEventListener('pointerleave', () => {
         bubble.classList.remove('show');
         cover.style.setProperty('--rx', '0deg'); cover.style.setProperty('--ry', '0deg');
@@ -168,7 +162,7 @@
   const factText = $('#factText');
   let lastFact = -1;
   $('#factBtn').addEventListener('click', () => {
-    const facts = t('facts');
+    const facts = TEXT.facts;
     let i; do { i = Math.floor(Math.random() * facts.length); } while (i === lastFact && facts.length > 1);
     lastFact = i;
     factText.classList.remove('show');
@@ -186,14 +180,14 @@
   }
   $('#copyEmail').addEventListener('click', async (e) => {
     const email = e.currentTarget.dataset.email;
-    try { await navigator.clipboard.writeText(email); showToast(t('contact.copied')); }
+    try { await navigator.clipboard.writeText(email); showToast(TEXT.copied); }
     catch (err) { window.location.href = `mailto:${email}`; }
   });
 
   /* ---------- clock ---------- */
   const clock = $('#clock');
   const tick = () => {
-    clock.textContent = new Intl.DateTimeFormat('uk-UA', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Kyiv' }).format(new Date());
+    clock.textContent = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Kyiv' }).format(new Date());
   };
   tick(); setInterval(tick, 15000);
   $('#year').textContent = new Date().getFullYear();
@@ -216,5 +210,5 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  applyLang(lang);
+  moveTabIndicator();
 })();
