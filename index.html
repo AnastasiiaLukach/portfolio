@@ -10,7 +10,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='20' fill='%23C9B8FF'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%231A1917'>AL</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Shantell+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -18,9 +18,8 @@
   <!-- ============ TOP BAR ============ -->
   <header class="topbar">
     <a href="#home" class="logo" aria-label="Anastasiia Lukach">
-      <span class="logo-name">anastasiia</span>
-      <span class="logo-sub">lukach</span>
-      <svg class="logo-scribble" viewBox="0 0 120 14" aria-hidden="true"><path d="M2 9c18-6 34 4 52-1s34-5 64 1" /></svg>
+      <span class="logo-mark" aria-hidden="true">AL</span>
+      <span class="logo-text">Anastasiia Lukach<small>UI/UX Designer</small></span>
     </a>
 
     <div class="topbar-actions">
@@ -81,35 +80,55 @@
           </svg>
         </div>
 
-        <div class="sticker s-chip s-figma" data-drag style="--r:-8deg">
-          <span class="dots"><i></i><i></i><i></i><i></i></span> Figma
+        <!-- type specimen -->
+        <div class="sticker s-type" data-drag style="--r:-5deg">
+          <span class="type-aa">Aa</span>
+          <span class="type-meta"><b>Inter</b><small>Semibold · 64</small></span>
         </div>
 
-        <div class="sticker s-chip s-research" data-drag style="--r:6deg">
-          <span>Research</span>
+        <!-- user flow -->
+        <div class="sticker s-flow" data-drag style="--r:3deg">
+          <span class="sticker-label">user flow</span>
+          <div class="flow">
+            <span class="node">Landing</span>
+            <svg class="flow-arrow" viewBox="0 0 34 12" aria-hidden="true"><path d="M1 6h29m-5-4 5 4-5 4"/></svg>
+            <span class="node node-accent">Sign up</span>
+            <svg class="flow-arrow" viewBox="0 0 34 12" aria-hidden="true"><path d="M1 6h29m-5-4 5 4-5 4"/></svg>
+            <span class="node node-done">Done ✓</span>
+          </div>
         </div>
 
-        <div class="sticker s-reactions" data-drag style="--r:-3deg">
-          <button type="button" class="react" data-count="12">♥ <b>12</b></button>
-          <button type="button" class="react" data-count="7">✦ <b>7</b></button>
-          <button type="button" class="react" data-count="3">☺ <b>3</b></button>
+        <!-- UI component -->
+        <div class="sticker s-component" data-drag style="--r:-4deg">
+          <span class="sticker-label">component</span>
+          <div class="comp-row">
+            <span>Dark mode</span>
+            <button type="button" class="switch" id="demoSwitch" aria-pressed="false" aria-label="Toggle dark mode on this card"><span></span></button>
+          </div>
+          <span class="comp-btn">Primary button</span>
         </div>
 
-        <svg class="sticker s-star doodle" data-drag style="--r:0deg" viewBox="0 0 60 60" aria-hidden="true">
-          <path d="M30 6c2 10 6 18 22 22-14 4-20 10-22 24-3-14-9-20-24-24 14-4 21-12 24-22z"/>
+        <!-- color tokens -->
+        <div class="sticker s-swatch" data-drag style="--r:6deg">
+          <span class="sticker-label">color tokens</span>
+          <div class="swatches">
+            <button type="button" class="swatch" data-hex="#4F46E5" style="--c:#4F46E5" aria-label="Copy #4F46E5"></button>
+            <button type="button" class="swatch" data-hex="#141416" style="--c:#141416" aria-label="Copy #141416"></button>
+            <button type="button" class="swatch" data-hex="#DADAE0" style="--c:#DADAE0" aria-label="Copy #DADAE0"></button>
+          </div>
+          <code class="swatch-hex">#4F46E5</code>
+        </div>
+
+        <!-- die-cut doodles -->
+        <svg class="sticker s-bulb doodle" data-drag style="--r:-8deg" viewBox="0 0 60 76" aria-hidden="true">
+          <path class="bulb-glass" d="M30 6C17 6 8 16 8 28c0 9 5 14 9 19 3 3 4 6 4 10h18c0-4 1-7 4-10 4-5 9-10 9-19C52 16 43 6 30 6z"/>
+          <path d="M22 64h16M24 71h12M26 40l4 6 4-6"/>
         </svg>
 
-        <svg class="sticker s-sun doodle" data-drag style="--r:0deg" viewBox="0 0 80 80" aria-hidden="true">
-          <circle cx="40" cy="40" r="14"/>
-          <path d="M40 8v10M40 62v10M8 40h10M62 40h10M17 17l7 7M56 56l7 7M63 17l-7 7M24 56l-7 7"/>
-        </svg>
-
-        <svg class="sticker s-squiggle doodle" data-drag style="--r:0deg" viewBox="0 0 120 40" aria-hidden="true">
-          <path d="M4 26c10-18 20-18 26 0s16 18 24 0 18-18 26 0 16 16 34-6"/>
-        </svg>
-
-        <svg class="sticker s-heart doodle" data-drag style="--r:-10deg" viewBox="0 0 60 54" aria-hidden="true">
-          <path d="M30 48C14 37 5 28 5 17A12 12 0 0 1 30 12a12 12 0 0 1 25 5c0 11-9 20-25 31z"/>
+        <svg class="sticker s-pencil doodle" data-drag style="--r:12deg" viewBox="0 0 80 80" aria-hidden="true">
+          <path class="pencil-body" d="M58 8l14 14-40 40-18 4 4-18z"/>
+          <path d="M50 16l14 14M18 48l14 14"/>
+          <path class="pencil-tip" d="M14 66l4-18 14 14z"/>
         </svg>
 
         <p class="drag-hint">

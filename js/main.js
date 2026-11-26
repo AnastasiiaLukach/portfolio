@@ -91,15 +91,28 @@
   // say hi once on load
   setTimeout(() => mascotWrap.click(), 1400);
 
-  /* ---------- reactions ---------- */
-  $$('.react').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const on = btn.classList.toggle('is-on');
-      const n = +btn.dataset.count + (on ? 1 : 0);
-      $('b', btn).textContent = n;
-      btn.classList.remove('pop'); void btn.offsetWidth; btn.classList.add('pop');
+  /* ---------- hero stickers ---------- */
+  // component card: the switch turns the card itself dark
+  const demoSwitch = $('#demoSwitch');
+  demoSwitch.addEventListener('click', () => {
+    const on = demoSwitch.getAttribute('aria-pressed') !== 'true';
+    demoSwitch.setAttribute('aria-pressed', on);
+    demoSwitch.closest('.s-component').classList.toggle('is-dark', on);
+  });
+
+  // color tokens: hover shows the hex, click copies it
+  const hexLabel = $('.swatch-hex');
+  $$('.swatch').forEach((sw) => {
+    sw.addEventListener('mouseenter', () => { hexLabel.textContent = sw.dataset.hex; });
+    sw.addEventListener('click', async () => {
+      hexLabel.textContent = sw.dataset.hex;
+      try { await navigator.clipboard.writeText(sw.dataset.hex); showToast(`Copied ${sw.dataset.hex}`); } catch (e) {}
     });
   });
+
+  // light bulb: click to switch the idea on
+  const bulb = $('.s-bulb');
+  bulb.addEventListener('click', () => { if (!bulb.dataset.moved) bulb.classList.toggle('is-on'); });
 
   /* ---------- magnetic buttons ---------- */
   if (finePointer && !reduceMotion) {
