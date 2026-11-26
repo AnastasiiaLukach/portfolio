@@ -126,11 +126,10 @@ h1, h2, h3, h4, p { margin: 0; }
 /* ---------- hero ---------- */
 .hero {
   position: relative;
-  min-height: 100svh;
   display: grid; place-items: center;
-  padding: 110px var(--gutter) 120px;
+  padding: 150px var(--gutter) 190px; /* bottom room for the portrait that hangs below the text */
 }
-.hero-stage { position: relative; width: 100%; max-width: 1240px; min-height: 620px; display: grid; place-items: center; }
+.hero-stage { position: relative; width: 100%; max-width: 1240px; display: grid; place-items: center; }
 
 .hero-content { position: relative; z-index: 2; max-width: 600px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 24px; }
 
