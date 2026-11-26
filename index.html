@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Анастасія Лукач — UI/UX дизайнерка</title>
+  <meta name="description" content="Портфоліо Анастасії Лукач, UI/UX дизайнерки.">
+  <meta property="og:title" content="Анастасія Лукач — UI/UX дизайнерка">
+  <meta property="og:description" content="Портфоліо: обрані проєкти, досвід і контакти.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='20' fill='%23C9B8FF'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='%231A1917'>AL</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ TOP BAR ============ -->
+  <header class="topbar">
+    <a href="#home" class="logo" aria-label="Anastasiia Lukach">
+      <span class="logo-name">anastasiia</span>
+      <span class="logo-sub">lukach</span>
+      <svg class="logo-scribble" viewBox="0 0 120 14" aria-hidden="true"><path d="M2 9c18-6 34 4 52-1s34-5 64 1" /></svg>
+    </a>
+
+    <div class="topbar-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="uk" class="is-active">UA</button>
+        <button type="button" data-lang="en">EN</button>
+        <span class="lang-knob" aria-hidden="true"></span>
+      </div>
+      <a href="#about" class="btn btn-ghost btn-sm hide-sm" data-i18n="nav.resume">Резюме</a>
+      <a href="#contact" class="btn btn-dark btn-sm magnetic" data-i18n="nav.talk">Поговорімо</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-stage">
+
+        <div class="hero-content">
+          <span class="status-pill reveal">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.status">Відкрита до нових проєктів</span>
+          </span>
+
+          <h1 class="hero-title reveal" data-i18n="hero.title">
+            Проєктую інтерфейси, якими <span class="hl">приємно</span> користуватись
+          </h1>
+
+          <p class="hero-sub reveal" data-i18n="hero.sub">
+            UI/UX дизайнерка, яка поєднує дослідження, логіку й трохи гри, щоб продукти були зрозумілими та теплими.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#work" class="btn btn-dark magnetic" data-i18n="hero.cta1">Дивитись роботи</a>
+            <a href="#contact" class="btn btn-ghost magnetic" data-i18n="hero.cta2">Написати мені</a>
+          </div>
+        </div>
+
+        <!-- draggable stickers -->
+        <div class="sticker s-note" data-drag style="--r:-6deg">
+          <span class="tape" aria-hidden="true"></span>
+          <p class="note-title" data-i18n="note.title">Сьогодні:</p>
+          <label class="check"><input type="checkbox" checked><span></span><em data-i18n="note.t1">дослідження</em></label>
+          <label class="check"><input type="checkbox" checked><span></span><em data-i18n="note.t2">вайрфрейми</em></label>
+          <label class="check"><input type="checkbox"><span></span><em data-i18n="note.t3">прототип</em></label>
+          <label class="check"><input type="checkbox"><span></span><em data-i18n="note.t4">ще кава ☕</em></label>
+        </div>
+
+        <div class="sticker s-mascot" data-drag style="--r:5deg">
+          <div class="speech" aria-live="polite"></div>
+          <svg class="mascot" viewBox="0 0 160 160" aria-label="Маскот">
+            <path class="m-body" d="M80 20c32 0 60 20 62 52 2 32-16 62-50 70-32 8-68-4-78-36C4 74 22 38 48 26c10-4 20-6 32-6z"/>
+            <path class="m-sprout" d="M80 21c-2-10 2-18 10-22"/>
+            <ellipse class="m-leaf" cx="96" cy="2" rx="9" ry="5" transform="rotate(-25 96 2)"/>
+            <g class="m-eye" data-cx="60" data-cy="76">
+              <circle cx="60" cy="76" r="13" class="m-white"/>
+              <circle cx="60" cy="76" r="6" class="m-pupil"/>
+            </g>
+            <g class="m-eye" data-cx="102" data-cy="76">
+              <circle cx="102" cy="76" r="13" class="m-white"/>
+              <circle cx="102" cy="76" r="6" class="m-pupil"/>
+            </g>
+            <circle cx="44" cy="100" r="8" class="m-cheek"/>
+            <circle cx="118" cy="100" r="8" class="m-cheek"/>
+            <path class="m-mouth" d="M70 104q11 12 22 0"/>
+          </svg>
+        </div>
+
+        <div class="sticker s-chip s-figma" data-drag style="--r:-8deg">
+          <span class="dots"><i></i><i></i><i></i><i></i></span> Figma
+        </div>
+
+        <div class="sticker s-chip s-research" data-drag style="--r:6deg">
+          🔍 <span data-i18n="chip.research">Дослідження</span>
+        </div>
+
+        <div class="sticker s-reactions" data-drag style="--r:-3deg">
+          <button type="button" class="react" data-count="12">💜 <b>12</b></button>
+          <button type="button" class="react" data-count="7">✨ <b>7</b></button>
+          <button type="button" class="react" data-count="3">🙌 <b>3</b></button>
+        </div>
+
+        <svg class="sticker s-star doodle" data-drag style="--r:0deg" viewBox="0 0 60 60" aria-hidden="true">
+          <path d="M30 6c2 10 6 18 22 22-14 4-20 10-22 24-3-14-9-20-24-24 14-4 21-12 24-22z"/>
+        </svg>
+
+        <svg class="sticker s-sun doodle" data-drag style="--r:0deg" viewBox="0 0 80 80" aria-hidden="true">
+          <circle cx="40" cy="40" r="14"/>
+          <path d="M40 8v10M40 62v10M8 40h10M62 40h10M17 17l7 7M56 56l7 7M63 17l-7 7M24 56l-7 7"/>
+        </svg>
+
+        <svg class="sticker s-squiggle doodle" data-drag style="--r:0deg" viewBox="0 0 120 40" aria-hidden="true">
+          <path d="M4 26c10-18 20-18 26 0s16 18 24 0 18-18 26 0 16 16 34-6"/>
+        </svg>
+
+        <p class="drag-hint">
+          <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M56 6C40 4 20 10 10 30m0 0 2-11m-2 11 10-4"/></svg>
+          <span data-i18n="hero.hint">псс… стікери можна тягати</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>UX Research</span><i>✦</i><span>Wireframing</span><i>✦</i><span>Prototyping</span><i>✦</i><span>Design Systems</span><i>✦</i><span>Usability Testing</span><i>✦</i><span>UI Design</span><i>✦</i>
+        <span>UX Research</span><i>✦</i><span>Wireframing</span><i>✦</i><span>Prototyping</span><i>✦</i><span>Design Systems</span><i>✦</i><span>Usability Testing</span><i>✦</i><span>UI Design</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <span class="kicker"><span class="kicker-num">01</span> <span data-i18n="work.kicker">Обрані роботи</span></span>
+        <h2 data-i18n="work.title">Проєкти, якими я пишаюсь</h2>
+        <p data-i18n="work.sub">Кілька кейсів, де дослідження перетворилось на зрозумілий і красивий інтерфейс.</p>
+      </div>
+
+      <div class="bento">
+        <a href="#" class="project p-a reveal" data-cursor-key="cursor.open">
+          <div class="project-cover c-lilac">
+            <div class="mock mock-phone m1"><i class="ui-bar"></i><i class="ui-block"></i><i class="ui-line"></i><i class="ui-line short"></i><i class="ui-row"><b></b><b></b><b></b></i></div>
+            <div class="mock mock-phone m2"><i class="ui-circle"></i><i class="ui-line"></i><i class="ui-line short"></i><i class="ui-btn"></i></div>
+            <div class="mock mock-card m3"><i class="ui-line"></i><i class="ui-line short"></i></div>
+          </div>
+          <div class="project-meta">
+            <div>
+              <h3>Bloom</h3>
+              <p data-i18n="p1.desc">Мобільний застосунок для звичок</p>
+            </div>
+            <span class="pill">2026</span>
+          </div>
+        </a>
+
+        <a href="#" class="project p-b reveal" data-cursor-key="cursor.open">
+          <div class="project-cover c-lime">
+            <div class="mock mock-card big m1"><i class="ui-bar"></i><i class="ui-chart"><b></b><b></b><b></b><b></b><b></b></i></div>
+            <div class="mock mock-card m2"><i class="ui-circle"></i><i class="ui-line"></i></div>
+          </div>
+          <div class="project-meta">
+            <div>
+              <h3>Pulse</h3>
+              <p data-i18n="p2.desc">Дашборд для фінтех-стартапу</p>
+            </div>
+            <span class="pill">2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="project p-c reveal" data-cursor-key="cursor.open">
+          <div class="project-cover c-peach">
+            <div class="mock mock-tiles">
+              <i style="--c:var(--lilac)"></i><i style="--c:var(--butter)"></i><i style="--c:var(--sky)"></i>
+              <i style="--c:var(--lime)"></i><i style="--c:#fff"></i><i style="--c:var(--ink)"></i>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div>
+              <h3>Atlas</h3>
+              <p data-i18n="p3.desc">Дизайн-система для SaaS</p>
+            </div>
+            <span class="pill">2025</span>
+          </div>
+        </a>
+
+        <a href="#" class="project p-d reveal" data-cursor-key="cursor.open">
+          <div class="project-cover c-sky">
+            <div class="mock mock-browser m1"><i class="ui-dots"><b></b><b></b><b></b></i><i class="ui-block"></i><i class="ui-row"><b></b><b></b><b></b></i></div>
+            <div class="mock mock-phone m2"><i class="ui-block"></i><i class="ui-line"></i><i class="ui-btn"></i></div>
+          </div>
+          <div class="project-meta">
+            <div>
+              <h3>Nook</h3>
+              <p data-i18n="p4.desc">Сервіс бронювання коворкінгів</p>
+            </div>
+            <span class="pill" data-i18n="soon">Скоро</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="kicker"><span class="kicker-num">02</span> <span data-i18n="about.kicker">Про мене</span></span>
+        <h2 data-i18n="about.title">Людина за пікселями</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="photo-board reveal">
+          <svg class="board-path" viewBox="0 0 400 300" aria-hidden="true"><path d="M70 230C120 300 210 280 230 200S330 60 360 90"/></svg>
+          <figure class="polaroid" data-drag style="--r:-7deg; left:4%; top:12%">
+            <span class="tape"></span>
+            <div class="photo ph-1">🙂</div>
+            <figcaption data-i18n="about.ph1">це я</figcaption>
+          </figure>
+          <figure class="polaroid" data-drag style="--r:5deg; left:36%; top:2%">
+            <span class="tape"></span>
+            <div class="photo ph-2">🖥️</div>
+            <figcaption data-i18n="about.ph2">мій робочий стіл</figcaption>
+          </figure>
+          <figure class="polaroid" data-drag style="--r:-3deg; left:62%; top:34%">
+            <span class="tape"></span>
+            <div class="photo ph-3">🌻</div>
+            <figcaption data-i18n="about.ph3">натхнення</figcaption>
+          </figure>
+        </div>
+
+        <div class="about-text reveal">
+          <p class="lead" data-i18n="about.lead">Привіт! Я Анастасія — UI/UX дизайнерка, яка любить розплутувати складні задачі й робити їх простими.</p>
+          <p data-i18n="about.p">Тут буде кілька речень про твій шлях у дизайні, підхід до роботи та що тебе надихає. Цей текст ми замінимо пізніше.</p>
+          <div class="fact">
+            <button type="button" class="btn btn-ghost btn-sm" id="factBtn">🎲 <span data-i18n="about.factBtn">Випадковий факт</span></button>
+            <p class="fact-text" id="factText" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- resume -->
+      <div class="resume reveal">
+        <div class="resume-head">
+          <div class="tabs" role="tablist">
+            <button role="tab" class="tab is-active" data-tab="exp" data-i18n="tab.exp">Досвід</button>
+            <button role="tab" class="tab" data-tab="edu" data-i18n="tab.edu">Освіта</button>
+            <button role="tab" class="tab" data-tab="skills" data-i18n="tab.skills">Навички</button>
+            <span class="tab-indicator" aria-hidden="true"></span>
+          </div>
+          <a href="#" class="btn btn-dark btn-sm magnetic">↓ <span data-i18n="cv">Завантажити CV</span></a>
+        </div>
+
+        <div class="tab-panel is-active" data-panel="exp">
+          <details class="toggle" open>
+            <summary><span class="tri"></span><span class="t-role">Product Designer</span><span class="t-place">Company Name</span><span class="t-date">2024 — <span data-i18n="now">зараз</span></span></summary>
+            <p data-i18n="exp.d1">Короткий опис ролі: над чим працювала, які результати, яка команда. Замінимо пізніше.</p>
+          </details>
+          <details class="toggle">
+            <summary><span class="tri"></span><span class="t-role">UI/UX Designer</span><span class="t-place">Studio Name</span><span class="t-date">2022 — 2024</span></summary>
+            <p data-i18n="exp.d2">Опис досвіду: проєкти, процеси, інструменти. Тексти-заглушки.</p>
+          </details>
+          <details class="toggle">
+            <summary><span class="tri"></span><span class="t-role">Junior Designer</span><span class="t-place">Agency Name</span><span class="t-date">2021 — 2022</span></summary>
+            <p data-i18n="exp.d3">Перший досвід у дизайні — тут можна розповісти, з чого все почалось.</p>
+          </details>
+        </div>
+
+        <div class="tab-panel" data-panel="edu">
+          <details class="toggle" open>
+            <summary><span class="tri"></span><span class="t-role" data-i18n="edu.r1">Курс UI/UX дизайну</span><span class="t-place">School Name</span><span class="t-date">2021</span></summary>
+            <p data-i18n="edu.d1">Що вивчала і який фінальний проєкт.</p>
+          </details>
+          <details class="toggle">
+            <summary><span class="tri"></span><span class="t-role" data-i18n="edu.r2">Бакалавр</span><span class="t-place">University Name</span><span class="t-date">2016 — 2020</span></summary>
+            <p data-i18n="edu.d2">Спеціальність та цікаві факти про навчання.</p>
+          </details>
+        </div>
+
+        <div class="tab-panel" data-panel="skills">
+          <div class="skill-groups">
+            <div>
+              <h4 data-i18n="sk.design">Дизайн</h4>
+              <ul class="chips">
+                <li>UX Research</li><li>User Flows</li><li>Wireframing</li><li>Prototyping</li><li>UI Design</li><li>Design Systems</li><li>Usability Testing</li>
+              </ul>
+            </div>
+            <div>
+              <h4 data-i18n="sk.tools">Інструменти</h4>
+              <ul class="chips">
+                <li>Figma</li><li>FigJam</li><li>Notion</li><li>Miro</li><li>Framer</li><li>Adobe CC</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="contact-card reveal">
+        <svg class="envelope" viewBox="0 0 120 90" aria-hidden="true">
+          <path class="env-letter" d="M22 50V12a6 6 0 0 1 6-6h64a6 6 0 0 1 6 6v38"/>
+          <path class="env-heart" d="M60 38c-8-6-14-10-14-16a6 6 0 0 1 14-4 6 6 0 0 1 14 4c0 6-6 10-14 16z"/>
+          <rect x="6" y="20" width="108" height="64" rx="12" class="env-body"/>
+          <path class="env-flap" d="M8 26l52 34 52-34"/>
+        </svg>
+        <span class="kicker"><span class="kicker-num">03</span> <span data-i18n="contact.kicker">Контакти</span></span>
+        <h2 data-i18n="contact.title">Давай створимо щось <span class="scribble">класне</span> разом</h2>
+        <p data-i18n="contact.sub">Відкрита до фрілансу, повної зайнятості та цікавих колаборацій. Пиши — відповім протягом дня.</p>
+
+        <button type="button" class="email-btn magnetic" id="copyEmail" data-email="hello@example.com">
+          <span class="email-text">hello@example.com</span>
+          <span class="email-action" data-i18n="contact.copy">копіювати</span>
+        </button>
+
+        <ul class="socials">
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Behance ↗</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Dribbble ↗</a></li>
+          <li><a href="#" target="_blank" rel="noopener">Telegram ↗</a></li>
+        </ul>
+
+        <p class="local-time"><span class="status-dot"></span> <span data-i18n="contact.city">Україна</span> · <span id="clock">--:--</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Anastasiia Lukach · <span data-i18n="footer">зроблено з ☕ і любов'ю</span></p>
+    <a href="#home" class="to-top" data-i18n="toTop">Нагору ↑</a>
+  </footer>
+
+  <!-- ============ DOCK ============ -->
+  <nav class="dock" aria-label="Navigation">
+    <a href="#home" class="dock-item is-active" data-tip-key="dock.home" aria-label="Home">
+      <svg viewBox="0 0 32 32"><path d="M6 15 16 6l10 9v10a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z" class="fill-lilac"/><path d="M13 27v-7h6v7"/></svg>
+      <span class="tip"></span>
+    </a>
+    <a href="#work" class="dock-item" data-tip-key="dock.work" aria-label="Work">
+      <svg viewBox="0 0 32 32"><path d="M4 11a3 3 0 0 1 3-3h6l3 3h9a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" class="fill-butter"/></svg>
+      <span class="tip"></span>
+    </a>
+    <a href="#about" class="dock-item" data-tip-key="dock.about" aria-label="About">
+      <svg viewBox="0 0 32 32"><circle cx="16" cy="12" r="5" class="fill-peach"/><path d="M6 27c1-6 5-9 10-9s9 3 10 9z" class="fill-peach"/></svg>
+      <span class="tip"></span>
+    </a>
+    <a href="#contact" class="dock-item" data-tip-key="dock.contact" aria-label="Contact">
+      <svg viewBox="0 0 32 32"><path d="M5 8h22a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2z" class="fill-lime"/><path d="m4 10 12 8 12-8"/></svg>
+      <span class="tip"></span>
+    </a>
+  </nav>
+
+  <div class="cursor-bubble" aria-hidden="true"></div>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
