@@ -29,7 +29,8 @@
     drop-shadow(0 8px 14px rgba(20,20,22,.10));
 
   /* type */
-  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --accent-font: "Syne", "DM Sans", sans-serif; /* виділені слова, курсивом */
   --hand: "Shantell Sans", "Comic Sans MS", cursive;
 
   /* shape */
@@ -147,13 +148,13 @@ h1, h2, h3, h4, p { margin: 0; }
   max-width: 8em;
   font-size: clamp(40px, 6.4vw, 80px);
   line-height: 1.02;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   font-weight: 600;
   text-wrap: balance;
 }
 .hl {
   position: relative; display: inline-block; padding: 0 .14em;
-  font-family: var(--hand); font-weight: 600; font-size: .92em; letter-spacing: -.02em; color: var(--accent);
+  font-family: var(--accent-font); font-style: italic; font-weight: 700; font-size: .96em; letter-spacing: -.03em; color: var(--accent);
   transform: rotate(-2deg);
 }
 .hl::before {
@@ -193,7 +194,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .speech.show { opacity: 1; transform: translate(-30%, 0) scale(1); }
 
 /* portrait sticker: sits just left of the text block, below the headline */
-.s-me { right: calc(100% - 40px); bottom: -150px; width: clamp(190px, 18vw, 250px); }
+.s-me { right: calc(100% - 25px); bottom: -120px; width: clamp(230px, 23vw, 330px); }
 .s-me img { width: 100%; height: auto; filter: drop-shadow(0 6px 10px rgba(20,20,22,.08)); pointer-events: none; }
 .s-me:hover { --r: -2deg; }
 .s-me.bounce img { animation: jump .6s var(--ease); }
@@ -388,7 +389,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .contact-card .kicker-num { background: var(--accent); }
 .contact-card h2 { font-size: clamp(36px, 5.4vw, 68px); line-height: 1.02; letter-spacing: -.045em; font-weight: 600; max-width: 820px; text-wrap: balance; }
 .contact-card > p { max-width: 520px; color: var(--ink-3); }
-.scribble { position: relative; display: inline-block; font-family: var(--hand); font-weight: 600; font-size: .92em; letter-spacing: -.02em; }
+.scribble { position: relative; display: inline-block; font-family: var(--accent-font); font-style: italic; font-weight: 700; font-size: .96em; letter-spacing: -.03em; }
 .scribble::after {
   content: ""; position: absolute; left: -2%; right: -2%; bottom: .02em; height: .22em;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M2 14C40 4 80 4 110 10s60 6 88-6' fill='none' stroke='%234F46E5' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
@@ -487,7 +488,7 @@ h1, h2, h3, h4, p { margin: 0; }
   .hero { padding-top: 110px; padding-bottom: 110px; }
   .hero-stage { min-height: auto; padding: 10px 0 40px; }
   .hero-content { gap: 18px; }
-  .s-me { position: relative; right: auto; bottom: auto; width: 170px; order: -1; }
+  .s-me { position: relative; right: auto; bottom: auto; width: 210px; order: -1; }
   .toolkit { position: relative; left: auto; top: auto; scale: 1; margin-top: 8px; }
 
   .bento { grid-template-columns: 1fr; }
