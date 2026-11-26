@@ -6,7 +6,6 @@
 
   /* ---------- texts used by interactions (edit here) ---------- */
   const TEXT = {
-    mascot: ['Hi there! 👋', 'Nice to meet you!', 'That tickles!', 'Check out my work ↓', 'Let\'s build something?'],
     facts: [
       'I can spend hours aligning a pixel grid.',
       'My favorite shortcut is ⌘ + Z (not only in Figma).',
@@ -26,50 +25,6 @@
     el.style.setProperty('--d', `${Math.min(siblings.indexOf(el), 5) * 0.08}s`);
     io.observe(el);
   });
-
-  /* ---------- draggable stickers ---------- */
-  let zTop = 10;
-  $$('[data-drag]').forEach((el) => {
-    let startX, startY, baseX = 0, baseY = 0, moved = false;
-
-    el.addEventListener('pointerdown', (e) => {
-      if (e.button !== 0 || e.target.closest('input, label, button')) return;
-      el.setPointerCapture(e.pointerId);
-      startX = e.clientX; startY = e.clientY; moved = false;
-      el.classList.add('is-dragging');
-      el.style.zIndex = ++zTop;
-    });
-    el.addEventListener('pointermove', (e) => {
-      if (!el.hasPointerCapture(e.pointerId)) return;
-      const dx = e.clientX - startX, dy = e.clientY - startY;
-      if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
-      el.style.setProperty('--dx', `${baseX + dx}px`);
-      el.style.setProperty('--dy', `${baseY + dy}px`);
-    });
-    const end = (e) => {
-      if (!el.hasPointerCapture(e.pointerId)) return;
-      el.releasePointerCapture(e.pointerId);
-      baseX += e.clientX - startX; baseY += e.clientY - startY;
-      el.classList.remove('is-dragging');
-      el.dataset.moved = moved ? '1' : '';
-    };
-    el.addEventListener('pointerup', end);
-    el.addEventListener('pointercancel', end);
-  });
-
-  /* ---------- portrait sticker: click to say hi ---------- */
-  const me = $('.s-me');
-  const speech = $('.speech', me);
-  let speechTimer, phrase = 0;
-  me.addEventListener('click', () => {
-    if (me.dataset.moved) return;
-    speech.textContent = TEXT.mascot[phrase++ % TEXT.mascot.length];
-    speech.classList.add('show');
-    me.classList.remove('bounce'); void me.offsetWidth; me.classList.add('bounce');
-    clearTimeout(speechTimer);
-    speechTimer = setTimeout(() => speech.classList.remove('show'), 2200);
-  });
-  setTimeout(() => me.click(), 1400); // say hi once on load
 
   /* ---------- magnetic buttons ---------- */
   if (finePointer && !reduceMotion) {
