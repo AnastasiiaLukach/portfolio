@@ -180,8 +180,8 @@ h1, h2, h3, h4, p { margin: 0; }
   --w: min(360px, calc((100vw - 600px) / 2 - 20px));
   position: absolute; z-index: 3;
   width: var(--w);
-  right: calc(100% - 45px);
-  bottom: calc(160px - var(--w) * 0.747);   /* keeps the top edge level with the last headline line */
+  right: calc(100% - 30px);
+  bottom: calc(160px - var(--w) * 0.796);   /* keeps the top edge level with the last headline line */
   transform: rotate(-6deg);
 }
 .s-me img { width: 100%; height: auto; filter: drop-shadow(0 6px 10px rgba(20,20,22,.08)); transition: transform .5s var(--ease); }
