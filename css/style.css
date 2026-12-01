@@ -109,19 +109,11 @@ h1, h2, h3, h4, p { margin: 0; }
   box-shadow: 0 1px 0 var(--line);
 }
 
-/* logo: bouncy hand-set name, letters straighten on hover */
-.logo { display: inline-flex; }
-.logo-name { display: flex; flex-direction: column; font-family: var(--display); font-weight: 600; font-size: 24px; line-height: 1; color: var(--accent); letter-spacing: .01em; }
-.logo-line { display: flex; }
-.logo-line-2 { padding-left: 1.1em; }
-.logo-name i {
-  font-style: normal; display: inline-block;
-  transform: translateY(var(--y)) rotate(var(--r));
-  transition: transform .45s var(--ease);
-}
-.logo:hover .logo-name i { transform: none; }
-.logo-line i:nth-child(2n) { transition-delay: .02s; }
-.logo-line i:nth-child(3n) { transition-delay: .04s; }
+/* logo: staircase name that lines up on hover */
+.logo { display: inline-flex; color: var(--accent); }
+.logo-svg { height: 44px; width: auto; overflow: visible; fill: currentColor; }
+.logo-svg path { transition: transform .5s var(--ease); }
+.logo:hover .logo-svg path, .logo:focus-visible .logo-svg path { transform: translate(calc(var(--dx) * 1px), calc(var(--dy) * 1px)); }
 
 /* header button: small playful tilt on hover */
 .btn-tilt:hover { transform: rotate(-5deg); }
