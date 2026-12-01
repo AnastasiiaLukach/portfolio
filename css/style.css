@@ -3,12 +3,6 @@
    Кольори, шрифти й радіуси — у :root. Змінюй тут.
    ========================================================= */
 
-/* Octarine — другорядний шрифт (OFL, файли в assets/fonts) */
-@font-face { font-family: "Octarine"; src: url("../assets/fonts/Octarine-Light.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap; }
-@font-face { font-family: "Octarine"; src: url("../assets/fonts/Octarine-LightOblique.woff2") format("woff2"); font-weight: 300; font-style: italic; font-display: swap; }
-@font-face { font-family: "Octarine"; src: url("../assets/fonts/Octarine-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Octarine"; src: url("../assets/fonts/Octarine-BoldOblique.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap; }
-
 :root {
   /* palette */
   --bg: #F6F6F7;          /* фон сторінки */
@@ -36,8 +30,8 @@
 
   /* type */
   --font: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --accent-font: "Octarine", "DM Sans", sans-serif; /* виділені слова */
-  --hand: "Octarine", "DM Sans", sans-serif;
+  --accent-font: "Bricolage Grotesque", "DM Sans", sans-serif; /* виділені слова, курсивом */
+  --hand: "Bricolage Grotesque", "DM Sans", sans-serif;
 
   /* shape */
   --r-sm: 12px;
@@ -206,7 +200,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .tool-pile li img { width: 56px; height: 56px; display: block; border-radius: 15px; }
 .tool-pile li:hover { transform: rotate(calc(var(--rot) * -0.6)); z-index: 10; }
 .tool-pile li:hover .tip { opacity: 1; transform: translate(-50%, 0) scale(1); }
-.toolkit-label { font-family: var(--hand); font-size: 14px; color: var(--ink-3); }
+.toolkit-label { font-family: var(--hand); font-style: italic; font-size: 14px; color: var(--ink-3); }
 
 /* ---------- marquee ---------- */
 .marquee { overflow: hidden; padding: 18px 0; margin: 0 0 40px; rotate: -1.5deg; background: var(--ink); color: var(--bg); }
@@ -314,7 +308,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .ph-1 { background: var(--accent-soft); color: var(--accent); }
 .ph-2 { background: var(--grey-1); }
 .ph-3 { background: var(--surface-2); }
-.polaroid figcaption { font-family: var(--hand); font-size: 15px; text-align: center; margin-top: 4px; }
+.polaroid figcaption { font-family: var(--hand); font-style: italic; font-size: 15px; text-align: center; margin-top: 4px; }
 
 .about-text { display: flex; flex-direction: column; gap: 18px; }
 .about-text .lead { font-size: clamp(22px, 2.4vw, 28px); line-height: 1.3; letter-spacing: -.02em; font-weight: 500; text-wrap: pretty; }
