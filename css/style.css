@@ -47,7 +47,7 @@
   --ease: cubic-bezier(.34, 1.56, .64, 1);   /* bouncy */
   --ease-out: cubic-bezier(.22, 1, .36, 1);
 
-  --container: 1120px;
+  --container: 960px;
   --gutter: clamp(16px, 4vw, 40px);
 }
 
