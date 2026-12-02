@@ -126,8 +126,9 @@ h1, h2, h3, h4, p { margin: 0; }
   position: relative;
   display: grid; place-items: center;
   /* hero + skills ribbon fill exactly the first screen */
-  min-height: calc(100svh - var(--ribbon-h, 46px));
-  padding: 90px var(--gutter) 60px;
+  min-height: 100svh;
+  padding: 90px var(--gutter) 170px; /* bottom room for the pill pile */
+  overflow: hidden;
 }
 .hero-stage { position: relative; width: 100%; max-width: calc(var(--container) - 2 * var(--gutter)); display: grid; place-items: center; }
 
@@ -213,12 +214,36 @@ h1, h2, h3, h4, p { margin: 0; }
 .tool-pile li:hover .tip { opacity: 1; transform: translate(-50%, 0) scale(1); }
 .toolkit-label { font-family: var(--hand); font-size: 14px; color: var(--ink-3); }
 
-/* ---------- marquee ---------- */
-.marquee { overflow: hidden; padding: 10px 0; margin: 0 0 40px; background: var(--ink); color: var(--bg); }
-.marquee-track { display: flex; width: max-content; gap: 28px; align-items: center; animation: marquee 32s linear infinite; font-weight: 600; font-size: 16px; letter-spacing: -.01em; }
-.marquee-track i { font-style: normal; color: var(--accent-2); }
-.marquee:hover .marquee-track { animation-play-state: paused; }
-@keyframes marquee { to { transform: translateX(-50%); } }
+/* ---------- pill pile at the bottom of the hero ---------- */
+.pill-pile { position: absolute; left: 0; right: 0; bottom: 0; height: 130px; margin: 0; padding: 0; list-style: none; overflow: hidden; pointer-events: none; }
+.pp {
+  position: absolute; left: var(--x); bottom: calc(var(--b) - 8px);
+  transform: rotate(var(--r));
+  animation: pp-drop .9s var(--ease) var(--d) both;
+  pointer-events: auto;
+}
+@keyframes pp-drop { from { transform: translateY(-260px) rotate(calc(var(--r) - 20deg)); opacity: 0; } 30% { opacity: 1; } }
+.pp-in {
+  display: inline-flex; align-items: center; gap: 10px; height: 54px; padding: 0 24px;
+  border-radius: var(--pill); white-space: nowrap;
+  font-size: 15px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+  transition: transform .4s var(--ease);
+}
+.pp-in svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.pp-icon .pp-in { width: 54px; padding: 0; justify-content: center; }
+.pp-icon .pp-in svg { width: 20px; height: 20px; }
+@media (hover: hover) { .pp-in:hover { transform: rotate(-6deg) translateY(-4px); } }
+
+@media (max-width: 1280px) and (min-width: 861px) {
+  .pp:nth-child(11) { display: none; }          /* user flows */
+  .pp:nth-child(5) { left: 62% !important; }    /* usability testing */
+  .pp:nth-child(12) { left: 63% !important; }   /* making it simple */
+}
+.c-accent .pp-in { background: var(--accent); color: #fff; }
+.c-soft   .pp-in { background: var(--accent-soft); color: var(--accent); }
+.c-mid    .pp-in { background: var(--accent-2); color: var(--ink); }
+.c-ink    .pp-in { background: var(--ink); color: #fff; }
+.c-white  .pp-in { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
 
 /* ---------- sections ---------- */
 .section { max-width: var(--container); margin: 0 auto; padding: 100px var(--gutter); }
@@ -496,7 +521,10 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (max-width: 860px) {
   body { font-size: 16px; }
   .hide-sm { display: none !important; }
-  .hero { min-height: 0; padding-top: 110px; padding-bottom: 40px; }
+  .hero { min-height: 0; padding-top: 110px; padding-bottom: 110px; }
+  .pill-pile { position: static; height: auto; overflow: visible; margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding: 0 var(--gutter); }
+  .pp { position: static; transform: rotate(calc(var(--r) * .3)); }
+  .pp-in { height: 40px; padding: 0 14px; font-size: 12px; gap: 8px; }
   .hero-stage { min-height: auto; padding: 10px 0 40px; }
   .hero-content { gap: 18px; }
   .s-me { position: relative; right: auto; bottom: auto; width: 200px; order: -1; }
