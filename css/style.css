@@ -150,7 +150,7 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (max-width: 860px) { .hero-deco { display: none; } }
 /* folder doodle (same style as the contact envelope) with a plain cursor on top */
 /* folder app-tile (same look as the toolkit tiles) with a retro cursor */
-.folder-cursor { position: absolute; z-index: 3; right: calc(100% - 40px); top: -26px; }
+.folder-cursor { position: absolute; z-index: 3; right: calc(100% - 64px); top: -26px; }
 .fc-tile {
   display: block; width: 52px; height: 52px; border-radius: 15px; overflow: hidden;
   box-shadow: 0 0 0 1px var(--grey-2), var(--shadow-md);
@@ -160,11 +160,11 @@ h1, h2, h3, h4, p { margin: 0; }
 .fc-paper { transition: transform .45s var(--ease); }
 .folder-cursor:hover .fc-tile { transform: rotate(0deg); }
 .folder-cursor:hover .fc-paper { transform: translateY(-5px); }
-.fc-label { position: absolute; left: 50%; top: calc(100% + 8px); translate: -50% 0; white-space: nowrap; font-family: var(--hand); font-size: 13px; color: var(--ink-3); opacity: 0; transform: translateY(-4px); transition: opacity .25s, transform .35s var(--ease); }
+.fc-label { position: absolute; left: 50%; bottom: calc(100% + 8px); translate: -50% 0; white-space: nowrap; font-family: var(--hand); font-size: 13px; color: var(--ink-3); opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .35s var(--ease); }
 .folder-cursor:hover .fc-label { opacity: 1; transform: none; }
-.fc-cursor { position: absolute; left: 40px; top: 38px; width: 15px; height: 24px; overflow: visible; filter: drop-shadow(0 2px 3px rgba(20,20,22,.2)); transition: transform .45s var(--ease); }
+.fc-cursor { position: absolute; left: -4px; top: 38px; width: 15px; height: 24px; overflow: visible; filter: drop-shadow(0 2px 3px rgba(20,20,22,.2)); transform: scaleX(-1) rotate(-18deg); transition: transform .45s var(--ease); }
 .fc-cursor path { fill: var(--ink); }
-.folder-cursor:hover .fc-cursor { transform: translate(-4px, -4px); }
+.folder-cursor:hover .fc-cursor { transform: scaleX(-1) rotate(-18deg) translate(-4px, -4px); }
 @media (max-width: 860px) { .folder-cursor { display: none; } }
 .hello { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; color: var(--ink); margin-bottom: -6px; }
 .hello-role { color: var(--ink-3); }
