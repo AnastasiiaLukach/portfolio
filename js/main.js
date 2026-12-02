@@ -39,7 +39,7 @@
     });
   }
 
-  /* ---------- project cards: tilt + cursor bubble ---------- */
+  /* ---------- project cards: cursor bubble ---------- */
   const bubble = $('.cursor-bubble');
   if (finePointer) {
     window.addEventListener('pointermove', (e) => {
@@ -48,21 +48,8 @@
     }, { passive: true });
 
     $$('[data-cursor]').forEach((card) => {
-      const cover = $('.project-cover', card);
       card.addEventListener('pointerenter', () => { bubble.textContent = card.dataset.cursor; bubble.classList.add('show'); });
-      card.addEventListener('pointerleave', () => {
-        bubble.classList.remove('show');
-        cover.style.setProperty('--rx', '0deg'); cover.style.setProperty('--ry', '0deg');
-      });
-      if (!reduceMotion) {
-        card.addEventListener('pointermove', (e) => {
-          const r = cover.getBoundingClientRect();
-          const px = (e.clientX - r.left) / r.width - 0.5;
-          const py = (e.clientY - r.top) / r.height - 0.5;
-          cover.style.setProperty('--rx', `${-py * 6}deg`);
-          cover.style.setProperty('--ry', `${px * 8}deg`);
-        });
-      }
+      card.addEventListener('pointerleave', () => { bubble.classList.remove('show'); });
     });
   }
 
