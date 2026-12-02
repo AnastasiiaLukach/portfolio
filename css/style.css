@@ -148,14 +148,17 @@ h1, h2, h3, h4, p { margin: 0; }
 .deco-flower { width: 38px; top: -9px; right: 59px; }
 .deco-star { width: 30px; top: 108px; left: 60px; fill: var(--ink); }
 @media (max-width: 860px) { .hero-deco { display: none; } }
-/* folder + Figma-style cursor, left of the greeting */
-.folder-cursor { position: absolute; z-index: 1; right: calc(100% + 40px); top: -30px; width: 80px; display: flex; flex-direction: column; align-items: center; gap: 4px; transform: rotate(-6deg); }
-.fc-folder { width: 80px; filter: drop-shadow(0 6px 10px rgba(20,20,22,.08)); }
-.fc-label { font-size: 12px; color: var(--ink-3); }
-.fc-cursor { position: absolute; left: 52px; top: 30px; display: flex; align-items: flex-start; transform: rotate(6deg); transition: transform .5s var(--ease); }
-.fc-cursor svg { width: 22px; height: 22px; flex: none; }
-.fc-cursor b { margin: 14px 0 0 -4px; padding: 3px 8px; border-radius: 6px 99px 99px 99px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; white-space: nowrap; }
-.folder-cursor:hover .fc-cursor { transform: rotate(6deg) translate(-6px, -4px); }
+/* folder doodle (same style as the contact envelope) with a plain cursor on top */
+.folder-cursor { position: absolute; z-index: 1; right: calc(100% + 40px); top: -34px; width: 84px; transform: rotate(-6deg); }
+.fc-folder { width: 84px; overflow: visible; filter: var(--sticker-outline); }
+.fc-folder path, .fc-folder rect { stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; }
+.fc-back { fill: var(--surface-2); }
+.fc-paper { fill: #fff; transition: transform .45s var(--ease); }
+.fc-front { fill: var(--surface-2); }
+.folder-cursor:hover .fc-paper { transform: translateY(-8px); }
+.fc-cursor { position: absolute; left: 62px; top: 44px; width: 32px; height: 32px; overflow: visible; transform: rotate(6deg); transition: transform .45s var(--ease); }
+.fc-cursor path { fill: var(--ink); stroke: #fff; stroke-width: 1.8; stroke-linejoin: round; }
+.folder-cursor:hover .fc-cursor { transform: rotate(6deg) translate(-5px, -4px); }
 @media (max-width: 860px) { .folder-cursor { display: none; } }
 .hello { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; color: var(--ink); margin-bottom: -6px; }
 .hello-role { color: var(--ink-3); }
