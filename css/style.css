@@ -125,11 +125,11 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero {
   position: relative;
   display: grid; place-items: center;
-  padding: 150px var(--gutter) 140px; /* bottom room for the portrait that hangs below the text */
+  padding: 150px var(--gutter) 100px; /* bottom room for the portrait that hangs below the text */
 }
-.hero-stage { position: relative; width: 100%; max-width: 1240px; display: grid; place-items: center; }
+.hero-stage { position: relative; width: 100%; max-width: calc(var(--container) - 2 * var(--gutter)); display: grid; place-items: center; }
 
-.hero-content { position: relative; z-index: 2; width: min(600px, 100%); max-width: 600px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+.hero-content { position: relative; z-index: 2; width: min(500px, 100%); max-width: 500px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 24px; }
 
 .status-pill {
   display: inline-flex; align-items: center; gap: 10px;
@@ -143,7 +143,7 @@ h1, h2, h3, h4, p { margin: 0; }
 
 .hero-title {
   font-family: var(--display);
-  font-size: clamp(36px, 5vw, 64px);
+  font-size: clamp(36px, 4.4vw, 56px);
   line-height: 1.02;
   letter-spacing: -0.035em;
   font-weight: 600;
@@ -174,7 +174,7 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* portrait sticker: sits just left of the text block, below the headline */
 .s-me {
-  --w: min(280px, calc((100vw - 600px) / 2 - 20px));
+  --w: min(220px, calc((100vw - 500px) / 2 - 20px));
   position: absolute; z-index: 3;
   width: var(--w);
   right: calc(100% - 20px);
