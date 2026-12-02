@@ -199,6 +199,13 @@ h1, h2, h3, h4, p { margin: 0; }
 .tool-pile li:hover .tip { opacity: 1; transform: translate(-50%, 0) scale(1); }
 .toolkit-label { font-family: var(--hand); font-size: 14px; color: var(--ink-3); }
 
+/* ---------- marquee ---------- */
+.marquee { overflow: hidden; padding: 18px 0; margin: 0 0 40px; background: var(--ink); color: var(--bg); }
+.marquee-track { display: flex; width: max-content; gap: 28px; align-items: center; animation: marquee 32s linear infinite; font-weight: 600; font-size: 20px; letter-spacing: -.01em; }
+.marquee-track i { font-style: normal; color: var(--accent-2); }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+
 /* ---------- sections ---------- */
 .section { max-width: var(--container); margin: 0 auto; padding: 100px var(--gutter); }
 .section-head { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; margin-bottom: 56px; }
