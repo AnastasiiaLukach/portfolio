@@ -256,7 +256,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .case-side { display: grid; grid-template-rows: 1fr 1fr; gap: 20px; }
 .case-tile { border-radius: var(--r-lg); display: grid; place-items: center; }
 .case-tile-brand { background: var(--brand); }
-.case-tile-brand svg { width: 42%; transition: transform .6s var(--ease); }
+.case-tile-brand svg { width: 64%; transition: transform .6s var(--ease); }
 .case:hover .case-tile-brand svg { transform: rotate(-12deg) scale(1.08); }
 .case-tile-logo { background: var(--surface-2); align-content: center; gap: 2px; }
 .case-tile-logo span { font-family: var(--display); font-weight: 700; font-size: 30px; letter-spacing: -.04em; }
