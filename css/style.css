@@ -149,20 +149,21 @@ h1, h2, h3, h4, p { margin: 0; }
 .deco-star { width: 30px; top: 108px; left: 60px; fill: var(--ink); }
 @media (max-width: 860px) { .hero-deco { display: none; } }
 /* folder doodle (same style as the contact envelope) with a plain cursor on top */
-.folder-cursor { position: absolute; z-index: 1; right: calc(100% + 40px); top: -34px; width: 84px; height: 84px; padding: 12px; border-radius: 22px; background: #fff; box-shadow: 0 0 0 1px var(--grey-2), var(--shadow-md); transform: rotate(-6deg); }
-.fc-folder { width: 100%; display: block; overflow: visible; }
-.fc-folder > path, .fc-paper rect { stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; }
-.fc-back, .fc-front { fill: var(--surface-2); }
+/* folder app-tile (same look as the toolkit tiles) with a retro cursor */
+.folder-cursor { position: absolute; z-index: 3; right: calc(100% + 36px); top: -26px; }
+.fc-tile {
+  display: block; width: 60px; height: 60px; padding: 5px; border-radius: 19px;
+  background: #fff; box-shadow: 0 0 0 1px var(--grey-2), var(--shadow-md);
+  transform: rotate(-8deg); transition: transform .45s var(--ease);
+}
+.fc-tile svg { display: block; width: 100%; height: 100%; }
 .fc-paper { transition: transform .45s var(--ease); }
-.fc-paper rect { fill: #fff; }
-.fc-paper text { font: 700 9px var(--font); fill: var(--accent); opacity: 0; transition: opacity .25s .1s; }
-.fc-line { fill: none; stroke: var(--grey-4); stroke-width: 3; stroke-linecap: round; }
-.folder-cursor:hover .fc-paper { transform: translateY(-22px); }
-.folder-cursor:hover .fc-paper text { opacity: 1; }
-/* classic pixel cursor from old computers */
-.fc-cursor { position: absolute; left: 56px; top: 48px; width: 18px; height: 28px; overflow: visible; transition: transform .45s var(--ease); }
-.fc-cursor path { fill: #fff; stroke: #000; stroke-width: 1; }
-.folder-cursor:hover .fc-cursor { transform: translate(-6px, -6px); }
+.folder-cursor:hover .fc-tile { transform: rotate(0deg); }
+.folder-cursor:hover .fc-paper { transform: translateY(-5px); }
+.folder-cursor:hover .tip { opacity: 1; transform: translate(-50%, 0) scale(1); }
+.fc-cursor { position: absolute; left: 40px; top: 38px; width: 15px; height: 24px; overflow: visible; filter: drop-shadow(0 2px 3px rgba(20,20,22,.2)); transition: transform .45s var(--ease); }
+.fc-cursor path { fill: var(--ink); stroke: #fff; stroke-width: 1; }
+.folder-cursor:hover .fc-cursor { transform: translate(-4px, -4px); }
 @media (max-width: 860px) { .folder-cursor { display: none; } }
 .hello { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; color: var(--ink); margin-bottom: -6px; }
 .hello-role { color: var(--ink-3); }
