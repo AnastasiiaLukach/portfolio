@@ -185,7 +185,7 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (hover: hover) { .s-me:hover img { transform: rotate(-5deg); } }
 
 /* toolkit: a loose pile of tiles, every logo visible */
-.toolkit { position: absolute; z-index: 3; left: calc(100% - 10px); top: 4px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.toolkit { position: absolute; z-index: 3; left: calc(100% + 24px); top: 4px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .tool-pile { position: relative; list-style: none; margin: 0; padding: 0; width: 168px; height: 134px; }
 .tool-pile li {
   position: absolute; left: var(--x); top: var(--y);
