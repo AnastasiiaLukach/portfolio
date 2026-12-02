@@ -149,12 +149,20 @@ h1, h2, h3, h4, p { margin: 0; }
 .deco-star { width: 30px; top: 108px; left: 60px; fill: var(--ink); }
 @media (max-width: 860px) { .hero-deco { display: none; } }
 /* folder doodle (same style as the contact envelope) with a plain cursor on top */
-.folder-cursor { position: absolute; z-index: 1; right: calc(100% + 40px); top: -34px; width: 76px; height: 76px; padding: 12px; border-radius: 22px; background: #fff; box-shadow: 0 0 0 1px var(--grey-2), var(--shadow-md); transform: rotate(-6deg); }
-.fc-folder { width: 100%; display: block; }
-.fc-folder path { fill: var(--surface-2); stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
-.fc-cursor { position: absolute; left: 52px; top: 46px; width: 26px; height: 26px; overflow: visible; transform: rotate(6deg); transition: transform .45s var(--ease); }
-.fc-cursor path { fill: var(--ink); }
-.folder-cursor:hover .fc-cursor { transform: rotate(6deg) translate(-5px, -4px); }
+.folder-cursor { position: absolute; z-index: 1; right: calc(100% + 40px); top: -34px; width: 84px; height: 84px; padding: 12px; border-radius: 22px; background: #fff; box-shadow: 0 0 0 1px var(--grey-2), var(--shadow-md); transform: rotate(-6deg); }
+.fc-folder { width: 100%; display: block; overflow: visible; }
+.fc-folder > path, .fc-paper rect { stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; }
+.fc-back, .fc-front { fill: var(--surface-2); }
+.fc-paper { transition: transform .45s var(--ease); }
+.fc-paper rect { fill: #fff; }
+.fc-paper text { font: 700 9px var(--font); fill: var(--accent); opacity: 0; transition: opacity .25s .1s; }
+.fc-line { fill: none; stroke: var(--grey-4); stroke-width: 3; stroke-linecap: round; }
+.folder-cursor:hover .fc-paper { transform: translateY(-22px); }
+.folder-cursor:hover .fc-paper text { opacity: 1; }
+/* classic pixel cursor from old computers */
+.fc-cursor { position: absolute; left: 56px; top: 48px; width: 18px; height: 28px; overflow: visible; transition: transform .45s var(--ease); }
+.fc-cursor path { fill: #fff; stroke: #000; stroke-width: 1; }
+.folder-cursor:hover .fc-cursor { transform: translate(-6px, -6px); }
 @media (max-width: 860px) { .folder-cursor { display: none; } }
 .hello { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; color: var(--ink); margin-bottom: -6px; }
 .hello-role { color: var(--ink-3); }
