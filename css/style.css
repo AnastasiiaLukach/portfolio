@@ -143,6 +143,13 @@ h1, h2, h3, h4, p { margin: 0; }
 .status-dot::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; background: var(--accent); opacity: .4; animation: ping 2s ease-out infinite; }
 @keyframes ping { 0% { transform: scale(.6); opacity: .5; } 100% { transform: scale(1.8); opacity: 0; } }
 
+/* small decorative marks around the headline */
+.hero-deco { position: absolute; z-index: 1; pointer-events: none; }
+.deco-flower { width: 52px; top: -38px; right: -18px; animation: deco-spin 14s linear infinite; }
+.deco-star { width: 30px; top: 104px; left: 34px; fill: var(--accent); animation: deco-bob 3s ease-in-out infinite; }
+@keyframes deco-spin { to { transform: rotate(360deg); } }
+@media (max-width: 860px) { .hero-deco { display: none; } }
+@keyframes deco-bob { 50% { transform: translateY(-6px) rotate(12deg); } }
 .hello { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; color: var(--ink); margin-bottom: -6px; }
 .hello-role { color: var(--ink-3); }
 .hero-title {
