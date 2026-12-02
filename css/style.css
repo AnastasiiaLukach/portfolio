@@ -145,8 +145,8 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* small decorative marks around the headline */
 .hero-deco { position: absolute; z-index: 1; pointer-events: none; }
-.deco-flower { width: 52px; top: -8px; right: 10px; }
-.deco-star { width: 30px; top: 132px; left: 60px; fill: var(--accent-2); }
+.deco-flower { width: 52px; top: -20px; right: 34px; }
+.deco-star { width: 30px; top: 108px; left: 60px; fill: var(--accent-2); }
 @media (max-width: 860px) { .hero-deco { display: none; } }
 .hello { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; color: var(--ink); margin-bottom: -6px; }
 .hello-role { color: var(--ink-3); }
