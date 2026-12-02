@@ -125,7 +125,9 @@ h1, h2, h3, h4, p { margin: 0; }
 .hero {
   position: relative;
   display: grid; place-items: center;
-  padding: 150px var(--gutter) 100px; /* bottom room for the portrait that hangs below the text */
+  /* hero + skills ribbon fill exactly the first screen */
+  min-height: calc(100svh - var(--ribbon-h, 46px));
+  padding: 90px var(--gutter) 60px;
 }
 .hero-stage { position: relative; width: 100%; max-width: calc(var(--container) - 2 * var(--gutter)); display: grid; place-items: center; }
 
@@ -177,15 +179,15 @@ h1, h2, h3, h4, p { margin: 0; }
   --w: min(220px, calc((100vw - 500px) / 2 - 20px));
   position: absolute; z-index: 3;
   width: var(--w);
-  right: calc(100% - 20px);
-  bottom: calc(150px - var(--w) * 0.796);   /* keeps the top edge level with the last headline line */
+  right: calc(100% - 45px);
+  bottom: calc(115px - var(--w) * 0.796);   /* keeps the top edge level with the last headline line */
   transform: rotate(-6deg);
 }
 .s-me img { width: 100%; height: auto; filter: drop-shadow(0 6px 10px rgba(20,20,22,.08)); transition: transform .5s var(--ease); }
 @media (hover: hover) { .s-me:hover img { transform: rotate(-5deg); } }
 
 /* toolkit: a loose pile of tiles, every logo visible */
-.toolkit { position: absolute; z-index: 3; left: calc(100% + 24px); top: 4px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.toolkit { position: absolute; z-index: 3; left: calc(100% - 40px); top: 78px; scale: .82; transform-origin: top left; display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .tool-pile { position: relative; list-style: none; margin: 0; padding: 0; width: 168px; height: 134px; }
 .tool-pile li {
   position: absolute; left: var(--x); top: var(--y);
@@ -473,13 +475,13 @@ h1, h2, h3, h4, p { margin: 0; }
 /* ---------- responsive ---------- */
 @media (max-width: 1100px) {
   .s-me { --w: 200px; right: calc(100% - 20px); }
-  .toolkit { left: calc(100% - 10px); scale: .8; transform-origin: top left; }
+  .toolkit { left: calc(100% - 40px); scale: .72; transform-origin: top left; }
 }
 
 @media (max-width: 860px) {
   body { font-size: 16px; }
   .hide-sm { display: none !important; }
-  .hero { padding-top: 110px; padding-bottom: 40px; }
+  .hero { min-height: 0; padding-top: 110px; padding-bottom: 40px; }
   .hero-stage { min-height: auto; padding: 10px 0 40px; }
   .hero-content { gap: 18px; }
   .s-me { position: relative; right: auto; bottom: auto; width: 200px; order: -1; }
