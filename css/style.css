@@ -143,6 +143,9 @@ h1, h2, h3, h4, p { margin: 0; }
 .status-dot::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; background: var(--accent); opacity: .4; animation: ping 2s ease-out infinite; }
 @keyframes ping { 0% { transform: scale(.6); opacity: .5; } 100% { transform: scale(1.8); opacity: 0; } }
 
+.hello { display: inline-flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 500; color: var(--ink-2); margin-bottom: -6px; }
+.hello-ava { width: 36px; height: 36px; border-radius: 50%; overflow: hidden; background: #fff; box-shadow: 0 0 0 2px #fff, 0 0 0 3px var(--line); flex: none; }
+.hello-ava img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 48%; transform: scale(2.1); transform-origin: 58% 52%; }
 .hero-title {
   font-family: var(--display);
   font-size: clamp(36px, 4.4vw, 56px);
@@ -199,7 +202,7 @@ h1, h2, h3, h4, p { margin: 0; }
 @media (hover: hover) { .s-me:hover img { transform: rotate(-5deg); } }
 
 /* toolkit: a loose pile of tiles, every logo visible */
-.toolkit { position: absolute; z-index: 3; left: calc(100% - 40px); top: 78px; scale: .82; transform-origin: top left; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.toolkit { position: absolute; z-index: 3; left: calc(100% - 40px); top: 132px; scale: .82; transform-origin: top left; display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .tool-pile { position: relative; list-style: none; margin: 0; padding: 0; width: 168px; height: 134px; }
 .tool-pile li {
   position: absolute; left: var(--x); top: var(--y);
