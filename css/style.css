@@ -208,7 +208,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .kicker-num { display: inline-grid; place-items: center; min-width: 34px; height: 26px; padding: 0 8px; border-radius: var(--pill); background: var(--ink); color: #fff; font-size: 12px; }
 
 /* ---------- projects: one big card + two side tiles per case ---------- */
-#work { padding-top: 0; }
+#work { padding-top: 40px; }
 .cases { display: flex; flex-direction: column; gap: 20px; }
 .case { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 20px; }
 .case:nth-child(even) { grid-template-columns: 220px minmax(0, 1fr); }
