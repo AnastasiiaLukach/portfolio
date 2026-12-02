@@ -161,7 +161,7 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 @keyframes marker { to { transform: scaleX(1); } }
 
-.hero-sub { max-width: 520px; color: var(--ink-2); font-size: 18px; text-wrap: pretty; }
+.hero-sub { max-width: 520px; color: var(--ink-2); font-size: 18px; text-wrap: balance; }
 .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-top: 4px; }
 
 /* stickers */
