@@ -96,7 +96,6 @@
     catch (err) { window.location.href = `mailto:${email}`; }
   });
 
-  $('#year').textContent = new Date().getFullYear();
 
   /* ---------- dock: active section ---------- */
   const dockItems = $$('.dock-item');

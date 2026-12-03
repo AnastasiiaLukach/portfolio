@@ -474,8 +474,6 @@ h1, h2, h3, h4, p { margin: 0; }
 .socials a:hover { background: #fff; color: var(--ink); transform: translateY(-3px) rotate(-2deg); }
 
 /* ---------- footer ---------- */
-.footer { max-width: var(--container); margin: 0 auto; padding: 24px var(--gutter) 130px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; color: var(--ink-3); font-size: var(--fs-sm); }
-.to-top:hover { color: var(--ink); }
 
 /* ---------- dock ---------- */
 .dock {
