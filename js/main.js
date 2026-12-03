@@ -96,12 +96,6 @@
     catch (err) { window.location.href = `mailto:${email}`; }
   });
 
-  /* ---------- clock ---------- */
-  const clock = $('#clock');
-  const tick = () => {
-    clock.textContent = new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Kyiv' }).format(new Date());
-  };
-  tick(); setInterval(tick, 15000);
   $('#year').textContent = new Date().getFullYear();
 
   /* ---------- dock: active section ---------- */
