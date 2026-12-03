@@ -368,7 +368,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .journey-head { margin-top: 110px; margin-bottom: 36px; }
 .title-wrap { position: relative; display: inline-block; }
 .j-deco { position: absolute; pointer-events: none; fill: var(--ink); }
-.j-star { width: 26px; top: -14px; right: -36px; }
+.j-star { width: 26px; top: -26px; right: -48px; }
 
 /* resume board: soft grey ground, each entry is its own white card */
 .resume {
