@@ -116,11 +116,15 @@
   }, { rootMargin: '-45% 0px -50% 0px' });
   sections.forEach((s) => s && sectionIO.observe(s));
 
-  /* ---------- topbar background on scroll ---------- */
-  const topbar = $('.topbar');
-  const onScroll = () => topbar.classList.toggle('scrolled', window.scrollY > 40);
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+  /* ---------- dock: hide on scroll down, show on scroll up ---------- */
+  const dock = $('.dock');
+  let lastY = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (Math.abs(y - lastY) < 6) return;
+    dock.classList.toggle('is-hidden', y > lastY && y > 80);
+    lastY = y;
+  }, { passive: true });
 
   moveTabIndicator();
 })();
