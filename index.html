@@ -288,8 +288,11 @@
     <section class="section" id="contact">
       <div class="contact-card reveal">
         <svg class="envelope" viewBox="0 0 120 90" aria-hidden="true">
-          <path class="env-letter" d="M22 50V12a6 6 0 0 1 6-6h64a6 6 0 0 1 6 6v38"/>
-          <path class="env-heart" d="M60 38c-8-6-14-10-14-16a6 6 0 0 1 14-4 6 6 0 0 1 14 4c0 6-6 10-14 16z"/>
+          <!-- die-cut outline drawn with plain strokes (cheap), grey ring first, then white -->
+          <g class="env-ring env-ring-grey"><g class="env-letter"><path d="M22 50V12a6 6 0 0 1 6-6h64a6 6 0 0 1 6 6v38"/></g><g class="env-heart"><path d="M60 38c-8-6-14-10-14-16a6 6 0 0 1 14-4 6 6 0 0 1 14 4c0 6-6 10-14 16z"/></g><rect x="6" y="20" width="108" height="64" rx="12"/></g>
+          <g class="env-ring env-ring-white"><g class="env-letter"><path d="M22 50V12a6 6 0 0 1 6-6h64a6 6 0 0 1 6 6v38"/></g><g class="env-heart"><path d="M60 38c-8-6-14-10-14-16a6 6 0 0 1 14-4 6 6 0 0 1 14 4c0 6-6 10-14 16z"/></g><rect x="6" y="20" width="108" height="64" rx="12"/></g>
+          <g class="env-letter"><path class="env-paper" d="M22 50V12a6 6 0 0 1 6-6h64a6 6 0 0 1 6 6v38"/></g>
+          <g class="env-heart"><path class="env-heart-fill" d="M60 38c-8-6-14-10-14-16a6 6 0 0 1 14-4 6 6 0 0 1 14 4c0 6-6 10-14 16z"/></g>
           <rect x="6" y="20" width="108" height="64" rx="12" class="env-body"/>
           <path class="env-flap" d="M8 26l52 34 52-34"/>
         </svg>

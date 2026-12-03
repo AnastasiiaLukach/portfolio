@@ -21,12 +21,6 @@
   --grey-3: #F1F1F4;
   --grey-4: #C9C9D1;
 
-  /* біла рамка-стікер навколо дудлів */
-  --sticker-outline:
-    drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)
-    drop-shadow(3px 0 0 #fff) drop-shadow(-3px 0 0 #fff) drop-shadow(0 3px 0 #fff) drop-shadow(0 -3px 0 #fff)
-    drop-shadow(1px 0 0 var(--grey-4)) drop-shadow(-1px 0 0 var(--grey-4)) drop-shadow(0 1px 0 var(--grey-4)) drop-shadow(0 -1px 0 var(--grey-4))
-    drop-shadow(0 8px 14px rgba(20,20,22,.10));
 
   /* type */
   --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;          /* основний текст */
@@ -443,15 +437,21 @@ h1, h2, h3, h4, p { margin: 0; }
 .scribble { display: inline-block; padding: 0 .16em; line-height: 1.05; background: rgba(79,70,229,.3); box-shadow: inset 0 0 0 2px var(--accent-2); color: var(--accent-2); }
 .scribble .sel-h { border-color: var(--accent-2); background: var(--ink); }
 
-.envelope { width: 110px; overflow: visible; cursor: pointer; filter: var(--sticker-outline); }
+.envelope { width: 110px; overflow: visible; cursor: pointer; }
+.env-ring { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.env-ring-grey { stroke: var(--grey-4); stroke-width: 11; }
+.env-ring-white { stroke: #fff; stroke-width: 9; }
+.env-ring .env-heart path { stroke-width: inherit; }
+.env-ring-grey .env-heart, .env-ring-white .env-heart { fill: #fff; }
+.env-paper { fill: #fff; stroke: var(--ink); stroke-width: 3; }
+.env-heart-fill { fill: var(--accent); stroke: var(--ink); stroke-width: 2.5; }
 .env-body { fill: var(--surface-2); stroke: var(--ink); stroke-width: 3; }
-.env-letter { fill: #fff; stroke: var(--ink); stroke-width: 3; transform: translateY(30px); transition: transform .5s var(--ease); }
-.env-heart { fill: var(--accent); stroke: var(--ink); stroke-width: 2.5; transform-box: fill-box; transform-origin: center; transform: translateY(30px) scale(.6); transition: transform .5s var(--ease) .05s; }
 .env-flap { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+/* only transforms animate: no filters, so hover stays smooth */
+.env-letter { transform: translateY(30px); transition: transform .5s var(--ease); will-change: transform; }
+.env-heart { transform-box: fill-box; transform-origin: center; transform: translateY(30px) scale(.6); transition: transform .5s var(--ease) .05s; will-change: transform; }
 .contact-card:hover .env-letter { transform: translateY(0); }
 .contact-card:hover .env-heart { transform: translateY(-16px) scale(1); }
-/* keep envelope body above letter */
-.envelope { isolation: isolate; }
 
 .email-btn {
   display: inline-flex; align-items: center; gap: 14px;
