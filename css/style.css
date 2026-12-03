@@ -150,8 +150,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .fc-tile { display: block; width: 66px; transform: rotate(-6deg); transition: transform .45s var(--ease); }
 .fc-tile svg { display: block; width: 100%; overflow: visible; }
 .fc-ring { fill: #fff; stroke-linejoin: round; }
-.fc-ring-grey { stroke: var(--grey-4); stroke-width: 11; }
-.fc-ring-white { stroke: #fff; stroke-width: 9; }
+.fc-ring-grey { stroke: var(--grey-4); stroke-width: 17; }
+.fc-ring-white { stroke: #fff; stroke-width: 15; }
 .fc-back { fill: #c8c8c8; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; }
 .fc-sheet { fill: #fff; stroke: var(--ink); stroke-width: 3; }
 .fc-lines { fill: none; stroke: var(--grey-4); stroke-width: 3; stroke-linecap: round; }
