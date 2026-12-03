@@ -116,11 +116,5 @@
   }, { rootMargin: '-45% 0px -50% 0px' });
   sections.forEach((s) => s && sectionIO.observe(s));
 
-  /* ---------- topbar background on scroll ---------- */
-  const topbar = $('.topbar');
-  const onScroll = () => topbar.classList.toggle('scrolled', window.scrollY > 40);
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
-
   moveTabIndicator();
 })();
