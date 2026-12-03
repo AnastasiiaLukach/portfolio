@@ -370,12 +370,10 @@ h1, h2, h3, h4, p { margin: 0; }
 .j-deco { position: absolute; pointer-events: none; fill: var(--ink); }
 .j-star { width: 26px; top: -14px; right: -36px; }
 
-/* resume board: dotted ground, each entry is its own white card */
+/* resume board: soft grey ground, each entry is its own white card */
 .resume {
   padding: 22px; border-radius: var(--r-lg); border: 1.5px solid var(--line);
   background-color: var(--surface-2);
-  background-image: radial-gradient(circle, rgba(20,20,22,.14) 1.2px, transparent 1.4px);
-  background-size: 22px 22px;
 }
 .resume-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
 .tabs { position: relative; display: flex; padding: 5px; background: #fff; border: 1.5px solid var(--line); border-radius: var(--pill); }
