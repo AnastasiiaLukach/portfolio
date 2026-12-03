@@ -152,7 +152,7 @@ h1, h2, h3, h4, p { margin: 0; }
 /* folder app-tile (same look as the toolkit tiles) with a retro cursor */
 .folder-cursor { position: absolute; z-index: 3; right: calc(100% - 84px); top: -40px; }
 .fc-tile {
-  display: block; width: 52px; height: 52px; border-radius: 15px; overflow: hidden;
+  display: block; width: 52px; height: 52px; border-radius: 15px; overflow: hidden; background: #fff;
   box-shadow: 0 0 0 1px var(--grey-2), var(--shadow-md);
   transform: rotate(-8deg); transition: transform .45s var(--ease);
 }
@@ -162,9 +162,6 @@ h1, h2, h3, h4, p { margin: 0; }
 .folder-cursor:hover .fc-paper { transform: translateY(-5px); }
 .fc-label { position: absolute; left: 50%; bottom: calc(100% + 8px); translate: -50% 0; white-space: nowrap; font-family: var(--hand); font-size: 13px; color: var(--ink-3); opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .35s var(--ease); }
 .folder-cursor:hover .fc-label { opacity: 1; transform: none; }
-.fc-cursor { position: absolute; left: 46px; top: 38px; width: 22px; height: 22px; overflow: visible; filter: drop-shadow(0 2px 3px rgba(20,20,22,.2)); transform: rotate(0deg); transition: transform .45s var(--ease); }
-.fc-cursor path { fill: var(--ink); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
-.folder-cursor:hover .fc-cursor { transform: rotate(0deg) translate(-4px, -4px); }
 @media (max-width: 860px) { .folder-cursor { display: none; } }
 .hello { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; color: var(--ink); margin-bottom: -6px; }
 .hello-role { color: var(--ink-3); }
