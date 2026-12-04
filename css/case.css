@@ -16,8 +16,6 @@
   transition: transform .45s var(--ease-out), opacity .3s;
 }
 .case-nav.is-hidden { transform: translateY(calc(-100% - 24px)); opacity: 0; pointer-events: none; }
-/* when the back arrow sits by "Contents", keep "Let's talk" on the right */
-@media (min-width: 1400px) { .case-nav { justify-content: flex-end; } }
 .case-back {
   width: 42px; height: 42px; flex: none; display: grid; place-items: center;
   border-radius: 50%; background: var(--surface); border: 1.5px solid var(--line); color: var(--ink);
@@ -61,8 +59,6 @@
   display: flex; flex-direction: column; gap: 12px;
 }
 .toc-head { display: flex; align-items: center; gap: 12px; }
-/* on wide screens the back arrow lives next to "Contents"; the top one is for smaller screens */
-@media (min-width: 1400px) { .case-back-top { display: none; } }
 .toc-side .toc-title { font-family: var(--display); font-size: var(--fs-h4); font-weight: 600; color: var(--ink); }
 .toc-side ol { list-style: none; margin: 0; padding: 5px; display: flex; flex-direction: column; gap: 2px; background: #fff; border: 1.5px solid var(--line); border-radius: 22px; }
 .toc-side ol a {
