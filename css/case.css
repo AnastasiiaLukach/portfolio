@@ -12,13 +12,18 @@
   position: sticky; top: 16px; z-index: 50;
   max-width: var(--container); margin: 16px auto 0; padding: 0 var(--gutter);
   display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  transition: transform .45s var(--ease-out), opacity .3s;
 }
+/* hides while scrolling down, comes back on scroll up (same as the home dock) */
+.case-nav.is-hidden { transform: translateY(calc(-100% - 24px)); opacity: 0; pointer-events: none; }
+/* secondary round button, same height as the "Let's talk" button */
 .case-back {
-  width: 50px; height: 50px; flex: none; display: grid; place-items: center;
-  border-radius: 16px; background: var(--ink); color: #fff;
-  transition: transform .45s var(--ease);
+  width: 42px; height: 42px; flex: none; display: grid; place-items: center;
+  border-radius: 50%; background: var(--surface); border: 1.5px solid var(--line); color: var(--ink);
+  transition: transform .45s var(--ease), border-color .2s;
 }
-.case-back svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.case-back:hover { border-color: var(--ink); }
+.case-back svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .case-back:hover { transform: rotate(-5deg); }
 
 /* ---------- placeholder frame ---------- */
@@ -49,7 +54,7 @@
 
 /* ---------- side table of contents (fixed, left of the content grid) ---------- */
 .toc-side {
-  position: fixed; z-index: 40; top: 50%; translate: 0 -50%;
+  position: fixed; z-index: 40; top: 98px; /* level with the first frame */
   left: max(24px, calc(50% - var(--container) / 2 - 196px)); width: 172px;
   display: flex; flex-direction: column; gap: 12px;
 }
@@ -150,7 +155,6 @@
 @media (max-width: 860px) {
   .case-nav { top: 10px; gap: 8px; }
   .case-talk { display: none; }
-  .case-back { width: 44px; height: 44px; border-radius: 14px; }
       .intro-card { padding: 28px 20px 20px; }
   .intro-meta { grid-template-columns: 1fr 1fr; }
   .bento-gal { grid-template-columns: 1fr; gap: 16px; }
