@@ -52,14 +52,17 @@
   left: max(24px, calc(50% - var(--container) / 2 - 196px)); width: 172px;
   display: flex; flex-direction: column; gap: 12px;
 }
-.toc-side .toc-title { font-family: var(--display); font-size: var(--fs-h4); font-weight: 600; color: var(--ink); padding-left: 4px; }
+.toc-head { display: flex; align-items: center; gap: 12px; }
+/* on wide screens the back arrow lives next to "Contents"; the top one is for smaller screens */
+@media (min-width: 1400px) { .case-back-top { display: none; } }
+.toc-side .toc-title { font-family: var(--display); font-size: var(--fs-h4); font-weight: 600; color: var(--ink); }
 .toc-side ol { list-style: none; margin: 0; padding: 5px; display: flex; flex-direction: column; gap: 2px; background: #fff; border: 1.5px solid var(--line); border-radius: 22px; }
-.toc-side a {
+.toc-side ol a {
   display: flex; align-items: center; height: 40px; padding: 0 16px; border-radius: var(--pill);
   font-size: var(--fs-sm); font-weight: 600; color: var(--ink-2); transition: background .2s, color .2s;
 }
-.toc-side a:hover { color: var(--ink); background: var(--bg); }
-.toc-side a.is-active { color: #fff; background: var(--ink); }
+.toc-side ol a:hover { color: var(--ink); background: var(--bg); }
+.toc-side ol a.is-active { color: #fff; background: var(--ink); }
 /* only where there is room beside the content */
 @media (max-width: 1399px) { .toc-side { display: none; } }
 
@@ -83,7 +86,7 @@
 .fig figcaption { font-size: var(--fs-sm); color: var(--ink-3); }
 .fig figcaption b { color: var(--ink); font-weight: 600; }
 
-.method-chips { list-style: none; margin: -8px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.method-chips { list-style: none; margin: -8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
 .method-chips li { padding: 9px 16px; border-radius: var(--pill); background: #fff; border: 1.5px solid var(--line); font-size: var(--fs-sm); font-weight: 600; }
 
 .insight {

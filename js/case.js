@@ -1,6 +1,6 @@
 /* Case study page: highlight the section you're reading in the side contents. */
 (() => {
-  const links = [...document.querySelectorAll('.toc-side a')];
+  const links = [...document.querySelectorAll('.toc-side ol a')];
   const sections = [...new Set(links.map((a) => a.getAttribute('href')))].map((h) => document.querySelector(h)).filter(Boolean);
 
   const io = new IntersectionObserver((entries) => {
