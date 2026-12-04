@@ -441,7 +441,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .scribble { display: inline-block; padding: 0 .16em; line-height: 1.05; background: rgba(79,70,229,.3); box-shadow: inset 0 0 0 2px var(--accent-2); color: var(--accent-2); }
 .scribble .sel-h { border-color: var(--accent-2); background: var(--ink); }
 
-.envelope { width: 110px; overflow: visible; cursor: pointer; margin-bottom: 32px; } /* illustration, set apart from the title */
+.envelope { width: 110px; overflow: visible; cursor: pointer; margin-bottom: 48px; } /* illustration, set apart from the title + email group */
 .env-ring { fill: none; stroke-linejoin: round; stroke-linecap: round; }
 .env-ring-grey { stroke: var(--grey-4); stroke-width: 11; }
 .env-ring-white { stroke: #fff; stroke-width: 9; }
