@@ -11,13 +11,13 @@
   }, { rootMargin: '-40% 0px -55% 0px' });
   sections.forEach((s) => io.observe(s));
 
-  /* dock: hide on scroll down, show on scroll up (same as home) */
-  const nav = document.querySelector('.dock');
+  /* header + dock: hide on scroll down, show on scroll up */
+  const bars = [document.querySelector('.dock'), document.querySelector('.case-nav')].filter(Boolean);
   let lastY = window.scrollY;
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     if (Math.abs(y - lastY) < 6) return;
-    nav.classList.toggle('is-hidden', y > lastY && y > 80);
+    bars.forEach((el) => el.classList.toggle('is-hidden', y > lastY && y > 80));
     lastY = y;
   }, { passive: true });
 })();

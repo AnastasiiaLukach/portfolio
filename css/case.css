@@ -8,8 +8,16 @@
 .case-page main { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter) 120px; }
 
 /* ---------- sticky nav (same look as the bottom dock, text instead of icons) ---------- */
-/* header & dock come from style.css (same as home) */
-.topbar-left { display: flex; align-items: center; gap: 14px; }
+/* header: back + Let's talk; sticks to the top, hides on scroll down */
+.case-nav {
+  position: sticky; top: 16px; z-index: 50;
+  max-width: var(--container); margin: 16px auto 0; padding: 0 var(--gutter);
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  transition: transform .45s var(--ease-out), opacity .3s;
+}
+.case-nav.is-hidden { transform: translateY(calc(-100% - 24px)); opacity: 0; pointer-events: none; }
+/* when the back arrow sits by "Contents", keep "Let's talk" on the right */
+@media (min-width: 1400px) { .case-nav { justify-content: flex-end; } }
 .case-back {
   width: 42px; height: 42px; flex: none; display: grid; place-items: center;
   border-radius: 50%; background: var(--surface); border: 1.5px solid var(--line); color: var(--ink);
@@ -31,7 +39,7 @@
 .ph-phone { aspect-ratio: 393 / 852; border-radius: 32px; background: var(--bg); }
 
 /* ---------- intro ---------- */
-.case-intro { padding-top: 110px; display: flex; flex-direction: column; gap: 20px; }
+.case-intro { padding-top: 40px; display: flex; flex-direction: column; gap: 20px; }
 .intro-card {
   display: flex; flex-direction: column; gap: 16px;
   padding: 48px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); /* white card like the home UI */
@@ -48,7 +56,7 @@
 
 /* ---------- side table of contents (fixed, left of the content grid) ---------- */
 .toc-side {
-  position: fixed; z-index: 40; top: 110px; /* level with the first frame */
+  position: fixed; z-index: 40; top: 98px; /* level with the first frame */
   left: max(24px, calc(50% - var(--container) / 2 - 196px)); width: 172px;
   display: flex; flex-direction: column; gap: 12px;
 }
@@ -152,7 +160,7 @@
 
 /* ---------- responsive ---------- */
 @media (max-width: 860px) {
-  .case-intro { padding-top: 96px; }
+  .case-intro { padding-top: 32px; }
   .title-star { width: 20px; right: -28px; }
       .intro-card { padding: 28px 20px 20px; }
   .intro-meta { grid-template-columns: 1fr 1fr; }
