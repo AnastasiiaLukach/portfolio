@@ -21,20 +21,20 @@
 /* ---------- placeholder frame ---------- */
 .ph {
   position: relative; display: grid; place-items: center; width: 100%;
-  border-radius: var(--r-lg); background: var(--surface-2);
+  border-radius: var(--r-lg); background: #fff;
   border: 1.5px dashed var(--grey-4); color: var(--ink-3);
   font-size: var(--fs-sm); font-weight: 500; text-align: center; padding: 12px;
 }
 .ph-16x9 { aspect-ratio: 16 / 9; }
-.ph-preview { aspect-ratio: 16 / 10; background: #fff; }
+.ph-preview { aspect-ratio: 16 / 10; background: var(--bg); }
 /* real phone proportions (iPhone 15: 393 × 852) */
-.ph-phone { aspect-ratio: 393 / 852; border-radius: 32px; background: #fff; }
+.ph-phone { aspect-ratio: 393 / 852; border-radius: 32px; background: var(--bg); }
 
 /* ---------- intro ---------- */
 .case-intro { padding-top: 110px; display: flex; flex-direction: column; gap: 20px; }
 .intro-card {
   display: flex; flex-direction: column; gap: 16px;
-  padding: 48px; border-radius: var(--r-lg); background: var(--surface-2);
+  padding: 48px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); /* white card like the home UI */
 }
 .intro-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .intro-card h1 { font-family: var(--display); font-size: var(--fs-display); line-height: 1.02; letter-spacing: -.035em; font-weight: 600; }
@@ -108,7 +108,7 @@
 .step > p { margin-bottom: 8px; }
 
 /* phones laid out on a grey panel, filling it edge to edge (minus padding) */
-.phone-panel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 40px; border-radius: var(--r-lg); background: var(--surface-2); }
+.phone-panel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 40px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); }
 .phone-panel-5 { grid-template-columns: repeat(5, 1fr); gap: 16px; padding: 32px; }
 
 .style-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
