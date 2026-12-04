@@ -65,7 +65,7 @@
   display: flex; align-items: center; height: 40px; padding: 0 16px; border-radius: var(--pill);
   font-size: var(--fs-sm); font-weight: 600; color: var(--ink-2); transition: background .2s, color .2s;
 }
-.toc-side ol a:hover { color: var(--ink); background: var(--bg); }
+.toc-side ol a:hover { color: var(--ink); background: var(--surface-2); }
 .toc-side ol a.is-active { color: #fff; background: var(--ink); }
 /* only where there is room beside the content */
 @media (max-width: 1399px) { .toc-side { display: none; } }
