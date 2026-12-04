@@ -20,21 +20,6 @@
 }
 .case-back svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .case-back:hover { transform: rotate(-5deg); }
-.case-tabs {
-  display: flex; gap: 6px; padding: 8px;
-  background: rgba(255,255,255,.72); backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4);
-  border: 1.5px solid var(--line); border-radius: 26px; box-shadow: var(--shadow-md);
-  overflow-x: auto; scrollbar-width: none;
-}
-.case-tabs::-webkit-scrollbar { display: none; }
-.case-tabs a {
-  height: 50px; padding: 0 18px; display: inline-flex; align-items: center; white-space: nowrap;
-  border-radius: 16px; background: var(--bg);
-  font-size: var(--fs-sm); font-weight: 600; color: var(--ink-3);
-  transition: background .2s, color .2s;
-}
-.case-tabs a:hover { background: #fff; color: var(--ink-2); }
-.case-tabs a.is-active { background: var(--accent-soft); color: var(--accent); }
 
 /* ---------- placeholder frame ---------- */
 .ph {
@@ -68,16 +53,14 @@
   left: max(24px, calc(50% - var(--container) / 2 - 196px)); width: 172px;
   display: flex; flex-direction: column; gap: 12px;
 }
-.toc-side .toc-title { font-size: var(--fs-sm); font-weight: 600; color: var(--ink-3); padding-left: 12px; }
+.toc-side .toc-title { font-family: var(--display); font-size: var(--fs-h4); font-weight: 600; color: var(--ink); padding: 0 12px 12px; border-bottom: 1.5px solid var(--line); }
 .toc-side ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
 .toc-side a {
   display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 12px; border-radius: 12px;
   font-size: var(--fs-sm); font-weight: 600; color: var(--ink-3); transition: background .2s, color .2s;
 }
-.toc-side a b { font-size: var(--fs-xs); font-weight: 600; font-variant-numeric: tabular-nums; color: var(--grey-4); }
 .toc-side a:hover { color: var(--ink); background: #fff; }
 .toc-side a.is-active { color: var(--accent); background: var(--accent-soft); }
-.toc-side a.is-active b { color: var(--accent); }
 /* only where there is room beside the content */
 @media (max-width: 1399px) { .toc-side { display: none; } }
 
@@ -137,19 +120,6 @@
 .swatch-tile span { font-size: var(--fs-xs); font-weight: 600; color: var(--ink); }
 .swatch-tile.is-dark span { color: #fff; }
 
-/* before / after: each half shows the whole screen with padding around it */
-.before-after { display: grid; grid-template-columns: 1fr 1fr; border-radius: var(--r-lg); overflow: hidden; border: 1.5px solid var(--line); }
-.ba { display: flex; flex-direction: column; gap: 32px; padding: 40px; }
-.ba-text { display: flex; flex-direction: column; gap: 8px; }
-.ba-before { background: #fff; }
-.ba-before .ph-phone { background: var(--surface-2); }
-.ba-after { background: var(--ink); }
-.ba-label { font-family: var(--display); font-size: var(--fs-h4); font-weight: 600; }
-.ba-after .ba-label { color: #fff; }
-.case-section .ba-after p { color: var(--ink-3); }
-.ph-on-dark { background: #2a2a2e !important; border-color: #4a4a52; color: var(--ink-3); }
-
-
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .stat { display: flex; flex-direction: column; gap: 6px; padding: 28px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); }
 .stat b { font-family: var(--display); font-size: var(--fs-h2); line-height: 1; letter-spacing: -.035em; font-weight: 600; color: var(--accent); }
@@ -181,20 +151,16 @@
   .case-nav { top: 10px; gap: 8px; }
   .case-talk { display: none; }
   .case-back { width: 44px; height: 44px; border-radius: 14px; }
-  .case-tabs { padding: 6px; border-radius: 20px; }
-  .case-tabs a { height: 40px; padding: 0 14px; border-radius: 14px; }
-  .intro-card { padding: 28px 20px 20px; }
+      .intro-card { padding: 28px 20px 20px; }
   .intro-meta { grid-template-columns: 1fr 1fr; }
   .bento-gal { grid-template-columns: 1fr; gap: 16px; }
   .bento-gal > * { grid-column: auto !important; }
-  .cols-2, .style-grid, .before-after, .stats { grid-template-columns: 1fr; gap: 24px; }
+  .cols-2, .style-grid, .stats { grid-template-columns: 1fr; gap: 24px; }
   .phone-panel { gap: 10px; padding: 16px; }
   .phone-panel .ph-phone { border-radius: 18px; }
   .phone-panel-5 { grid-template-columns: repeat(3, 1fr); }
   .phone-panel-5 .ph-phone:nth-child(n+4) { display: none; }
   .case-section { padding-top: 80px; gap: 24px; }
-  .ba { padding: 24px; }
-  .ba .ph-phone { width: 70%; margin: 0 auto; }
     .next-card { padding: 32px 24px; }
   .insight { padding: 48px 20px; }
 }
