@@ -11,8 +11,8 @@
   }, { rootMargin: '-40% 0px -55% 0px' });
   sections.forEach((s) => io.observe(s));
 
-  /* header + dock: hide on scroll down, show on scroll up */
-  const bars = [document.querySelector('.dock'), document.querySelector('.case-nav')].filter(Boolean);
+  /* header: hide on scroll down, show on scroll up */
+  const bars = [document.querySelector('.case-nav')].filter(Boolean);
   let lastY = window.scrollY;
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
