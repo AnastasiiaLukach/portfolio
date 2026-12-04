@@ -8,23 +8,15 @@
 .case-page main { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter) 120px; }
 
 /* ---------- sticky nav (same look as the bottom dock, text instead of icons) ---------- */
-.case-nav {
-  position: sticky; top: 16px; z-index: 50;
-  max-width: var(--container); margin: 16px auto 0; padding: 0 var(--gutter);
-  display: flex; align-items: center; justify-content: space-between; gap: 12px;
-  transition: transform .45s var(--ease-out), opacity .3s;
-}
-/* hides while scrolling down, comes back on scroll up (same as the home dock) */
-.case-nav.is-hidden { transform: translateY(calc(-100% - 24px)); opacity: 0; pointer-events: none; }
-/* secondary round button, same height as the "Let's talk" button */
+/* header & dock come from style.css (same as home) */
+.topbar-left { display: flex; align-items: center; gap: 14px; }
 .case-back {
   width: 42px; height: 42px; flex: none; display: grid; place-items: center;
   border-radius: 50%; background: var(--surface); border: 1.5px solid var(--line); color: var(--ink);
   transition: transform .45s var(--ease), border-color .2s;
 }
-.case-back:hover { border-color: var(--ink); }
 .case-back svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.case-back:hover { transform: rotate(-5deg); }
+.case-back:hover { transform: rotate(-5deg); border-color: var(--ink); }
 
 /* ---------- placeholder frame ---------- */
 .ph {
@@ -39,13 +31,15 @@
 .ph-phone { aspect-ratio: 393 / 852; border-radius: 32px; background: #fff; }
 
 /* ---------- intro ---------- */
-.case-intro { padding-top: 40px; display: flex; flex-direction: column; gap: 20px; }
+.case-intro { padding-top: 110px; display: flex; flex-direction: column; gap: 20px; }
 .intro-card {
   display: flex; flex-direction: column; gap: 16px;
   padding: 48px; border-radius: var(--r-lg); background: var(--surface-2);
 }
 .intro-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .intro-card h1 { font-family: var(--display); font-size: var(--fs-display); line-height: 1.02; letter-spacing: -.035em; font-weight: 600; }
+.title-wrap { position: relative; display: inline-block; }
+.title-star { position: absolute; width: 26px; top: -12px; right: -40px; fill: var(--ink); }
 .intro-date { font-size: var(--fs-lg); font-weight: 500; color: var(--ink-3); white-space: nowrap; }
 .intro-sub { font-size: var(--fs-lg); color: var(--ink-2); max-width: 560px; text-wrap: pretty; }
 .intro-meta { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 24px; margin: 8px 0 16px; }
@@ -54,18 +48,18 @@
 
 /* ---------- side table of contents (fixed, left of the content grid) ---------- */
 .toc-side {
-  position: fixed; z-index: 40; top: 98px; /* level with the first frame */
+  position: fixed; z-index: 40; top: 110px; /* level with the first frame */
   left: max(24px, calc(50% - var(--container) / 2 - 196px)); width: 172px;
   display: flex; flex-direction: column; gap: 12px;
 }
-.toc-side .toc-title { font-family: var(--display); font-size: var(--fs-h4); font-weight: 600; color: var(--ink); padding: 0 12px 12px; border-bottom: 1.5px solid var(--line); }
-.toc-side ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.toc-side .toc-title { font-family: var(--display); font-size: var(--fs-h4); font-weight: 600; color: var(--ink); padding-left: 4px; }
+.toc-side ol { list-style: none; margin: 0; padding: 5px; display: flex; flex-direction: column; gap: 2px; background: #fff; border: 1.5px solid var(--line); border-radius: 22px; }
 .toc-side a {
-  display: flex; align-items: center; gap: 10px; height: 36px; padding: 0 12px; border-radius: 12px;
-  font-size: var(--fs-sm); font-weight: 600; color: var(--ink-3); transition: background .2s, color .2s;
+  display: flex; align-items: center; height: 40px; padding: 0 16px; border-radius: var(--pill);
+  font-size: var(--fs-sm); font-weight: 600; color: var(--ink-2); transition: background .2s, color .2s;
 }
-.toc-side a:hover { color: var(--ink); background: #fff; }
-.toc-side a.is-active { color: var(--accent); background: var(--accent-soft); }
+.toc-side a:hover { color: var(--ink); background: var(--bg); }
+.toc-side a.is-active { color: #fff; background: var(--ink); }
 /* only where there is room beside the content */
 @media (max-width: 1399px) { .toc-side { display: none; } }
 
@@ -75,6 +69,8 @@
 .case-section h3 { font-family: var(--display); font-size: var(--fs-h3); line-height: 1.2; letter-spacing: -.02em; font-weight: 600; }
 .case-section p { color: var(--ink-2); max-width: 640px; text-wrap: pretty; }
 .section-intro { display: flex; flex-direction: column; gap: 12px; }
+.section-intro.center { align-items: center; text-align: center; }
+.section-intro.center p { margin: 0 auto; }
 .lead-sm { font-size: var(--fs-lg); }
 
 .cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
@@ -87,7 +83,7 @@
 .fig figcaption { font-size: var(--fs-sm); color: var(--ink-3); }
 .fig figcaption b { color: var(--ink); font-weight: 600; }
 
-.method-chips { list-style: none; margin: -8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.method-chips { list-style: none; margin: -8px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .method-chips li { padding: 9px 16px; border-radius: var(--pill); background: #fff; border: 1.5px solid var(--line); font-size: var(--fs-sm); font-weight: 600; }
 
 .insight {
@@ -153,8 +149,8 @@
 
 /* ---------- responsive ---------- */
 @media (max-width: 860px) {
-  .case-nav { top: 10px; gap: 8px; }
-  .case-talk { display: none; }
+  .case-intro { padding-top: 96px; }
+  .title-star { width: 20px; right: -28px; }
       .intro-card { padding: 28px 20px 20px; }
   .intro-meta { grid-template-columns: 1fr 1fr; }
   .bento-gal { grid-template-columns: 1fr; gap: 16px; }
