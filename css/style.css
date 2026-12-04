@@ -432,6 +432,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .contact-card::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background-image: radial-gradient(circle, rgba(255,255,255,.2) 1.2px, transparent 1.4px); background-size: 22px 22px;
+  /* dots fade out towards the centre so the text stays clean */
+  -webkit-mask-image: radial-gradient(ellipse at center, transparent 30%, #000 75%); mask-image: radial-gradient(ellipse at center, transparent 30%, #000 75%);
 }
 .contact-card > * { position: relative; }
 .contact-card .kicker { color: #fff; }
