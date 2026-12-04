@@ -1,7 +1,7 @@
 /* Case study page: highlight the section you're reading in the top nav. */
 (() => {
-  const links = [...document.querySelectorAll('.case-tabs a')];
-  const sections = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const links = [...document.querySelectorAll('.case-tabs a, .toc-side a')];
+  const sections = [...new Set(links.map((a) => a.getAttribute('href')))].map((h) => document.querySelector(h)).filter(Boolean);
 
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {

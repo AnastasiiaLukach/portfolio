@@ -31,10 +31,24 @@
       <a href="#research">Research</a>
       <a href="#design">Design</a>
       <a href="#testing">Testing</a>
+      <a href="#final">Final</a>
       <a href="#outcome">Outcome</a>
     </nav>
     <a href="index.html#contact" class="btn btn-dark btn-sm btn-tilt case-talk">Let's talk</a>
   </header>
+
+  <!-- ============ SIDE TABLE OF CONTENTS (sticks while scrolling) ============ -->
+  <nav class="toc-side" aria-label="Contents">
+    <span class="toc-title">Contents</span>
+    <ol>
+      <li><a href="#overview"><b>01</b>Overview</a></li>
+      <li><a href="#research"><b>02</b>Research</a></li>
+      <li><a href="#design"><b>03</b>Design</a></li>
+      <li><a href="#testing"><b>04</b>Testing</a></li>
+      <li><a href="#final"><b>05</b>Final design</a></li>
+      <li><a href="#outcome"><b>06</b>Outcome</a></li>
+    </ol>
+  </nav>
 
   <main>
 
@@ -54,18 +68,6 @@
         </dl>
         <div class="ph ph-preview"><span>Project preview · hero mockup</span></div>
       </div>
-
-      <!-- table of contents -->
-      <nav class="toc" aria-label="Contents">
-        <span class="toc-title">Contents</span>
-        <ol>
-          <li><a href="#overview"><b>01</b>Overview</a></li>
-          <li><a href="#research"><b>02</b>Research</a></li>
-          <li><a href="#design"><b>03</b>Design</a></li>
-          <li><a href="#testing"><b>04</b>Testing</a></li>
-          <li><a href="#outcome"><b>05</b>Outcome</a></li>
-        </ol>
-      </nav>
     </section>
 
     <!-- ============ 01 OVERVIEW ============ -->
@@ -202,8 +204,8 @@
       </div>
     </section>
 
-    <!-- ============ FINAL DESIGN ============ -->
-    <section class="case-section">
+    <!-- ============ 05 FINAL DESIGN ============ -->
+    <section class="case-section" id="final">
       <div class="section-intro">
         <h2>Final screens</h2>
         <p>The finished product, all key screens in one place.</p>
@@ -216,20 +218,36 @@
         <div class="ph ph-phone"><span>screen</span></div>
       </div>
 
-      <article class="feature">
-        <div class="feature-text">
-          <h3>Feature one</h3>
-          <p>What it does and which user problem it solves.</p>
-        </div>
-        <div class="ph ph-16x9"><span>feature detail</span></div>
-      </article>
-      <article class="feature">
-        <div class="feature-text">
-          <h3>Feature two</h3>
-          <p>A short explanation of the interaction and why it matters.</p>
-        </div>
-        <div class="ph ph-16x9"><span>feature detail</span></div>
-      </article>
+      <div class="bento-gal">
+          <figure class="bento-item b-big">
+            <div class="ph"><span>screen · home</span></div>
+            <figcaption><b>Home.</b> Main screen and daily overview</figcaption>
+          </figure>
+          <figure class="bento-item b-small">
+            <div class="ph"><span>screen</span></div>
+            <figcaption><b>Onboarding.</b> First steps in the app</figcaption>
+          </figure>
+          <figure class="bento-item b-small">
+            <div class="ph"><span>screen</span></div>
+            <figcaption><b>Empty state.</b> What users see before adding data</figcaption>
+          </figure>
+          <figure class="bento-item b-small b-left">
+            <div class="ph"><span>screen</span></div>
+            <figcaption><b>Settings.</b> Personal preferences</figcaption>
+          </figure>
+          <figure class="bento-item b-small b-left">
+            <div class="ph"><span>screen</span></div>
+            <figcaption><b>Notifications.</b> Gentle reminders</figcaption>
+          </figure>
+          <figure class="bento-item b-big b-right">
+            <div class="ph"><span>screen · key flow</span></div>
+            <figcaption><b>Key flow.</b> The main task from start to finish</figcaption>
+          </figure>
+          <figure class="bento-item b-full">
+            <div class="ph"><span>components</span></div>
+            <figcaption><b>Design system.</b> Components and tokens used across the product</figcaption>
+          </figure>
+      </div>
     </section>
 
     <!-- ============ 05 OUTCOME ============ -->
