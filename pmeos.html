@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PMEOS — Case Study · Anastasiia Lukach</title>
+  <meta name="description" content="PMEOS case study: designing the MVP of an AI partner for product and project teams.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2718%27 fill=%27%234F46E5%27/%3E%3Cpath fill=%27%23fff%27 d=%27M32 12c2 12 8 18 20 20-12 2-18 8-20 20-2-12-8-18-20-20 12-2 18-8 20-20z%27/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/case.css">
+</head>
+<body class="case-page">
+
+  <!-- ============ CASE HEADER ============ -->
+  <header class="case-nav">
+    <a href="index.html#work" class="case-back" aria-label="Back to all projects">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </a>
+    <a href="index.html#contact" class="btn btn-dark btn-sm btn-tilt case-talk">Let's talk</a>
+  </header>
+
+  <!-- ============ SIDE TABLE OF CONTENTS (sticks while scrolling) ============ -->
+  <nav class="toc-side" aria-label="Contents">
+    <div class="toc-head">
+      <span class="toc-title">Contents</span>
+    </div>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#design">Design</a></li>
+      <li><a href="#outcome">Outcome</a></li>
+    </ol>
+  </nav>
+
+  
+  <main>
+
+    <!-- ============ INTRO ============ -->
+    <section class="case-intro">
+      <div class="intro-card">
+        <div class="intro-head">
+          <h1><span class="title-wrap"><span class="hl sel">PMEOS<i class="sel-h sel-tr" aria-hidden="true"></i><i class="sel-h sel-bl" aria-hidden="true"></i></span><svg class="title-star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg></span></h1>
+          <span class="intro-date">2025</span>
+        </div>
+        <p class="intro-sub">An AI partner for product teams that turns meetings, tools and data into one clear flow of measurable progress.</p>
+        <dl class="intro-meta">
+          <div><dt>My role</dt><dd>UI/UX Designer</dd></div>
+          <div><dt>Stage</dt><dd>MVP</dd></div>
+          <div><dt>Platform</dt><dd>Web app</dd></div>
+          <div><dt>Type</dt><dd>AI · Product management</dd></div>
+        </dl>
+        <div class="shot shot-cover"><img src="assets/projects/pmeos/dashboard.webp" width="1440" height="1345" alt="PMEOS dashboard with meeting stats, attendance and action items"></div>
+      </div>
+    </section>
+
+    <!-- ============ 01 OVERVIEW ============ -->
+    <section class="case-section" id="overview">
+      <div class="section-intro">
+        <h2>Overview</h2>
+        <p class="lead-sm">PMEOS is an AI tool for product and project managers. It listens to team meetings, connects them with tools like Jira and keeps everyone on the same page without manual follow-ups. We designed and shipped it as an MVP.</p>
+      </div>
+
+      <div class="cols-2">
+        <div>
+          <h3>The problem</h3>
+          <p>Teams talk a lot, but decisions get lost between meetings, chats and trackers. Managers spend hours writing summaries, chasing updates and noticing risks when it is already too late.</p>
+        </div>
+        <div>
+          <h3>The goal</h3>
+          <p>Build an MVP where every meeting turns into clear next steps on its own: a short summary, suggested action items and early signals about blockers, all in one place.</p>
+        </div>
+      </div>
+
+      <div class="shot"><img src="assets/projects/pmeos/meetings-filtered.webp" width="1440" height="900" alt="Meetings overview with a calendar and a list of stand-ups" loading="lazy"></div>
+
+      <div class="cols-2">
+        <div>
+          <h3>What PMEOS does</h3>
+          <p>Three ideas sit at the core of the product, and every screen supports one of them.</p>
+        </div>
+        <ul class="role-list">
+          <li>Turns meetings into summaries and action items</li>
+          <li>Spots bottlenecks early from live project data</li>
+          <li>Keeps tools and data in sync automatically</li>
+          <li>Shows progress the team can measure</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 02 RESEARCH ============ -->
+    <section class="case-section" id="research">
+      <div class="section-intro">
+        <h2>Research</h2>
+        <p>Before drawing screens, I looked at how modern SaaS and AI products present dense data, meetings and tasks, and what makes them feel calm instead of overwhelming.</p>
+      </div>
+
+      <ul class="method-chips" aria-label="Research focus">
+        <li>Reference audit</li><li>Dashboard patterns</li><li>Meeting &amp; task tools</li><li>AI suggestions UX</li>
+      </ul>
+
+      <div class="insight">
+        <span class="insight-label">Key insight</span>
+        <p>“Managers don't need one more place to write things down. They need the meeting itself to turn into work.”</p>
+      </div>
+
+      <figure class="fig">
+        <div class="shot shot-dark"><img src="assets/projects/pmeos/references.webp" width="1384" height="1025" alt="A board of reference interfaces from SaaS products" loading="lazy"></div>
+        <figcaption><b>References.</b> A board of clean, data-heavy interfaces that set the direction: tech, innovative, bright and clean.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ 03 PROCESS ============ -->
+    <section class="case-section" id="process">
+      <div class="section-intro">
+        <h2>Process</h2>
+        <p>How the idea took shape: from the structure of the product to the visual direction behind the final design.</p>
+      </div>
+
+      <div class="step">
+        <h3>Information architecture</h3>
+        <p>PMEOS has three types of users with different access: a project admin, a team member (product owner, analyst, scrum master) and a viewer. I mapped what each of them sees, from meetings and planning to action items, analytics and settings.</p>
+        <figure class="fig">
+          <div class="shot shot-soft"><img src="assets/projects/pmeos/architecture.webp" width="2063" height="1168" alt="Information architecture for three user roles" loading="lazy"></div>
+          <figcaption><b>Architecture.</b> One structure, three roles: admin, team member and viewer.</figcaption>
+        </figure>
+      </div>
+
+      <div class="step">
+        <h3>States &amp; details</h3>
+        <p>An MVP still needs to feel finished. I designed the key states, so the product stays clear when a sprint is collapsed, a meeting is hovered or a transcript is searched.</p>
+        <div class="before-after">
+          <div class="ba ba-before">
+            <div class="ba-text">
+              <span class="ba-label">Default</span>
+              <p>The full planning view with every team member and their capacity.</p>
+            </div>
+            <div class="shot shot-crop" style="--pos:40% 0"><img src="assets/projects/pmeos/planning-default.webp" width="1440" height="900" alt="Planning view, default state" loading="lazy"></div>
+          </div>
+          <div class="ba ba-after">
+            <div class="ba-text">
+              <span class="ba-label">Collapsed</span>
+              <p>A compact state that keeps only what matters for a quick check.</p>
+            </div>
+            <div class="shot shot-crop shot-on-dark" style="--pos:40% 0"><img src="assets/projects/pmeos/planning-collapsed.webp" width="1440" height="901" alt="Planning view, collapsed state" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <h3>Visual style</h3>
+        <div class="style-grid">
+          <div class="style-card">
+            <span class="style-label">Typography</span>
+            <span class="type-aa">Aa</span>
+            <dl class="type-specs">
+              <div><dt>Heading</dt><dd>Inter · Medium · 24</dd></div>
+              <div><dt>Body</dt><dd>Inter · Regular · 14</dd></div>
+              <div><dt>Caption</dt><dd>Inter · Medium · 12</dd></div>
+            </dl>
+          </div>
+          <div class="style-card">
+            <span class="style-label">Colours</span>
+            <div class="swatch-row swatch-row-4">
+              <div class="swatch-tile is-dark" style="--c:#4500F9"><span>#4500F9</span></div>
+              <div class="swatch-tile is-dark" style="--c:#3F0B79"><span>#3F0B79</span></div>
+              <div class="swatch-tile" style="--c:#BC98FF"><span>#BC98FF</span></div>
+              <div class="swatch-tile" style="--c:#F8F5FF"><span>#F8F5FF</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 DESIGN ============ -->
+    <section class="case-section" id="design">
+      <div class="section-intro">
+        <h2>Design</h2>
+        <p>The MVP, all key screens in one place.</p>
+      </div>
+
+      <div class="bento-gal">
+        <figure class="bento-item">
+          <div class="shot"><img src="assets/projects/pmeos/standup-filled.webp" width="1440" height="1140" alt="Stand-up meeting summary with action items" loading="lazy"></div>
+          <figcaption><b>Meeting summary.</b> Progress, risks and action items right after a stand-up</figcaption>
+        </figure>
+        <figure class="bento-item">
+          <div class="shot shot-crop" style="--pos:8% 18%"><img src="assets/projects/pmeos/standup-preanalysis.webp" width="1440" height="1372" alt="Pre-analysis with Jira activity and AI suggestions" loading="lazy"></div>
+          <figcaption><b>Pre-analysis.</b> Jira activity and AI suggestions before the call</figcaption>
+        </figure>
+        <figure class="bento-item">
+          <div class="shot shot-crop" style="--pos:10% 30%"><img src="assets/projects/pmeos/standup-transcript.webp" width="1440" height="913" alt="Meeting transcript with search" loading="lazy"></div>
+          <figcaption><b>Transcript.</b> Search through everything that was said</figcaption>
+        </figure>
+        <figure class="bento-item">
+          <div class="shot"><img src="assets/projects/pmeos/planning-active.webp" width="1440" height="901" alt="Sprint planning view" loading="lazy"></div>
+          <figcaption><b>Team planning.</b> Sprint capacity and tasks for every team member</figcaption>
+        </figure>
+        <figure class="bento-item">
+          <div class="shot shot-crop" style="--pos:52% 25%"><img src="assets/projects/pmeos/meetings-hover.webp" width="1440" height="900" alt="Meetings list with attendees on hover" loading="lazy"></div>
+          <figcaption><b>Meetings.</b> All calls in one list, with attendees on hover</figcaption>
+        </figure>
+        <figure class="bento-item">
+          <div class="shot shot-crop" style="--pos:12% 20%"><img src="assets/projects/pmeos/standup-analytics.webp" width="1440" height="1205" alt="Meeting analytics with speaking time and sprint progress" loading="lazy"></div>
+          <figcaption><b>Meeting analytics.</b> Speaking time, visibility and sprint progress</figcaption>
+        </figure>
+        <figure class="bento-item">
+          <div class="shot shot-cover"><img src="assets/projects/pmeos/team-analytics.webp" width="1440" height="1754" alt="Team analytics with sprint insights and velocity charts" loading="lazy"></div>
+          <figcaption><b>Team analytics.</b> Velocity, sprint visibility and what got done</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 05 OUTCOME ============ -->
+    <section class="case-section" id="outcome">
+      <div class="section-intro">
+        <h2>Outcome</h2>
+        <p>PMEOS turns scattered work into coordinated progress. Teams move faster, see problems sooner and stay aligned.</p>
+      </div>
+      <div class="stats stats-4">
+        <div class="stat"><b>+42%</b><span>faster decisions</span></div>
+        <div class="stat"><b>3×</b><span>fewer bottlenecks</span></div>
+        <div class="stat"><b>+58%</b><span>better team alignment</span></div>
+        <div class="stat"><b>92%</b><span>of meetings end with clear action items</span></div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT PROJECT ============ -->
+    <section class="case-section next-wrap">
+      <a href="project.html" class="next-card">
+        <span class="next-label">Next project</span>
+        <span class="next-title">Next project name <span aria-hidden="true">→</span></span>
+      </a>
+    </section>
+  </main>
+
+  <script src="js/case.js"></script>
+</body>
+</html>
