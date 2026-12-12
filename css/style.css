@@ -307,6 +307,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .case-shot { position: absolute; height: auto; border-radius: 14px; background: #fff; box-shadow: var(--shadow-lg); transition: transform .6s var(--ease); }
 .case-1 .cs-1 { width: 52%; transform: translate(-28%, 0) rotate(-5deg); }
 .case-1 .cs-2 { width: 48%; transform: translate(40%, -4%) rotate(4deg); }
+.case-2 .cs-1 { width: 62%; transform: translate(-16%, 0) rotate(-4deg); }
+.case-2 .cs-2 { width: 22%; border-radius: 18px; transform: translate(150%, 6%) rotate(5deg); }
 .mock { position: absolute; background: #fff; box-shadow: var(--shadow-lg); display: flex; flex-direction: column; gap: 10px; padding: 16px; transition: transform .6s var(--ease); }
 .mock i { display: block; border-radius: 8px; background: var(--surface-2); }
 .mock-phone { width: 170px; height: 330px; border-radius: 30px; border: 6px solid var(--ink); }
