@@ -32,6 +32,7 @@
   font-size: var(--fs-sm); font-weight: 500; text-align: center; padding: 12px;
 }
 .ph-16x9 { aspect-ratio: 16 / 9; }
+.ph-sq { aspect-ratio: 1 / 1; }
 .ph-preview { aspect-ratio: 16 / 10; background: var(--bg); }
 /* real phone proportions (iPhone 15: 393 × 852) */
 .ph-phone { aspect-ratio: 393 / 852; border-radius: 32px; background: var(--bg); }
