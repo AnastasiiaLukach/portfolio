@@ -191,7 +191,6 @@
 }
 
 /* ---------- TrueMed theme ---------- */
-.case-truemed { --accent: #179895; --accent-2: #9ED8D3; --accent-deep: #183B43; }
 .case-truemed .shot { background: linear-gradient(180deg, #FBFBFB 0%, #BFE3DE 100%) border-box; }
 .case-truemed .shot-soft { background: #fff; }
 .tm-hero { padding: 24px 0 0; }
