@@ -190,6 +190,26 @@
   .showcase img { border-radius: var(--r-md); }
 }
 
+/* ---------- TrueMed theme ---------- */
+.case-truemed { --accent: #179895; --accent-2: #9ED8D3; --accent-deep: #183B43; }
+.case-truemed .shot { background: linear-gradient(180deg, #FBFBFB 0%, #BFE3DE 100%) border-box; }
+.case-truemed .shot-soft { background: #fff; }
+.tm-hero { padding: 24px 0 0; }
+.tm-mobile { padding: 32px 24px 0; }
+.tm-mobile img, .tm-hero img { box-shadow: none; border-radius: 0; }
+/* pages overview: tall page thumbnails that scroll on hover */
+.pages-grid { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.page-thumb { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.page-thumb figcaption { font-size: var(--fs-sm); font-weight: 600; color: var(--ink); }
+.pt-frame { height: 440px; overflow: hidden; border-radius: 10px; background: #fff; box-shadow: 0 1px 2px rgba(20,20,22,.06), 0 10px 28px rgba(20,20,22,.08); }
+.shot .pt-frame img { border-radius: 0; box-shadow: none; transition: transform 5s cubic-bezier(.4,0,.2,1); }
+.pt-frame:hover img { transform: translateY(calc(-100% + 440px)); }
+@media (max-width: 640px) {
+  .pages-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .pt-frame { height: 260px; }
+  .pt-frame:hover img { transform: translateY(calc(-100% + 260px)); }
+}
+
 /* ---------- final design bento (same rhythm as the projects grid on the home page) ---------- */
 .bento-gal { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
 .bento-item { margin: 0; display: flex; flex-direction: column; gap: 10px; }
