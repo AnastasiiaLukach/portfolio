@@ -70,6 +70,16 @@
 /* only where there is room beside the content */
 @media (max-width: 1399px) { .toc-side { display: none; } }
 
+/* wide layout (opt-in per page with body.case-wide): content runs from the
+   contents panel to the right edge, keeping the same side gap as the panel */
+@media (min-width: 1400px) {
+  .case-wide main, .case-wide .case-nav {
+    --toc-x: max(24px, calc(50% - var(--container) / 2 - 196px));
+    max-width: none; margin-left: 0; margin-right: 0;
+    padding-left: calc(var(--toc-x) + 172px + 64px); padding-right: var(--toc-x);
+  }
+}
+
 /* ---------- sections ---------- */
 .case-section { padding-top: 120px; scroll-margin-top: 90px; display: flex; flex-direction: column; gap: 32px; }
 .case-section h2 { font-family: var(--display); font-size: var(--fs-h2); line-height: 1.05; letter-spacing: -.035em; font-weight: 600; text-wrap: balance; }
