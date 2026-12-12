@@ -20,20 +20,4 @@
     bars.forEach((el) => el.classList.toggle('is-hidden', y > lastY && y > 80));
     lastY = y;
   }, { passive: true });
-
-  /* wide diagrams: start at the centre, drag sideways with the mouse */
-  document.querySelectorAll('.shot-pan').forEach((el) => {
-    const centre = () => { el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2; };
-    const img = el.querySelector('img');
-    if (img && !img.complete) img.addEventListener('load', centre, { once: true }); else centre();
-    let startX = 0, startLeft = 0, down = false;
-    el.addEventListener('pointerdown', (e) => {
-      if (e.pointerType !== 'mouse') return;
-      down = true; startX = e.clientX; startLeft = el.scrollLeft;
-      el.classList.add('is-dragging'); el.setPointerCapture(e.pointerId);
-    });
-    el.addEventListener('pointermove', (e) => { if (down) el.scrollLeft = startLeft - (e.clientX - startX); });
-    const up = () => { down = false; el.classList.remove('is-dragging'); };
-    el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
-  });
 })();
