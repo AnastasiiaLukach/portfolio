@@ -169,6 +169,11 @@
 .shot-dark { background: #121417; border-color: #121417; }
 .shot-dark img { box-shadow: none; border-radius: 6px; }
 
+/* desktop screens: one per row at full width, so the text in them stays readable */
+.bento-wide { grid-template-columns: 1fr; gap: 40px; }
+.ba-stack { grid-template-columns: 1fr; }
+.ba-stack .ba { gap: 24px; }
+
 /* ---------- next project ---------- */
 .next-card {
   display: flex; flex-direction: column; gap: 8px; padding: 48px; border-radius: var(--r-lg);
