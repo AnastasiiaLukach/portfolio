@@ -194,6 +194,8 @@
 .ba-stack { grid-template-columns: 1fr; }
 .ba-stack .ba { gap: 24px; }
 
+.hero-mockup { display: block; width: 100%; height: auto; margin: 8px 0 -48px; }
+
 /* ---------- next project ---------- */
 .next-card {
   display: flex; flex-direction: column; gap: 8px; padding: 48px; border-radius: var(--r-lg);
