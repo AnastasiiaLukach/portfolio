@@ -178,7 +178,6 @@
 .shot-pan { position: relative; padding: 0; overflow-x: auto; overflow-y: hidden; cursor: grab; scrollbar-width: thin; overscroll-behavior-x: contain; }
 .shot-pan.is-dragging { cursor: grabbing; }
 .shot-pan img { width: auto; height: 640px; max-width: none; border-radius: 0; box-shadow: none; user-select: none; -webkit-user-drag: none; }
-.shot-pan.was-moved 
 /* ---------- next project ---------- */
 .next-card {
   display: flex; flex-direction: column; gap: 8px; padding: 48px; border-radius: var(--r-lg);
