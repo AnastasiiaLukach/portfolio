@@ -128,6 +128,12 @@
 .swatch-tile span { font-size: var(--fs-xs); font-weight: 600; color: var(--ink); }
 .swatch-tile.is-dark span { color: #fff; }
 
+.style-wide { grid-column: 1 / -1; }
+.gradient-tile { min-height: 160px; border-radius: var(--r-md); background: var(--g); display: flex; align-items: flex-end; justify-content: space-between; padding: 12px; }
+.gradient-tile span { font-size: var(--fs-xs); font-weight: 600; color: var(--ink); }
+.gradient-tile span:last-child { color: #fff; }
+.pattern-img { display: block; width: 100%; height: auto; border-radius: var(--r-md); }
+
 /* before / after: each half shows the whole screen with padding around it */
 .before-after { display: grid; grid-template-columns: 1fr 1fr; border-radius: var(--r-lg); overflow: hidden; border: 1.5px solid var(--line); }
 .ba { display: flex; flex-direction: column; gap: 32px; padding: 40px; }
