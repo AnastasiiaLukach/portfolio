@@ -132,27 +132,24 @@
       <div class="step">
         <h3>States &amp; details</h3>
         <p>I designed every key state, so the product stays clear when a sprint is collapsed, a meeting is hovered or a transcript is searched.</p>
-        <div class="before-after ba-stack">
-          <div class="ba ba-before">
-            <div class="ba-text">
-              <span class="ba-label">Default</span>
-              <p>The full planning view with every team member and their capacity.</p>
+        <figure class="fig">
+          <div class="shot">
+            <div class="compare" style="--pos:50%">
+              <img src="assets/projects/pmeos/planning-default.webp" width="1440" height="900" alt="Planning view, default state" loading="lazy" draggable="false">
+              <img class="compare-top" src="assets/projects/pmeos/planning-collapsed.webp" width="1440" height="901" alt="Planning view, collapsed state" loading="lazy" draggable="false">
+              <input type="range" min="0" max="100" value="50" step="0.5" aria-label="Move to compare the default and collapsed states">
+              <span class="compare-line" aria-hidden="true"><span class="compare-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></span>
+              <span class="compare-tag compare-tag-l" aria-hidden="true">Default</span>
+              <span class="compare-tag compare-tag-r" aria-hidden="true">Collapsed</span>
             </div>
-            <div class="shot"><img src="assets/projects/pmeos/planning-default.webp" width="1440" height="900" alt="Planning view, default state" loading="lazy"></div>
           </div>
-          <div class="ba ba-after">
-            <div class="ba-text">
-              <span class="ba-label">Collapsed</span>
-              <p>A compact state that keeps only what matters for a quick check.</p>
-            </div>
-            <div class="shot shot-on-dark"><img src="assets/projects/pmeos/planning-collapsed.webp" width="1440" height="901" alt="Planning view, collapsed state" loading="lazy"></div>
-          </div>
-        </div>
+          <figcaption><b>Default vs collapsed.</b> Drag the slider: the full planning view with every team member on one side, a compact state for a quick check on the other.</figcaption>
+        </figure>
       </div>
 
       <div class="step">
         <h3>Visual style</h3>
-        <div class="style-grid">
+        <div class="style-grid style-grid-2-3">
           <div class="style-card">
             <span class="style-label">Typography</span>
             <span class="type-aa">Aa</span>
@@ -164,16 +161,13 @@
           </div>
           <div class="style-card">
             <span class="style-label">Colours</span>
-            <div class="swatch-row swatch-row-4">
+            <div class="swatch-row swatch-row-5">
               <div class="swatch-tile is-dark" style="--c:#4500F9"><span>#4500F9</span></div>
               <div class="swatch-tile is-dark" style="--c:#3F0B79"><span>#3F0B79</span></div>
               <div class="swatch-tile" style="--c:#BC98FF"><span>#BC98FF</span></div>
               <div class="swatch-tile" style="--c:#F8F5FF"><span>#F8F5FF</span></div>
+              <div class="swatch-tile swatch-gradient is-dark" style="--c:linear-gradient(236deg, #4500F9, #BC98FF)"><span>Gradient</span></div>
             </div>
-          </div>
-          <div class="style-card style-wide">
-            <span class="style-label">Gradient</span>
-            <div class="gradient-tile" style="--g:linear-gradient(236deg, #4500F9, #BC98FF)"><span>#BC98FF</span><span>#4500F9</span></div>
           </div>
           <div class="style-card style-wide">
             <span class="style-label">Pattern</span>

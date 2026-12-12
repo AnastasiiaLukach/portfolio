@@ -20,4 +20,12 @@
     bars.forEach((el) => el.classList.toggle('is-hidden', y > lastY && y > 80));
     lastY = y;
   }, { passive: true });
+
+  /* compare slider: the range input sets where the two screens meet */
+  document.querySelectorAll('.compare').forEach((box) => {
+    const range = box.querySelector('input[type="range"]');
+    const set = () => box.style.setProperty('--pos', `${range.value}%`);
+    range.addEventListener('input', set);
+    set();
+  });
 })();
