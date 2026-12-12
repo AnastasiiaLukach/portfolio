@@ -78,6 +78,7 @@
     max-width: none; margin-left: 0; margin-right: 0;
     padding-left: calc(var(--toc-x) + 172px + 64px); padding-right: var(--toc-x);
   }
+  .case-wide .case-nav { padding-left: var(--toc-x); } /* back arrow sits above Contents */
 }
 
 /* ---------- sections ---------- */
