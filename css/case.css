@@ -190,10 +190,10 @@
 }
 
 /* ---------- TrueMed theme ---------- */
-.case-truemed .shot { background: linear-gradient(180deg, #FBFBFB 0%, #BFE3DE 100%) border-box; }
+.case-truemed .shot { background: linear-gradient(180deg, #F3FAF9 0%, #CDE9E5 100%) padding-box; border-color: #C9E2DE; }
 .case-truemed .shot-soft { background: #fff; }
 .case-truemed .shot.bg-cream { background: #F5FAEE; border-color: #E6EEDB; }
-.case-truemed .shot.bg-mint { background: linear-gradient(180deg, #FBFBFB 0%, #BFE3DE 100%) border-box; }
+.case-truemed .shot.bg-mint { background: linear-gradient(180deg, #F3FAF9 0%, #CDE9E5 100%) padding-box; border-color: #C9E2DE; }
 .case-truemed .shot.bg-dark { background: #183B43; border-color: #183B43; }
 .case-truemed .shot.bg-ink { background: #0A191C; border-color: #0A191C; }
 .tm-hero { padding: 24px 0 0; }
@@ -233,7 +233,7 @@
 .shot-on-dark { background: #2a2a2e; border-color: #4a4a52; }
 .stats-4 { grid-template-columns: repeat(4, 1fr); }
 .swatch-row-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-.swatch-gradient { background: var(--c); border-color: transparent; }
+.swatch-gradient { background: var(--c); }
 .style-grid-2-3 { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
 .swatch-row-5 .swatch-tile { padding: 10px; }
 .shot-dark { background: #121417; border-color: #121417; }
