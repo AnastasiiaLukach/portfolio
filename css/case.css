@@ -246,6 +246,17 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 .case-mo .shot.mo-violet { border-color: #E9DBF3; }
 .case-mo .shot.mo-hero { border-color: var(--line); }
 .case-mo .showcase > img { border: 1.5px solid var(--line); }
+.case-pleso .shot { padding: 0; background: #E6F4F8; border-color: #D3E9F0; }
+.case-pleso .shot img { border-radius: 0; box-shadow: none; }
+.case-pleso .shot.pl-pink { border-color: #F6D9E1; }
+.case-pleso .shot.pl-mint { border-color: #CCEBE4; }
+.case-pleso .shot.pl-sky { border-color: #CFE3F3; }
+.case-pleso .shot.pl-lilac { border-color: #E2DDF6; }
+.case-pleso .shot.pl-peach { border-color: #F3E1C3; }
+.case-pleso .shot.pl-night { border-color: #2B1F3A; }
+.case-pleso .shot.pl-dark { border-color: #15151B; }
+.case-pleso .shot.pl-hero { border-color: var(--line); }
+.case-pleso .showcase > img { border: 1.5px solid var(--line); }
 /* client quote: bright card in the style of the home contact block */
 .quote { position: relative; overflow: hidden; margin: 0; padding: clamp(40px, 6vw, 80px) clamp(24px, 6vw, 88px); border-radius: var(--r-xl); background: var(--accent); color: #fff; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .quote::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(circle, rgba(255,255,255,.22) 1.2px, transparent 1.4px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(ellipse at center, transparent 35%, #000 80%); mask-image: radial-gradient(ellipse at center, transparent 35%, #000 80%); }
@@ -260,11 +271,24 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 .quote-ava { width: 48px; height: 48px; border-radius: 16px; display: grid; place-items: center; background: #fff; color: var(--accent); font-family: var(--display); font-weight: 700; transform: rotate(-6deg); }
 /* process steps as numbered cards */
 .proc-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.proc-steps li { display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); }
+.proc-steps li { display: flex; flex-direction: column; gap: 12px; padding: 28px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); transition: background-color .35s var(--ease), border-color .35s var(--ease), color .35s var(--ease); }
+.proc-steps h3, .proc-steps p, .proc-num { transition: color .35s var(--ease), background-color .35s var(--ease), transform .45s var(--ease); }
+.proc-steps li:hover { background: var(--accent); border-color: var(--accent); }
+.proc-steps li:hover h3 { color: #fff; }
+.proc-steps li:hover p { color: rgba(255,255,255,.82); }
+.proc-steps li:hover .proc-num { background: #fff; color: var(--accent); transform: rotate(-10deg) scale(1.06); }
+.proc-steps li:nth-child(2):hover { background: var(--ink); border-color: var(--ink); }
+.proc-steps li:nth-child(2):hover .proc-num { color: var(--ink); }
+.proc-steps li:nth-child(3):hover { background: var(--accent-2); border-color: var(--accent-2); }
+.proc-steps li:nth-child(3):hover h3 { color: var(--ink); }
+.proc-steps li:nth-child(3):hover p { color: var(--ink-2); }
+.proc-steps li:nth-child(3):hover .proc-num { background: var(--ink); color: #fff; }
 .proc-steps li:nth-child(2) { background: var(--accent-soft); border-color: transparent; }
 .proc-num { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 12px; background: var(--accent); color: #fff; font-family: var(--display); font-weight: 700; font-size: 15px; }
 .proc-steps li:nth-child(2) .proc-num { background: var(--ink); transform: rotate(6deg); }
 .proc-steps li:nth-child(3) .proc-num { background: var(--accent-2); color: var(--ink); transform: rotate(-6deg); }
+.proc-steps li:nth-child(2):hover .proc-num { background: #fff; color: var(--ink); transform: rotate(-10deg) scale(1.06); }
+.proc-steps li:nth-child(3):hover .proc-num { transform: rotate(-10deg) scale(1.06); }
 .proc-steps h3 { margin: 0; }
 .proc-steps p { margin: 0; color: var(--ink-2); }
 @media (max-width: 900px) { .proc-steps { grid-template-columns: 1fr; } }
