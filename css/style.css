@@ -273,7 +273,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .case-blob {
   position: absolute; z-index: 1; width: 170%; max-width: none; left: -35%; top: -40%;
   fill: var(--blob); transform: scale(0) rotate(-20deg); transform-origin: 25% 85%;
-  transition: transform 1.3s var(--ease-out);
+  transition: transform .8s var(--ease-out);
 }
 .case-info { position: relative; z-index: 2; padding: 28px 32px; }
 .case-info h3 { font-family: var(--display); font-size: var(--fs-h3); font-weight: 600; letter-spacing: -.03em; }
@@ -284,13 +284,15 @@ h1, h2, h3, h4, p { margin: 0; }
   transition: max-height .5s var(--ease-out), opacity .3s, margin .4s;
 }
 @media (hover: hover) {
-  .case-main:hover .case-blob { transform: scale(1.7) rotate(0deg); }
+  .case-main:hover .case-blob { transform: scale(1) rotate(0deg); }
+  .case-main:hover { background-color: var(--blob); transition: background-color .25s linear .45s; }
   .case-main:hover .case-visual { opacity: 0; transform: scale(.94); }
   .case-main:hover .case-desc { max-height: 120px; opacity: 1; margin-top: 8px; }
   .case-main:hover .case-info h3 span { color: var(--ink-2); }
 }
 @media (hover: none) { .case-desc { max-height: none; opacity: 1; margin-top: 6px; color: var(--ink-2); font-size: var(--fs-sm); } }
-.case-main:focus-visible .case-blob { transform: scale(1.7); }
+.case-main:focus-visible .case-blob { transform: scale(1); }
+.case-main:focus-visible { background-color: var(--blob); }
 .case-main:focus-visible .case-desc { max-height: 120px; opacity: 1; margin-top: 8px; }
 
 .case-side { display: grid; grid-template-rows: 1fr 1fr; gap: 20px; }
