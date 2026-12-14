@@ -202,6 +202,10 @@
 .case-remedi .shot.bg-light { background: #F4F6F8; border-color: #E6E8ED; }
 .case-remedi .shot.bg-navy { background: #001D3D; border-color: #001D3D; }
 .case-remedi .shot.bg-sky { background: #E8EEFD; border-color: #D6E0FA; }
+.case-oleria .shot { background: linear-gradient(180deg, #FFFBEF 0%, #FBE9C6 100%) padding-box; border-color: #F1DFBC; }
+.case-oleria .shot.bg-light { background: #F5F4F2; border-color: #E8E5E0; }
+.case-oleria .shot.tm-hero { background: linear-gradient(135deg, #FFF8EA 0%, #FDE3C2 100%) padding-box; }
+.ol-gradient { height: 72px; border-radius: 14px; margin-top: 12px; background: linear-gradient(90deg, #A2EDE5 0%, #CDF7BB 30%, #ECEE93 55%, #F7CC69 78%, #FBA731 100%); }
 .shot.tm-hero { padding: 24px 0 0; }
 .shot.tm-mobile { padding: 32px 24px 0; }
 .shot.tm-mobile img, .shot.tm-hero img { box-shadow: none; border-radius: 0; }

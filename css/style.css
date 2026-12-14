@@ -342,8 +342,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .mock-tiles { position: relative; display: grid; grid-template-columns: repeat(3, 70px); gap: 12px; padding: 18px; border-radius: 26px; transform: rotate(-6deg); }
 .mock-tiles i { height: 70px; border-radius: 18px; background: var(--c); border: 1.5px solid var(--line); }
 
-.case-4 .m1 { transform: translate(-50px, 10px) rotate(-3deg); }
-.case-4 .m2 { transform: translate(200px, -10px) rotate(7deg); width: 150px; height: 290px; }
+.case-4 .cs-1 { width: 62%; transform: translate(-16%, 0) rotate(-4deg); }
+.case-4 .cs-2 { width: 22%; border-radius: 18px; transform: translate(150%, 6%) rotate(5deg); }
 
 /* ---------- about ---------- */
 .about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
