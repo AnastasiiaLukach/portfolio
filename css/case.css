@@ -205,6 +205,9 @@
 .case-oleria .shot { background: linear-gradient(180deg, #FFFBEF 0%, #FBE9C6 100%) padding-box; border-color: #F1DFBC; }
 .case-oleria .shot.bg-light { background: #F5F4F2; border-color: #E8E5E0; }
 .case-oleria .shot.tm-hero { background: linear-gradient(135deg, #FFF8EA 0%, #FDE3C2 100%) padding-box; }
+.case-athletix .shot.bg-light { background: #F3F2F8; border-color: #E5E3EF; }
+.ax-compare { display: grid; gap: 40px; }
+.shot > .compare { width: 100%; }
 .ol-gradient { height: 72px; border-radius: 14px; margin-top: 12px; background: linear-gradient(90deg, #A2EDE5 0%, #CDF7BB 30%, #ECEE93 55%, #F7CC69 78%, #FBA731 100%); }
 .shot.tm-hero { padding: 24px 0 0; }
 .shot.tm-mobile { padding: 32px 24px 0; }
