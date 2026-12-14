@@ -197,6 +197,11 @@
 .case-truemed .shot.bg-mint { background: linear-gradient(180deg, #F3FAF9 0%, #CDE9E5 100%) padding-box; border-color: #C9E2DE; }
 .case-truemed .shot.bg-dark { background: #183B43; border-color: #183B43; }
 .case-truemed .shot.bg-ink { background: #0A191C; border-color: #0A191C; }
+/* ---------- Remedi theme ---------- */
+.case-remedi .shot { background: linear-gradient(180deg, #F2F8F8 0%, #CFE6E4 100%) padding-box; border-color: #C6DFDC; }
+.case-remedi .shot.bg-light { background: #F4F6F8; border-color: #E6E8ED; }
+.case-remedi .shot.bg-navy { background: #001D3D; border-color: #001D3D; }
+.case-remedi .shot.bg-sky { background: #E8EEFD; border-color: #D6E0FA; }
 .shot.tm-hero { padding: 24px 0 0; }
 .shot.tm-mobile { padding: 32px 24px 0; }
 .shot.tm-mobile img, .shot.tm-hero img { box-shadow: none; border-radius: 0; }
