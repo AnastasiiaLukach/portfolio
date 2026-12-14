@@ -217,6 +217,8 @@
 .case-steno .shot.bg-sky { background: #E3F6F7; border-color: #C9EBEE; }
 .case-steno .shot.tm-hero, .case-steno .shot.tm-mobile { background: linear-gradient(180deg, #F2FBFB 0%, #C7EEF1 100%) padding-box; border-color: #BCE4E8; }
 .case-steno .shot.st-motion { background: #034D57; border-color: #034D57; }
+.case-steno .shot.st-flush { padding: 0; border: 0; background: none; }
+.case-steno .shot.st-flush img { border-radius: var(--r-lg); box-shadow: none; }
 /* StenoHealth: pinned features panel, cards scroll inside it */
 .st-scroll { height: 280vh; }
 .st-sticky { position: sticky; top: max(72px, calc(50vh - 300px)); }
