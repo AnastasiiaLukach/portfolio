@@ -198,9 +198,9 @@
 .case-truemed .shot.bg-mint { background: linear-gradient(180deg, #F3FAF9 0%, #CDE9E5 100%) padding-box; border-color: #C9E2DE; }
 .case-truemed .shot.bg-dark { background: #183B43; border-color: #183B43; }
 .case-truemed .shot.bg-ink { background: #0A191C; border-color: #0A191C; }
-.tm-hero { padding: 24px 0 0; }
-.tm-mobile { padding: 32px 24px 0; }
-.tm-mobile img, .tm-hero img { box-shadow: none; border-radius: 0; }
+.shot.tm-hero { padding: 24px 0 0; }
+.shot.tm-mobile { padding: 32px 24px 0; }
+.shot.tm-mobile img, .shot.tm-hero img { box-shadow: none; border-radius: 0; }
 /* pages overview: tall page thumbnails that scroll on hover */
 .pages-grid { width: 100%; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; align-items: start; }
 .page-thumb { margin: 0; display: flex; flex-direction: column; gap: 10px; }
