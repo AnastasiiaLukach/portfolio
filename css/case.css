@@ -94,6 +94,8 @@
 
 .cols-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
 .cols-2 > div { display: flex; flex-direction: column; gap: 10px; }
+.cols-cards { gap: 16px; align-items: stretch; }
+.cols-cards > div { padding: 32px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); }
 .role-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 8px; }
 .role-list li { display: flex; align-items: center; gap: 10px; font-weight: 500; }
 .role-list li::before { content: ""; width: 16px; height: 16px; flex: none; background: var(--accent); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z'/%3E%3C/svg%3E") center / contain no-repeat; }
@@ -265,6 +267,8 @@
   .bento-gal { grid-template-columns: 1fr; gap: 16px; }
   .bento-gal > * { grid-column: auto !important; }
   .cols-2, .style-grid, .before-after, .stats { grid-template-columns: 1fr; gap: 24px; }
+  .cols-cards { gap: 12px; }
+  .cols-cards > div { padding: 24px 20px; }
   .ba { padding: 24px; }
   .ba .ph-phone { width: 70%; margin: 0 auto; }
   .phone-panel { gap: 10px; padding: 16px; }
