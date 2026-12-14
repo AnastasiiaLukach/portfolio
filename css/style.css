@@ -354,7 +354,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .case-7 .cs-1 { width: 62%; transform: translate(-16%, 0) rotate(-4deg); }
 .case-7 .cs-2 { width: 22%; border-radius: 18px; transform: translate(150%, 6%) rotate(5deg); }
 .case-8 .cs-1 { width: 62%; transform: translate(-16%, 0) rotate(-4deg); }
-.case-8 .cs-2 { width: 34%; border-radius: 18px; transform: translate(78%, 14%) rotate(5deg); }
+.case-8 .cs-2 { width: 38%; border-radius: 0; background: none; box-shadow: none; filter: drop-shadow(0 18px 30px rgba(30,27,75,.14)); transform: translate(66%, 14%) rotate(5deg); }
 .case-9 .cs-1 { width: 40%; border-radius: 18px; transform: translate(-40%, 0) rotate(-4deg); }
 .case-9 .cs-2 { width: 22%; border-radius: 18px; transform: translate(85%, 6%) rotate(5deg); }
 
