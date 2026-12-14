@@ -217,9 +217,23 @@
 .case-steno .shot.bg-sky { background: #E3F6F7; border-color: #C9EBEE; }
 .case-steno .shot.tm-hero, .case-steno .shot.tm-mobile { background: linear-gradient(180deg, #F2FBFB 0%, #C7EEF1 100%) padding-box; border-color: #BCE4E8; }
 .case-steno .shot.st-motion { background: #034D57; border-color: #034D57; }
-.motion { display: grid; width: 100%; }
-.motion img { grid-area: 1 / 1; opacity: 0; transition: opacity .7s ease; }
-.motion img.is-on { opacity: 1; }
+/* StenoHealth: pinned features panel, cards scroll inside it */
+.st-scroll { height: 280vh; }
+.st-sticky { position: sticky; top: max(72px, calc(50vh - 300px)); }
+.st-feat { width: 100%; display: grid; grid-template-columns: 24% 1fr; gap: 20px 3%; padding: 8px 4px; color: #fff; }
+main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-align: center; font-family: var(--display); font-size: clamp(20px, 2.4vw, 32px); line-height: 1.2; color: #fff; }
+.st-tabs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.st-tabs li { padding: 10px 16px; border-radius: 999px; background: #045A66; font-size: var(--fs-sm); color: #E6F4F5; transition: background .3s, color .3s; }
+.st-tabs li.is-on { background: #FCF1DE; color: #034D57; }
+.st-view { overflow: hidden; border-radius: 14px; aspect-ratio: 2042 / 1000; }
+.st-track { display: flex; flex-direction: column; gap: 14px; will-change: transform; }
+.st-sticky figcaption { margin-top: 12px; }
+.st-track img { display: block; width: 100%; height: auto; border-radius: 14px; }
+@media (max-width: 700px) {
+  .st-scroll { height: 240vh; }
+  .st-feat { grid-template-columns: 1fr; }
+  .st-tabs { display: none; }
+}
 .ol-gradient { height: 72px; border-radius: 14px; margin-top: 12px; background: linear-gradient(90deg, #A2EDE5 0%, #CDF7BB 30%, #ECEE93 55%, #F7CC69 78%, #FBA731 100%); }
 .shot.tm-hero { padding: 24px 0 0; }
 .shot.tm-mobile { padding: 32px 24px 0; }
