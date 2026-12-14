@@ -236,6 +236,21 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
   .st-feat { grid-template-columns: 1fr; }
   .st-tabs { display: none; }
 }
+/* Mo: flush tiles, the image carries its own tint */
+.case-mo .shot { padding: 0; background: #F1EEFC; border-color: #E4DFF8; }
+.case-mo .shot img { border-radius: 0; box-shadow: none; }
+.case-mo .shot.mo-pink { border-color: #F4DDE7; }
+.case-mo .shot.mo-mint { border-color: #D3EDE2; }
+.case-mo .shot.mo-peach { border-color: #F3DFCF; }
+.case-mo .shot.mo-sky { border-color: #D6E2F4; }
+.case-mo .shot.mo-violet { border-color: #E9DBF3; }
+.case-mo .shot.mo-hero { border-color: var(--line); }
+.case-mo .showcase > img { border: 1.5px solid var(--line); }
+/* client quote */
+.quote { margin: 0; padding: clamp(28px, 4vw, 56px); border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); }
+.quote blockquote { margin: 0 0 24px; font-family: var(--display); font-size: clamp(20px, 2.2vw, 28px); line-height: 1.35; letter-spacing: -.01em; color: var(--ink); }
+.quote figcaption { display: flex; flex-direction: column; gap: 2px; font-size: var(--fs-sm); color: var(--ink-3); }
+.quote figcaption b { color: var(--ink); font-weight: 600; }
 .ol-gradient { height: 72px; border-radius: 14px; margin-top: 12px; background: linear-gradient(90deg, #A2EDE5 0%, #CDF7BB 30%, #ECEE93 55%, #F7CC69 78%, #FBA731 100%); }
 .shot.tm-hero { padding: 24px 0 0; }
 .shot.tm-mobile { padding: 32px 24px 0; }
