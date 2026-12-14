@@ -271,8 +271,8 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* the colour blob that floods the card on hover */
 .case-blob {
-  position: absolute; z-index: 1; width: 170%; max-width: none; left: -35%; top: -40%;
-  fill: var(--blob); transform: scale(0) rotate(-20deg); transform-origin: 25% 85%;
+  position: absolute; z-index: 1; width: 260%; max-width: none; left: 50%; top: 50%; margin: -130% 0 0 -130%;
+  fill: var(--blob); transform: scale(0) rotate(-20deg); transform-origin: 38% 62%;
   transition: transform .8s var(--ease-out);
 }
 .case-info { position: relative; z-index: 2; padding: 28px 32px; }
