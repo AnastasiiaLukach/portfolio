@@ -240,6 +240,7 @@
 .swatch-row-5 .swatch-tile { padding: 10px; }
 .shot-dark { background: #121417; border-color: #121417; }
 .shot-dark img { box-shadow: none; border-radius: 6px; }
+.shot.shot-board img { box-shadow: none; border-radius: 0; }
 
 /* desktop screens: one per row at full width, so the text in them stays readable */
 .bento-wide { grid-template-columns: 1fr; gap: 40px; }
