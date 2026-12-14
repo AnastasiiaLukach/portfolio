@@ -177,7 +177,7 @@
 .stat span { font-size: var(--fs-sm); color: var(--ink-2); }
 
 /* ---------- design showcase: element tiles on brand backgrounds (exported from Figma) ---------- */
-.showcase { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.showcase { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 16px; align-items: start; }
 .showcase img { display: block; width: 100%; height: auto; border-radius: var(--r-lg); transition: transform .5s var(--ease); }
 .showcase .sc-wide { grid-column: 1 / -1; }
 .sc-screen { margin: 0; display: flex; flex-direction: column; gap: 10px; }
@@ -185,7 +185,6 @@
 .sc-screen .shot img { border-radius: 12px; }
 .sc-screen figcaption { font-size: var(--fs-sm); color: var(--ink-3); }
 .sc-screen figcaption b { color: var(--ink); font-weight: 600; }
-.showcase > img + .sc-screen, .showcase > .sc-screen + img { margin-top: 8px; }
 @media (max-width: 640px) {
   .showcase { grid-template-columns: 1fr; gap: 12px; }
   .showcase img { border-radius: var(--r-md); }
