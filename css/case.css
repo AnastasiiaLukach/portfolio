@@ -208,6 +208,9 @@
 .case-athletix .shot.bg-light { background: #F3F2F8; border-color: #E5E3EF; }
 .ax-compare { display: grid; gap: 40px; }
 .shot > .compare { width: 100%; }
+.case-colmex .shot { background: linear-gradient(180deg, #F2FBFB 0%, #CBEDEC 100%) padding-box; border-color: #BFE4E3; }
+.case-colmex .shot.bg-light { background: #F1F3F5; border-color: #E3E6EA; }
+.case-colmex .shot.tm-hero, .case-colmex .shot.tm-mobile { background: linear-gradient(180deg, #F4FDF8 0%, #D5F4E6 100%) padding-box; border-color: #C5EBD9; }
 .ol-gradient { height: 72px; border-radius: 14px; margin-top: 12px; background: linear-gradient(90deg, #A2EDE5 0%, #CDF7BB 30%, #ECEE93 55%, #F7CC69 78%, #FBA731 100%); }
 .shot.tm-hero { padding: 24px 0 0; }
 .shot.tm-mobile { padding: 32px 24px 0; }
