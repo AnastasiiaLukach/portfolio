@@ -211,6 +211,15 @@
 .case-colmex .shot { background: linear-gradient(180deg, #F2FBFB 0%, #CBEDEC 100%) padding-box; border-color: #BFE4E3; }
 .case-colmex .shot.bg-light { background: #F1F3F5; border-color: #E3E6EA; }
 .case-colmex .shot.tm-hero, .case-colmex .shot.tm-mobile { background: linear-gradient(180deg, #F4FDF8 0%, #D5F4E6 100%) padding-box; border-color: #C5EBD9; }
+.case-steno .shot { background: linear-gradient(180deg, #FFFBF4 0%, #FCEBD3 100%) padding-box; border-color: #F2DFC4; }
+.case-steno .shot.bg-light { background: #F3F6F6; border-color: #E2E9EA; }
+.case-steno .shot.bg-cream { background: #FCF1DE; border-color: #F0DFC2; }
+.case-steno .shot.bg-sky { background: #E3F6F7; border-color: #C9EBEE; }
+.case-steno .shot.tm-hero, .case-steno .shot.tm-mobile { background: linear-gradient(180deg, #F2FBFB 0%, #C7EEF1 100%) padding-box; border-color: #BCE4E8; }
+.case-steno .shot.st-motion { background: #034D57; border-color: #034D57; }
+.motion { display: grid; width: 100%; }
+.motion img { grid-area: 1 / 1; opacity: 0; transition: opacity .7s ease; }
+.motion img.is-on { opacity: 1; }
 .ol-gradient { height: 72px; border-radius: 14px; margin-top: 12px; background: linear-gradient(90deg, #A2EDE5 0%, #CDF7BB 30%, #ECEE93 55%, #F7CC69 78%, #FBA731 100%); }
 .shot.tm-hero { padding: 24px 0 0; }
 .shot.tm-mobile { padding: 32px 24px 0; }
