@@ -167,7 +167,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .fc-cursor path { fill: var(--ink); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
 .folder-cursor:hover .fc-cursor { transform: rotate(14deg) translate(-4px, -4px); }
 @media (max-width: 860px) { .folder-cursor { display: none; } }
-.hello { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-md); font-weight: 500; color: var(--ink-3); margin-bottom: -6px; }
+.hello { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-md); font-weight: 500; color: var(--ink-3); margin-bottom: -18px; }
 .hello-role { color: var(--ink-3); }
 .hero-title {
   font-family: var(--display);
