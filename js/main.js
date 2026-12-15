@@ -7,11 +7,11 @@
   /* ---------- texts used by interactions (edit here) ---------- */
   const TEXT = {
     facts: [
-      'I can spend hours aligning a pixel grid.',
-      'My favorite shortcut is ⌘ + Z (not only in Figma).',
-      'I collect screenshots of beautiful interfaces.',
-      'My best ideas come during long walks.',
-      'We will replace these with your real facts.'
+      'I share my home with three cats and a dog, so my desk is never really mine.',
+      "I've been skiing and snowboarding, and I still can't pick a favourite.",
+      'I spent 1.5 years learning cartoon 3D animation. Bringing characters to life is my hobby now.',
+      "I've designed mascots for brands, and I get attached to every single one.",
+      "I always carry a sketchbook, even when I'm travelling."
     ],
     copied: 'Email copied ✓'
   };
