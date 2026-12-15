@@ -241,7 +241,7 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* ---------- marquee ---------- */
 .marquee { overflow: hidden; padding: 10px 0; margin: 0 0 40px; background: var(--ink); color: var(--bg); }
-.marquee-track { display: flex; width: max-content; gap: 28px; align-items: center; animation: marquee 128s linear infinite; font-weight: 600; font-size: var(--fs-md); letter-spacing: -.01em; }
+.marquee-track { display: flex; width: max-content; gap: 28px; align-items: center; animation: marquee 210s linear infinite; font-weight: 600; font-size: var(--fs-md); letter-spacing: -.01em; }
 .marquee-track i { font-style: normal; color: var(--accent-2); }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
