@@ -73,6 +73,18 @@
   /* ---------- random fact ---------- */
   const factText = $('#factText');
   let lastFact = -1;
+  // reserve room for the longest fact so the section never jumps
+  function sizeFactBox() {
+    const current = factText.textContent;
+    factText.style.minHeight = '0px';
+    let max = 0;
+    TEXT.facts.forEach((t) => { factText.textContent = t; max = Math.max(max, factText.offsetHeight); });
+    factText.textContent = current;
+    factText.style.minHeight = `${max}px`;
+  }
+  sizeFactBox();
+  window.addEventListener('resize', sizeFactBox);
+  if (document.fonts) document.fonts.ready.then(sizeFactBox);
   $('#factBtn').addEventListener('click', () => {
     const facts = TEXT.facts;
     let i; do { i = Math.floor(Math.random() * facts.length); } while (i === lastFact && facts.length > 1);
