@@ -303,6 +303,10 @@ h1, h2, h3, h4, p { margin: 0; }
 .case-tile-logo { background: var(--surface-2); align-content: center; gap: 2px; }
 .case-tile-logo span { font-family: var(--display); font-weight: 700; font-size: var(--fs-h3); letter-spacing: -.03em; }
 .case-tile-logo .case-logo { width: 66%; height: auto; justify-self: center; margin-bottom: 6px; }
+.case-tile-logo .case-logo-pmeos { width: 58%; }
+.case-tile-logo .case-logo-mo { width: 38%; }
+.case-tile-logo .case-logo-pleso { width: 50%; }
+.case-tile-logo .case-logo-athletix { width: 72%; }
 .case-tile-logo small { text-align: center; font-size: var(--fs-xs); font-weight: 500; color: var(--ink-3); }
 
 /* mock UI pieces */
