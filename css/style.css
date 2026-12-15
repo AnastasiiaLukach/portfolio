@@ -364,9 +364,6 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* ---------- about ---------- */
 .about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
-.about-grid + .about-grid { margin-top: 72px; }
-.about-grid-flip { grid-template-columns: 1fr 1.1fr; }
-.about-grid-flip .photo-board { order: 2; }
 .photo-board {
   position: relative; height: 480px; border-radius: var(--r-lg);
   background-color: var(--surface);
@@ -592,8 +589,6 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .case-info { padding: 20px 22px; }
 
   .about-grid { grid-template-columns: 1fr; gap: 36px; }
-  .about-grid + .about-grid { margin-top: 56px; }
-  .about-grid-flip .photo-board { order: 0; }
   .photo-board { height: 400px; }
   .photo-board .polaroid { width: calc(var(--w, 118px) * .8); padding: 6px; }
 
