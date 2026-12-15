@@ -8,8 +8,8 @@
   const TEXT = {
     facts: [
       'I share my home with three cats and a dog, so my desk is never really mine.',
-      "I've been skiing and snowboarding, and I still can't pick a favourite.",
-      'I spent 1.5 years learning cartoon 3D animation. Bringing characters to life is my hobby now.',
+      "I've been skiing, snowboarding, surfing and skateboarding, and I still can't pick a favourite.",
+      'I spent 1.5 years learning cartoon 3D animation. Bringing characters to life is my favourite hobby now.',
       "I've designed mascots for brands, and I get attached to every single one.",
       "I always carry a sketchbook, even when I'm travelling."
     ],
