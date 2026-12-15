@@ -73,6 +73,7 @@
   /* ---------- random fact ---------- */
   const factText = $('#factText');
   let lastFact = -1;
+  let factBag = [];
   // reserve room for the longest fact so the section never jumps
   function sizeFactBox() {
     const current = factText.textContent;
@@ -87,7 +88,13 @@
   if (document.fonts) document.fonts.ready.then(sizeFactBox);
   $('#factBtn').addEventListener('click', () => {
     const facts = TEXT.facts;
-    let i; do { i = Math.floor(Math.random() * facts.length); } while (i === lastFact && facts.length > 1);
+    // shuffle bag: every fact shows once before any repeats
+    if (!factBag.length) {
+      factBag = facts.map((_, k) => k);
+      for (let k = factBag.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [factBag[k], factBag[j]] = [factBag[j], factBag[k]]; }
+      if (factBag[0] === lastFact && factBag.length > 1) factBag.push(factBag.shift());
+    }
+    const i = factBag.shift();
     lastFact = i;
     factText.classList.remove('show');
     setTimeout(() => { factText.textContent = facts[i]; factText.classList.add('show'); }, 150);
