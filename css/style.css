@@ -598,7 +598,7 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .resume { padding: 16px; }
   .resume-head { flex-direction: column; align-items: stretch; }
   .tabs { justify-content: space-between; }
-  .tab { padding: 0 12px; flex: 1 1 0; min-width: 0; }
+  .tab { padding: 0 12px; flex: 1; }
   .toggle summary { grid-template-columns: 12px 38px 1fr; column-gap: 12px; row-gap: 2px; padding: 14px 12px; }
   .t-tile { width: 38px; height: 38px; border-radius: 12px; grid-row: span 3; }
   .t-place, .t-date { grid-column: 3; text-align: left; min-width: 0; }
@@ -655,6 +655,7 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .t-tile { align-self: start; }
 }
 @media (min-width: 700px) and (max-width: 760px) { .toolkit { scale: .8; } }
+@media (max-width: 699px) { .tab { flex: 1 1 0; min-width: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
