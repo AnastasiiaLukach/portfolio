@@ -244,7 +244,7 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 .case-mo .shot.mo-sky { border-color: #D6E2F4; }
 .case-mo .shot.mo-violet { border-color: #E9DBF3; }
 .case-mo .shot.mo-hero { border-color: var(--line); }
-.case-mo .showcase > img { border: 1.5px solid var(--line); }
+.case-mo .showcase > img, .case-mo .showcase > .zoom-wrap > img { border: 1.5px solid var(--line); }
 .case-pleso .shot { padding: 0; background: #E6F4F8; border-color: #D3E9F0; }
 .case-pleso .shot img { border-radius: 0; box-shadow: none; }
 .case-pleso .shot.pl-pink { border-color: #F6D9E1; }
@@ -255,7 +255,7 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 .case-pleso .shot.pl-night { border-color: #2B1F3A; }
 .case-pleso .shot.pl-dark { border-color: #15151B; }
 .case-pleso .shot.pl-hero { border-color: var(--line); }
-.case-pleso .showcase > img { border: 1.5px solid var(--line); }
+.case-pleso .showcase > img, .case-pleso .showcase > .zoom-wrap > img { border: 1.5px solid var(--line); }
 /* client quote: bright card in the style of the home contact block */
 .quote { position: relative; overflow: hidden; margin: 0; padding: clamp(40px, 6vw, 80px) clamp(24px, 6vw, 88px); border-radius: var(--r-xl); background: var(--accent); color: #fff; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .quote::before { content: ""; position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(circle, rgba(255,255,255,.22) 1.2px, transparent 1.4px); background-size: 22px 22px; -webkit-mask-image: radial-gradient(ellipse at center, transparent 35%, #000 80%); mask-image: radial-gradient(ellipse at center, transparent 35%, #000 80%); }
@@ -389,6 +389,8 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 
 /* ---------- tap to expand screens (phones & tablets) ---------- */
 .zoom-btn { display: none; }
+.zoom-wrap { position: relative; }
+.zoom-wrap > img { display: block; width: 100%; height: auto; }
 @media (max-width: 860px) {
   .shot.can-zoom { cursor: zoom-in; }
   .zoom-btn {
