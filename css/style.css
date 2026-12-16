@@ -613,6 +613,42 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .email-action { height: 46px; padding: 0 14px; }
 }
 
+/* ---------- tablet (700–860px): sits between the desktop and phone layouts ---------- */
+@media (min-width: 700px) and (max-width: 860px) {
+  :root { --fs-display: 44px; --fs-h2: 36px; --gutter: 48px; }
+
+  /* hero: sticker and toolkit return to the sides of the text */
+  .hero-content { width: 420px; max-width: 420px; }
+  .hero-sub { max-width: 380px; }
+  .s-me {
+    --w: min(170px, calc((100vw - 420px) / 2 - 12px));
+    position: absolute; order: 0; width: var(--w);
+    right: calc(100% - 6px); bottom: 70px;
+  }
+  .toolkit { position: absolute; left: calc(100% - 2px); top: 128px; margin-top: 0; scale: .9; transform-origin: left top; }
+
+  /* projects: lighter mockups, shorter side tiles */
+  .case-visual { scale: .82; }
+  .case-main { min-height: 400px; }
+  .case-tile { aspect-ratio: 16 / 10; }
+  .case-tile-brand svg { width: auto; height: 62%; }
+
+  /* about: photo board next to the text, photos sized to the board */
+  .about-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .photo-board { container-type: inline-size; height: auto; aspect-ratio: 9 / 10; }
+  .photo-board .polaroid { width: 27cqw; padding: 6px; border-radius: 14px; }
+  .photo-board .polaroid-me { width: 37cqw; }
+  .about-text .lead { font-size: 20px; }
+
+  /* resume: download button on the same row as the tabs */
+  .resume { padding: 18px; }
+  .resume-head { flex-direction: row; align-items: center; flex-wrap: nowrap; }
+  .tabs { flex: 1; }
+  .resume-head .btn { flex: none; }
+  .t-tile { align-self: start; }
+}
+@media (min-width: 700px) and (max-width: 760px) { .toolkit { scale: .8; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   html { scroll-behavior: auto; }
