@@ -115,6 +115,52 @@
     catch (err) { window.location.href = `mailto:${email}`; }
   });
 
+  /* ---------- contact form (Web3Forms) ---------- */
+  const form = $('#contactForm');
+  if (form) {
+    const status = form.querySelector('.cf-status');
+    const btn = form.querySelector('.cf-submit');
+    const btnText = form.querySelector('.cf-submit-text');
+    const setStatus = (msg, err) => { status.textContent = msg; status.classList.toggle('is-error', !!err); };
+    form.addEventListener('input', (e) => e.target.closest('.cf-field')?.classList.remove('is-invalid'));
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      let ok = true;
+      form.querySelectorAll('input[required], textarea[required]').forEach((f) => {
+        const bad = !f.value.trim() || (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
+        f.closest('.cf-field').classList.toggle('is-invalid', bad);
+        if (bad) ok = false;
+      });
+      if (!ok) { setStatus('Please fill in all fields with a valid email.', true); return; }
+      if (form.elements.botcheck.checked) return;
+      btn.disabled = true; btnText.textContent = 'Sending…'; setStatus('');
+      const data = {
+        access_key: form.dataset.key,
+        subject: 'New message from your portfolio',
+        from_name: 'Portfolio contact form',
+        name: form.elements.name.value.trim(),
+        email: form.elements.email.value.trim(),
+        message: form.elements.message.value.trim(),
+      };
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(data),
+        });
+        const json = await res.json();
+        if (!json.success) throw new Error(json.message);
+        form.reset(); form.classList.add('is-sent');
+        btnText.textContent = 'Sent ✓';
+        setStatus('Thank you! I’ll get back to you soon.');
+        setTimeout(() => { form.classList.remove('is-sent'); btn.disabled = false; btnText.textContent = 'Send message'; }, 6000);
+      } catch (err) {
+        btn.disabled = false; btnText.textContent = 'Send message';
+        setStatus('Something went wrong. Please email me directly below.', true);
+      }
+    });
+  }
+
 
   /* ---------- dock: active section ---------- */
   const dockItems = $$('.dock-item');

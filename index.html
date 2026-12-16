@@ -403,10 +403,22 @@
         </svg>
         <h2>Let's make something <span class="scribble sel">great<i class="sel-h sel-tr" aria-hidden="true"></i><i class="sel-h sel-bl" aria-hidden="true"></i></span> together</h2>
 
-        <button type="button" class="email-btn" id="copyEmail" data-email="anastasiialukach@gmail.com">
-          <span class="email-text">anastasiialukach@gmail.com</span>
-          <span class="email-action">copy</span>
-        </button>
+        <form class="contact-form" id="contactForm" data-key="YOUR_WEB3FORMS_KEY" novalidate>
+          <div class="cf-row">
+            <label class="cf-field"><span class="cf-label">Name</span><input type="text" name="name" autocomplete="name" placeholder="Your name" required></label>
+            <label class="cf-field"><span class="cf-label">Email</span><input type="email" name="email" autocomplete="email" placeholder="you@company.com" required></label>
+          </div>
+          <label class="cf-field"><span class="cf-label">Message</span><textarea name="message" rows="5" placeholder="Tell me about your project or role" required></textarea></label>
+          <input type="checkbox" name="botcheck" class="cf-bot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="cf-foot">
+            <button type="submit" class="cf-submit"><span class="cf-submit-text">Send message</span><span class="cf-submit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+            <p class="cf-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+
+        <p class="email-alt">Prefer email?
+          <button type="button" class="email-link" id="copyEmail" data-email="anastasiialukach@gmail.com">anastasiialukach@gmail.com <span class="email-link-action">copy</span></button>
+        </p>
 
         <ul class="socials">
           <li><a href="https://www.linkedin.com/in/anastasiia-lukach-153726234/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
