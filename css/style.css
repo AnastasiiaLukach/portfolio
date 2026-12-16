@@ -634,11 +634,15 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .case-tile-brand svg { width: auto; height: 62%; }
 
   /* about: photo board next to the text, photos sized to the board */
-  .about-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
-  .photo-board { container-type: inline-size; height: auto; aspect-ratio: 9 / 10; }
+  .about-grid { grid-template-columns: 1fr 1fr; gap: 32px; align-items: stretch; }
+  .photo-board { container-type: inline-size; height: auto; min-height: 340px; }
   .photo-board .polaroid { width: 27cqw; padding: 6px; border-radius: 14px; }
   .photo-board .polaroid-me { width: 37cqw; }
   .about-text .lead { font-size: 20px; }
+  .fact { position: relative; }
+  .fact-text { position: absolute; top: 100%; left: 0; right: 0; margin-top: 12px; }
+  .photo-board .polaroid { width: 30cqw; }
+  .photo-board .polaroid-me { width: 40cqw; }
 
   /* resume: download button on the same row as the tabs */
   .resume { padding: 18px; }
