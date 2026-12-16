@@ -631,6 +631,7 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .case-visual { scale: .82; }
   .case-main { min-height: 400px; }
   .case-tile { aspect-ratio: 16 / 10; }
+  .case-1 .cs-1 { width: 44%; transform: translate(-30%, -6%) rotate(-5deg); }
   .case-tile-brand svg { width: auto; height: 62%; }
 
   /* about: photo board next to the text, photos sized to the board */
