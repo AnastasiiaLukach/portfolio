@@ -49,3 +49,64 @@
     update();
   });
 })();
+
+/* ---------- tap to expand screens on phones & tablets ---------- */
+(() => {
+  const small = window.matchMedia('(max-width: 860px)');
+  const expandIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-6 6M10 19H5v-5M5 19l6-6"/></svg>';
+  const shots = [...document.querySelectorAll('.shot')].filter(s =>
+    s.querySelectorAll('img').length === 1 && !s.querySelector('.compare, .st-view, .pt-frame, video'));
+  if (!shots.length) return;
+
+  const box = document.createElement('div');
+  box.className = 'lightbox';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.innerHTML = '<button class="lb-close" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="lb-stage"><img alt=""></div><p class="lb-hint">Tap the image to zoom in</p>';
+  document.body.appendChild(box);
+  const big = box.querySelector('img');
+  const hint = box.querySelector('.lb-hint');
+
+  const open = (img) => {
+    big.src = img.currentSrc || img.src;
+    big.alt = img.alt;
+    box.classList.remove('zoomed');
+    hint.textContent = 'Tap the image to zoom in';
+    box.classList.add('open');
+    document.body.classList.add('lb-lock');
+    box.scrollTo(0, 0);
+  };
+  const close = () => { box.classList.remove('open', 'zoomed'); document.body.classList.remove('lb-lock'); };
+
+  shots.forEach(shot => {
+    const img = shot.querySelector('img');
+    shot.classList.add('can-zoom');
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'zoom-btn';
+    btn.setAttribute('aria-label', 'Expand image');
+    btn.innerHTML = expandIcon;
+    shot.appendChild(btn);
+    shot.addEventListener('click', (e) => {
+      if (!small.matches || e.target.closest('a')) return;
+      e.preventDefault();
+      open(img);
+    });
+  });
+
+  big.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const r = big.getBoundingClientRect();
+    const fx = (e.clientX - r.left) / r.width, fy = (e.clientY - r.top) / r.height;
+    const zoomed = box.classList.toggle('zoomed');
+    hint.textContent = zoomed ? 'Drag to look around · tap to zoom out' : 'Tap the image to zoom in';
+    if (zoomed) {
+      const z = big.getBoundingClientRect();
+      box.scrollTo(fx * z.width - box.clientWidth / 2, fy * z.height + 64 - box.clientHeight / 2);
+    } else {
+      box.scrollTo(0, 0);
+    }
+  });
+  box.addEventListener('click', (e) => { if (e.target === box || e.target.classList.contains('lb-stage') || e.target.closest('.lb-close')) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
+})();

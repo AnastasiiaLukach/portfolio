@@ -386,3 +386,31 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 }
 /* text-only outcome cards (no invented numbers) */
 .stats-text .stat b { font-size: var(--fs-h3); line-height: 1.2; letter-spacing: -.02em; }
+
+/* ---------- tap to expand screens (phones & tablets) ---------- */
+.zoom-btn { display: none; }
+@media (max-width: 860px) {
+  .shot.can-zoom { cursor: zoom-in; }
+  .zoom-btn {
+    display: grid; place-items: center; position: absolute; z-index: 3; top: 10px; right: 10px;
+    width: 34px; height: 34px; border-radius: 50%; padding: 0;
+    background: rgba(255,255,255,.92); border: 1px solid var(--line); box-shadow: 0 2px 8px rgba(20,20,22,.12);
+  }
+  .zoom-btn svg { width: 16px; height: 16px; fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+}
+.lightbox {
+  position: fixed; inset: 0; z-index: 200; display: none;
+  background: #0E0E10; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+}
+.lightbox.open { display: block; }
+.lb-stage { min-width: 100%; min-height: 100%; display: flex; align-items: center; justify-content: center; padding: 64px 12px 40px; box-sizing: border-box; }
+.lightbox img { display: block; width: 100%; max-width: none; height: auto; border-radius: 8px; cursor: zoom-in; }
+.lightbox.zoomed .lb-stage { justify-content: flex-start; align-items: flex-start; }
+.lightbox.zoomed img { width: 260vw; cursor: zoom-out; }
+.lb-close {
+  position: fixed; z-index: 2; top: 14px; right: 14px; width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.25); color: #fff; padding: 0;
+}
+.lb-close svg { width: 18px; height: 18px; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; fill: none; }
+.lb-hint { position: fixed; z-index: 2; left: 0; right: 0; bottom: 14px; text-align: center; font-size: var(--fs-xs); color: rgba(255,255,255,.6); pointer-events: none; }
+body.lb-lock { overflow: hidden; }
