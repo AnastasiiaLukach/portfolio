@@ -568,6 +568,7 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   :root { --fs-display: 48px; --fs-h2: 40px; }
   .s-me { --w: 200px; right: calc(100% - 20px); }
   .toolkit { left: calc(100% - 40px); }
+  .case-1 .cs-1 { width: 44%; transform: translate(-30%, -6%) rotate(-5deg); }
 }
 
 @media (max-width: 860px) {
@@ -586,7 +587,6 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .case-side { grid-template-rows: none; grid-template-columns: 1fr 1fr; }
   .case-tile { aspect-ratio: 1; border-radius: 26px; }
   .mock { scale: .7; }
-  .case-1 .cs-1 { width: 44%; transform: translate(-30%, -6%) rotate(-5deg); }
   .case-info { padding: 20px 22px; }
 
   .about-grid { grid-template-columns: 1fr; gap: 36px; }
