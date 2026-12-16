@@ -109,7 +109,7 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
   }
-  $('#copyEmail').addEventListener('click', async (e) => {
+  $('#copyEmail')?.addEventListener('click', async (e) => {
     const email = e.currentTarget.dataset.email;
     try { await navigator.clipboard.writeText(email); showToast(TEXT.copied); }
     catch (err) { window.location.href = `mailto:${email}`; }
@@ -156,7 +156,7 @@
         setTimeout(() => { form.classList.remove('is-sent'); btn.disabled = false; btnText.textContent = 'Send message'; }, 6000);
       } catch (err) {
         btn.disabled = false; btnText.textContent = 'Send message';
-        setStatus('Something went wrong. Please email me directly below.', true);
+        setStatus('Something went wrong. Please try again in a moment.', true);
       }
     });
   }

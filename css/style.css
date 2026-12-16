@@ -527,26 +527,22 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
 .cf-field input:focus, .cf-field textarea:focus { border-color: #fff; background: rgba(255,255,255,.16); }
 .cf-field.is-invalid input, .cf-field.is-invalid textarea { border-color: #FFB4B4; }
 .cf-bot { display: none; }
-.cf-foot { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 6px; }
+.cf-foot { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 10px; }
 .cf-submit {
-  display: inline-flex; align-items: center; gap: 14px; height: 64px; padding: 0 8px 0 28px;
+  display: inline-flex; align-items: center; gap: 12px; height: 52px; padding: 0 6px 0 22px;
   border: 0; border-radius: var(--pill); background: #fff; color: var(--ink); cursor: pointer;
-  font: inherit; font-size: var(--fs-lg); font-weight: 600; letter-spacing: -.01em;
+  font: inherit; font-size: var(--fs-md); font-weight: 600; letter-spacing: -.01em;
   transition: box-shadow .3s, opacity .2s;
 }
 .cf-submit:hover { box-shadow: 0 0 0 6px rgba(255,255,255,.3); }
 .cf-submit:active { transform: scale(.97); }
 .cf-submit[disabled] { opacity: .7; cursor: default; }
-.cf-submit-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); }
-.cf-submit-icon svg { width: 20px; height: 20px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.cf-status { margin: 0; font-size: var(--fs-sm); font-weight: 500; color: rgba(255,255,255,.85); }
+.cf-submit-icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; background: var(--ink); }
+.cf-submit-icon svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.cf-status { margin: 0; text-align: center; font-size: var(--fs-sm); font-weight: 500; color: rgba(255,255,255,.85); }
 .cf-status.is-error { color: #FFD0D0; }
 .contact-form.is-sent .cf-row, .contact-form.is-sent > .cf-field { opacity: .5; pointer-events: none; }
 
-.email-alt { margin: 24px 0 0; font-size: var(--fs-sm); color: rgba(255,255,255,.7); display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 8px; }
-.email-link { display: inline-flex; align-items: center; gap: 8px; padding: 0; border: 0; background: none; color: #fff; font: inherit; font-weight: 600; cursor: pointer; text-decoration: underline; text-decoration-color: rgba(255,255,255,.4); text-underline-offset: 4px; }
-.email-link:hover { text-decoration-color: #fff; }
-.email-link-action { text-decoration: none; display: inline-block; padding: 3px 10px; border-radius: var(--pill); background: rgba(255,255,255,.16); font-size: 12px; }
 
 .socials { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; list-style: none; margin: 48px 0 0; padding: 0; } /* secondary links, set apart from the main action */
 .socials a { display: inline-flex; padding: 10px 18px; border-radius: var(--pill); background: rgba(255,255,255,.12); border: 1.5px solid rgba(255,255,255,.28); font-weight: 600; font-size: var(--fs-sm); transition: transform .35s var(--ease), background .2s; }
@@ -701,9 +697,6 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
 @media (max-width: 699px) {
   .cf-row { grid-template-columns: 1fr; }
   .contact-form { margin-top: 28px; }
-  .cf-foot { flex-direction: column; align-items: stretch; }
-  .cf-submit { justify-content: space-between; }
-  .cf-status { text-align: center; }
   .tab { flex: 1 1 auto; padding: 0 10px; }
   .t-tile { align-self: start; }
   .contact-card h2 { line-height: 1.2; }
