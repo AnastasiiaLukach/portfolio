@@ -282,7 +282,7 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 .proc-steps li:nth-child(3):hover h3 { color: var(--ink); }
 .proc-steps li:nth-child(3):hover p { color: var(--ink-2); }
 .proc-steps li:nth-child(3):hover .proc-num { background: var(--ink); color: #fff; }
-.proc-steps li:nth-child(2) { background: var(--accent-soft); border-color: transparent; }
+.proc-steps li:nth-child(2) { background: #fff; border-color: var(--line); }
 .proc-num { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 12px; background: var(--accent); color: #fff; font-family: var(--display); font-weight: 700; font-size: 15px; }
 .proc-steps li:nth-child(2) .proc-num { background: var(--ink); transform: rotate(6deg); }
 .proc-steps li:nth-child(3) .proc-num { background: var(--accent-2); color: var(--ink); transform: rotate(-6deg); }
