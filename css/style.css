@@ -113,7 +113,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .logo:hover .logo-svg path, .logo:focus-visible .logo-svg path { transform: translate(calc(var(--dx) * 1px), calc(var(--dy) * 1px)); }
 
 /* header button: small playful tilt on hover */
-.btn-tilt:hover { transform: rotate(-5deg); }
+@media (hover: hover) { .btn-tilt:hover { transform: rotate(-5deg); } }
 
 .topbar-actions { display: flex; align-items: center; gap: 10px; }
 
