@@ -397,7 +397,7 @@ img.photo { display: block; width: 100%; height: auto; padding: 0; object-fit: c
 .fact-text.show { opacity: 1; transform: none; }
 
 /* resume */
-.journey-head { margin-top: 110px; margin-bottom: 36px; }
+.journey-head { margin-top: 110px; margin-bottom: 36px; scroll-margin-top: 48px; }
 .title-wrap { position: relative; display: inline-block; }
 
 /* resume board: soft grey ground, each entry is its own white card */
