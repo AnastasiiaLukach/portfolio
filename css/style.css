@@ -655,7 +655,11 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .t-tile { align-self: start; }
 }
 @media (min-width: 700px) and (max-width: 760px) { .toolkit { scale: .8; } }
-@media (max-width: 699px) { .tab { flex: 1 1 0; min-width: 0; } }
+@media (max-width: 699px) {
+  .tab { flex: 1 1 0; min-width: 0; }
+  .t-tile { align-self: start; }
+  .contact-card h2 { line-height: 1.2; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
