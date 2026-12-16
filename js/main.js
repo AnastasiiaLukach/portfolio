@@ -140,3 +140,32 @@
 
   moveTabIndicator();
 })();
+
+/* ---------- clean address bar: no "index.html", no "#section" ---------- */
+(() => {
+  const cleanPath = () => location.pathname.replace(/index\.html$/, '') + location.search;
+  const clean = () => { try { history.replaceState(null, '', cleanPath()); } catch (e) {} };
+  const go = (id, smooth) => {
+    const el = id === 'home' ? null : document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: smooth ? 'smooth' : 'auto' });
+    else window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+  };
+  // arriving with a hash (e.g. from a case page "Back to work"): land on the section, then tidy the URL
+  const first = location.hash.slice(1);
+  if (first) {
+    window.addEventListener('load', () => { go(first, false); clean(); }, { once: true });
+    if (document.readyState === 'complete') { go(first, false); clean(); }
+  } else if (/index\.html$/.test(location.pathname)) {
+    clean();
+  }
+  // in-page links scroll without writing "#section" into the address bar
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const id = a.getAttribute('href').slice(1);
+    if (!id || (id !== 'home' && !document.getElementById(id))) return;
+    e.preventDefault();
+    go(id, true);
+    clean();
+  });
+})();
