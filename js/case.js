@@ -120,8 +120,3 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
 })();
 
-/* ---------- clean address bar on GitHub Pages: /portfolio/pmeos instead of /portfolio/pmeos.html ---------- */
-(() => {
-  if (!/github\.io$/.test(location.hostname) || !/\.html$/.test(location.pathname)) return;
-  try { history.replaceState(null, '', location.pathname.replace(/\.html$/, '') + location.search + location.hash); } catch (e) {}
-})();
