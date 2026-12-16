@@ -493,6 +493,11 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
 .env-heart { transform-box: fill-box; transform-origin: center; transform: translateY(30px) scale(.6); transition: transform .5s var(--ease) .05s; will-change: transform; }
 .contact-card:hover .env-letter { transform: translateY(0); }
 .contact-card:hover .env-heart { transform: translateY(-16px) scale(1); }
+/* touch screens have no hover: show the open envelope right away */
+@media (hover: none) {
+  .env-letter { transform: translateY(0); }
+  .env-heart { transform: translateY(-16px) scale(1); }
+}
 
 .email-btn {
   display: inline-flex; align-items: center; gap: 14px;
