@@ -385,3 +385,5 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
   .swatch-gradient { grid-column: 1 / -1; }
   .style-grid { grid-template-columns: minmax(0, 1fr); }
 }
+/* text-only outcome cards (no invented numbers) */
+.stats-text .stat b { font-size: var(--fs-h3); line-height: 1.2; letter-spacing: -.02em; }
