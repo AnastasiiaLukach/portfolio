@@ -655,6 +655,7 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
   .t-tile { align-self: start; }
 }
 @media (min-width: 700px) and (max-width: 760px) { .toolkit { scale: .8; } }
+@media (max-width: 860px) { .toggle summary .tri { align-self: start; margin-top: 13.5px; } }
 @media (max-width: 699px) {
   .tab { flex: 1 1 auto; padding: 0 10px; }
   .t-tile { align-self: start; }
