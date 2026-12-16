@@ -30,28 +30,22 @@
   });
 
   /* motion scenes: cross-fade through the frames, pause while hovered */
-  // StenoHealth features: cards scroll up while the panel stays pinned; the tab follows the card in view
+  // StenoHealth features: the frame scrolls on its own (wheel/touch inside it), the page scrolls outside it; the tab follows the card in view
   document.querySelectorAll('[data-scrollfeat]').forEach((wrap) => {
-    const track = wrap.querySelector('.st-track');
-    const cards = [...track.querySelectorAll('img')];
+    const view = wrap.querySelector('.st-view');
+    const cards = [...view.querySelectorAll('img')];
     const tabs = [...wrap.querySelectorAll('.st-tabs li')];
-    let ticking = false;
     const update = () => {
-      ticking = false;
-      const r = wrap.getBoundingClientRect();
-      const sticky = wrap.querySelector('.st-sticky');
-      const run = r.height - sticky.offsetHeight;
-      const p = run > 0 ? Math.min(1, Math.max(0, -r.top / run)) : 0;
-      const f = p * (cards.length - 1), i = Math.floor(f), t = f - i;
-      const a = cards[i].offsetTop, b = (cards[i + 1] || cards[i]).offsetTop;
-      track.style.transform = `translateY(${-(a + (b - a) * t)}px)`;
-      const on = Math.round(f);
+      const mid = view.scrollTop + view.clientHeight / 2;
+      let on = 0;
+      cards.forEach((c, k) => { if (c.offsetTop <= mid) on = k; });
       tabs.forEach((li, k) => li.classList.toggle('is-on', k === on));
     };
-    const ask = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
-    addEventListener('scroll', ask, { passive: true });
-    addEventListener('resize', ask);
-    cards.forEach((img) => img.addEventListener('load', ask));
+    view.addEventListener('scroll', update, { passive: true });
+    tabs.forEach((li, k) => {
+      li.style.cursor = 'pointer';
+      li.addEventListener('click', () => view.scrollTo({ top: cards[k].offsetTop, behavior: 'smooth' }));
+    });
     update();
   });
 })();

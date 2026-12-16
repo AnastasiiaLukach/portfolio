@@ -220,19 +220,18 @@
 .case-steno .shot.st-flush { padding: 0; border: 0; background: none; }
 .case-steno .shot.st-flush img { border-radius: var(--r-lg); box-shadow: none; }
 /* StenoHealth: pinned features panel, cards scroll inside it */
-.st-scroll { height: 280vh; }
-.st-sticky { position: sticky; top: max(72px, calc(50vh - 300px)); }
 .st-feat { width: 100%; display: grid; grid-template-columns: 18% 1fr; gap: 20px 5%; padding: 8px 4px; color: #fff; }
 main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-align: center; font-family: var(--display); font-size: clamp(20px, 2.4vw, 32px); line-height: 1.2; color: #fff; }
 .st-tabs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 11px; }
 .st-tabs li { padding: 19px 22px; border-radius: 999px; background: #045A66; font-size: 14px; line-height: 20px; font-weight: 400; white-space: nowrap; color: #E6F4F5; transition: background .3s, color .3s; }
 .st-tabs li.is-on { background: #FCF1DE; color: #034D57; }
-.st-view { overflow: hidden; border-radius: 14px; aspect-ratio: 2042 / 1000; }
-.st-track { display: flex; flex-direction: column; gap: 14px; will-change: transform; }
+.st-view { position: relative; overflow-y: auto; scrollbar-width: none; scroll-snap-type: y proximity; border-radius: 14px; aspect-ratio: 2042 / 914; }
+.st-view::-webkit-scrollbar { display: none; }
+.st-track { display: flex; flex-direction: column; gap: 14px; }
+.st-track img { scroll-snap-align: start; }
 .st-sticky figcaption { margin-top: 12px; }
 .st-track img { display: block; width: 100%; height: auto; border-radius: 14px; }
 @media (max-width: 700px) {
-  .st-scroll { height: 240vh; }
   .st-feat { grid-template-columns: 1fr; }
   .st-tabs { display: none; }
 }
