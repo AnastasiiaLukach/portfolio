@@ -425,19 +425,18 @@ body.lb-lock { overflow: hidden; }
 /* audience needs matrix */
 .ol-matrix { border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); overflow: hidden; }
 .ol-matrix-scroll { overflow-x: auto; }
-.ol-matrix table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: var(--fs-sm); }
-.ol-matrix th, .ol-matrix td { padding: 14px 12px; border-bottom: 1px solid var(--line); }
-.ol-matrix thead th { font-size: 13px; font-weight: 600; color: var(--ink-2); text-align: center; vertical-align: bottom; line-height: 1.25; }
-.ol-matrix tbody th { text-align: left; font-weight: 500; color: var(--ink); padding-left: 24px; width: 34%; }
-.ol-matrix thead th:first-child { padding-left: 24px; }
+.ol-matrix table { width: 100%; min-width: 620px; border-collapse: collapse; table-layout: fixed; font-size: var(--fs-sm); }
+.ol-matrix th, .ol-matrix td { padding: 14px 10px; border-bottom: 1px solid var(--line); }
+.ol-matrix thead th { padding-top: 20px; padding-bottom: 16px; font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); text-align: center; vertical-align: bottom; line-height: 1.2; }
+.ol-matrix tbody th { text-align: left; font-weight: 500; color: var(--ink-2); padding-left: 24px; }
+.ol-matrix thead th:first-child { width: 32%; padding-left: 24px; }
 .ol-matrix td { text-align: center; }
-.ol-matrix td:nth-child(even) { background: #F8F7FE; }
-.ol-matrix td i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft); }
+.ol-check { width: 22px; height: 22px; vertical-align: middle; fill: none; stroke: var(--accent); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .ol-matrix tbody tr:last-child > * { border-bottom: 0; }
-.ol-matrix-all { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 18px 24px; background: #F3F2FD; border-top: 1.5px solid var(--accent-soft); }
-.ol-matrix-all span { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-deep); }
-.ol-matrix-all ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.ol-matrix-all li { padding: 6px 12px; border-radius: var(--pill); background: #fff; border: 1px solid var(--accent-soft); font-size: 13px; font-weight: 500; }
+.ol-matrix-all { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 18px 24px; border-top: 1.5px solid var(--line); }
+.ol-matrix-all span { font-size: var(--fs-sm); font-weight: 600; color: var(--ink); }
+.ol-matrix-all ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.ol-matrix-all li { padding: 7px 14px; border-radius: var(--pill); background: var(--accent-soft); color: var(--accent-deep); font-size: 13px; font-weight: 600; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .ol-sketch { justify-content: center; }
 .ol-flat img { box-shadow: none; border-radius: 0; background: transparent; }
@@ -458,8 +457,8 @@ body.lb-lock { overflow: hidden; }
 @media (max-width: 699px) {
   .ol-matrix table { min-width: 600px; font-size: 13px; }
   .ol-matrix th, .ol-matrix td { padding: 12px 8px; }
-  .ol-matrix tbody th, .ol-matrix thead th:first-child { position: sticky; left: 0; z-index: 1; width: 150px; min-width: 150px; padding-left: 16px; background: #fff; box-shadow: 1px 0 0 var(--line); }
-  .ol-matrix thead th { font-size: 12px; }
+  .ol-matrix tbody th, .ol-matrix thead th:first-child { position: sticky; left: 0; z-index: 1; width: 150px; padding-left: 16px; background: #fff; box-shadow: 1px 0 0 var(--line); }
+  .ol-matrix thead th { font-size: 13px; }
   .ol-matrix-all { padding: 16px; }
   .ol-wall { height: 380px; }
   .ol-wall ul { grid-template-columns: repeat(3, 1fr); width: 160%; translate: -19% -2%; gap: 8px; padding: 12px; }
