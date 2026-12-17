@@ -112,7 +112,7 @@
       </div>
 
       <ul class="method-chips" aria-label="Research focus">
-        <li>Competitor analysis</li><li>Dashboard patterns</li><li>Meeting &amp; task tools</li><li>AI suggestions UX</li><li>AI prototyping</li>
+        <li>Competitor analysis</li><li>Dashboard patterns</li><li>Meeting &amp; task tools</li><li>AI suggestions UX</li>
       </ul>
 
       <div class="step">
@@ -122,11 +122,11 @@
           <div>
             <h4>Worth keeping</h4>
             <ul>
-              <li>AI always visible and in context, never on a separate page</li>
-              <li>Quick actions, such as “Write a stand-up”</li>
-              <li>AI setup in a couple of guided steps</li>
-              <li>Several task views: table, board and timeline</li>
-              <li>Questions about a meeting, asked right next to it</li>
+              <li>A strong information hierarchy</li>
+              <li>Clarity for the whole team, not only for managers</li>
+              <li>AI built into the workflow, never on a separate page</li>
+              <li>Guided AI: quick actions and simple prompts</li>
+              <li>Dashboards people can shape with their own widgets</li>
             </ul>
           </div>
           <div>
@@ -141,10 +141,9 @@
           <div>
             <h4>Opportunities for PMEOS</h4>
             <ul>
-              <li>Turn meetings into tasks, not just notes</li>
-              <li>Video and voice to text, with summaries</li>
-              <li>Modes for Agile, Scrum and other team setups</li>
-              <li>AI drafts, people decide the final format</li>
+              <li>Every meeting turned into a transcript and a summary</li>
+              <li>Action items suggested by AI, then tracked as tasks</li>
+              <li>Meetings synced from the team calendar and mailbox</li>
               <li>A dedicated view for project admins</li>
             </ul>
           </div>
@@ -171,23 +170,21 @@
 
       <div class="step">
         <h3>Information architecture</h3>
-        <p>PMEOS has three types of users with different access: a project admin, a team member (product owner, analyst, scrum master) and a viewer. We mapped what each of them sees, from meetings and planning to action items, analytics and settings. Viewers get the same structure in view-only mode, and only admins can connect Jira, the team mailbox and Teams.</p>
-        <figure class="fig">
-          <div class="shot ol-flat"><img src="assets/projects/pmeos/architecture-map.webp" width="3600" height="1762" alt="PMEOS sitemap: seven main sections and their detail views for three user roles" loading="lazy"></div>
-          <figcaption><b>Architecture.</b> One structure, three roles: admin, team member and viewer</figcaption>
-        </figure>
-      </div>
-
-      <div class="step">
-        <h3>An AI-generated first draft</h3>
-        <p>Before drawing anything by hand, I turned the sitemap and research findings into detailed prompts and generated a first draft of the key screens with AI. In a few hours we had a clickable picture of the whole product to discuss with the team: what belongs on each screen, what is missing and what is too much.</p>
-        <p>The drafts were never the final design. They helped us test the structure early and cheaply, and gave the final UI a clear starting point.</p>
-        <div class="ai-drafts">
-          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-overview.webp" width="1596" height="1120" alt="AI-generated draft of the overview page with upcoming meetings, action items and empty widget slots" loading="lazy"></div><figcaption><b>Overview.</b> Meetings, action items and room for widgets</figcaption></figure>
-          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-meetings.webp" width="1600" height="1126" alt="AI-generated draft of the meetings page with a weekly calendar strip and meeting cards" loading="lazy"></div><figcaption><b>Meetings.</b> A weekly strip with upcoming and past meetings</figcaption></figure>
-          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-standup.webp" width="1604" height="1132" alt="AI-generated draft of a stand-up meeting page with summary and action items table" loading="lazy"></div><figcaption><b>Stand-up.</b> Summary and action items in one place</figcaption></figure>
-          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-analytics.webp" width="1602" height="1126" alt="AI-generated draft of a project analytics dashboard with KPI cards and burnup charts" loading="lazy"></div><figcaption><b>Analytics.</b> KPIs and sprint charts</figcaption></figure>
+        <p>PMEOS has three types of users with different access. We mapped what each of them sees, from meetings and planning to action items, analytics and settings. The project admin sets up the project and connects Jira, the team mailbox and Teams. Team members work in it every day and update their own commitment. Viewers follow everything in view-only mode.</p>
+        <div class="tabs ia-tabs" role="tablist" aria-label="User role">
+          <button role="tab" class="tab is-active" aria-selected="true" data-role="admin">Project admin</button>
+          <button role="tab" class="tab" aria-selected="false" data-role="member">Team member</button>
+          <button role="tab" class="tab" aria-selected="false" data-role="viewer">Viewer</button>
+          <span class="tab-indicator" aria-hidden="true"></span>
         </div>
+        <figure class="fig ia-fig">
+          <div class="shot ol-flat">
+            <img class="is-active" data-role="admin" src="assets/projects/pmeos/ia-admin.webp" width="3600" height="1684" alt="Sitemap for the project admin: seven sections plus admin-only project settings for Jira, mailbox, Teams and team roles" loading="lazy">
+            <img data-role="member" src="assets/projects/pmeos/ia-member.webp" width="3600" height="1684" alt="Sitemap for a team member: seven sections, with editable commitment in the planning table" loading="lazy">
+            <img data-role="viewer" src="assets/projects/pmeos/ia-viewer.webp" width="3600" height="1684" alt="Sitemap for a viewer: the same sections in view-only mode" loading="lazy">
+          </div>
+          <figcaption><b>Architecture.</b> One product, three levels of access</figcaption>
+        </figure>
       </div>
 
       <div class="step">

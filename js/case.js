@@ -55,7 +55,7 @@
   const small = window.matchMedia('(max-width: 860px)');
   const expandIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M19 5l-6 6M10 19H5v-5M5 19l6-6"/></svg>';
   let shots = [...document.querySelectorAll('.shot')].filter(s =>
-    s.querySelectorAll('img').length === 1 && !s.querySelector('.compare, .st-view, .pt-frame, video'));
+    (s.querySelectorAll('img').length === 1 || s.closest('.ia-fig')) && !s.querySelector('.compare, .st-view, .pt-frame, video'));
   // wide design tiles in the showcase (exported straight from Figma, no frame around them)
   document.querySelectorAll('.showcase > img.sc-wide, .showcase figure > img').forEach(img => {
     const wrap = document.createElement('div');
@@ -99,7 +99,7 @@
     shot.addEventListener('click', (e) => {
       if (!small.matches || e.target.closest('a')) return;
       e.preventDefault();
-      open(img);
+      open(shot.querySelector('img.is-active') || img);
     });
   });
 
@@ -120,3 +120,26 @@
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && box.classList.contains('open')) close(); });
 })();
 
+
+/* information architecture: switch the sitemap by user role */
+(() => {
+  document.querySelectorAll('.ia-tabs').forEach((bar) => {
+    const tabs = [...bar.querySelectorAll('.tab')];
+    const ind = bar.querySelector('.tab-indicator');
+    const imgs = [...bar.parentElement.querySelectorAll('.ia-fig img[data-role]')];
+    const place = () => {
+      const a = bar.querySelector('.tab.is-active');
+      if (!a || !ind) return;
+      ind.style.width = `${a.offsetWidth}px`;
+      ind.style.transform = `translateX(${a.offsetLeft}px)`;
+    };
+    tabs.forEach((t) => t.addEventListener('click', () => {
+      tabs.forEach((x) => { x.classList.toggle('is-active', x === t); x.setAttribute('aria-selected', x === t); });
+      imgs.forEach((i) => { const on = i.dataset.role === t.dataset.role; i.classList.toggle('is-active', on); if (on) i.loading = 'eager'; });
+      place();
+    }));
+    window.addEventListener('resize', place);
+    if (document.fonts) document.fonts.ready.then(place);
+    place();
+  });
+})();

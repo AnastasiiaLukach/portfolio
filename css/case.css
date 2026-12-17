@@ -449,13 +449,15 @@ body.lb-lock { overflow: hidden; }
 .findings ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .findings li { position: relative; padding-left: 26px; font-size: var(--fs-sm); line-height: 1.45; color: var(--ink-2); }
 .findings li::before { content: ""; position: absolute; left: 0; top: 2px; width: 16px; height: 16px; background: var(--accent); -webkit-mask: var(--ic) center / contain no-repeat; mask: var(--ic) center / contain no-repeat; }
+.ia-tabs { display: inline-flex; width: fit-content; margin-bottom: 16px; }
+.ia-fig img[data-role] { display: none; }
+.ia-fig img.is-active { display: block; animation: fadeUp .45s var(--ease-out); }
 .findings > div:nth-child(1) { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E"); }
 .findings > div:nth-child(2) { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E"); }
 .findings > div:nth-child(2) li::before { background: var(--ink-3); }
 .findings > div:nth-child(3) { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E"); }
 
 /* AI drafts gallery */
-.ai-drafts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .ol-sketch img { border-radius: 6px; }
 
 
@@ -479,8 +481,7 @@ body.lb-lock { overflow: hidden; }
 }
 @media (max-width: 699px) {
   .findings > div { padding: 20px; }
-  .ai-drafts { grid-template-columns: 1fr; gap: 12px; }
-  .ol-matrix table { font-size: 13px; }
+    .ol-matrix table { font-size: 13px; }
   .ol-matrix th, .ol-matrix td { padding: 12px 8px; }
   .ol-matrix tbody th, .ol-matrix thead th:first-child { position: sticky; left: 0; z-index: 1; width: 150px; min-width: 150px; white-space: normal; padding-left: 16px; background: #fff; box-shadow: 1px 0 0 var(--line); }
   .ol-matrix thead th { font-size: 13px; }
@@ -489,3 +490,7 @@ body.lb-lock { overflow: hidden; }
   .ol-wall ul { grid-template-columns: repeat(3, 1fr); width: 160%; translate: -19% -2%; gap: 8px; padding: 12px; }
   .ol-wall li { min-height: 84px; padding: 10px; font-size: 11px; }
     }
+
+@media (max-width: 699px) {
+  .ia-tabs { display: flex; width: auto; }
+}
