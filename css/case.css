@@ -418,7 +418,8 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 body.lb-lock { overflow: hidden; }
 
 /* ---------- Oleria research ---------- */
-.ol-split { display: grid; grid-template-columns: 1fr 400px; gap: 56px; align-items: center; }
+.ol-split { display: grid; grid-template-columns: 400px 1fr; gap: 56px; align-items: center; }
+.ol-split .fig { order: -1; }
 .ol-split + .step { margin-top: 32px; }
 .ol-sketch { justify-content: center; }
 .ol-flat img { box-shadow: none; border-radius: 0; background: transparent; }
@@ -439,7 +440,7 @@ body.lb-lock { overflow: hidden; }
 
 @media (max-width: 860px) {
   .ol-split { grid-template-columns: 1fr; gap: 20px; }
-  .ol-split .fig { max-width: 400px; }
+  .ol-split .fig { max-width: 400px; order: 0; }
   .ol-audience { grid-template-columns: repeat(2, 1fr); }
   .ol-wall ul { grid-template-columns: repeat(4, 1fr); width: 130%; translate: -12% -4%; }
 }
