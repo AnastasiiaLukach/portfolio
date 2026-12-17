@@ -418,9 +418,11 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 body.lb-lock { overflow: hidden; }
 
 /* ---------- Oleria research ---------- */
+.ol-split { display: grid; grid-template-columns: 1fr 400px; gap: 56px; align-items: center; }
+.ol-split + .step { margin-top: 32px; }
 .ol-sketch { justify-content: center; }
 .ol-flat img { box-shadow: none; border-radius: 0; background: transparent; }
-.ol-sketch img { width: min(100%, 720px); border-radius: 6px; }
+.ol-sketch img { border-radius: 6px; }
 
 .ol-audience { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .ol-audience > div { padding: 24px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); }
@@ -434,11 +436,10 @@ body.lb-lock { overflow: hidden; }
 .ol-wall ul { list-style: none; margin: 0; padding: 20px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; width: 118%; translate: -8% -4%;
   -webkit-mask-image: radial-gradient(ellipse 70% 75% at 50% 50%, #000 20%, rgba(0,0,0,.35) 75%); mask-image: radial-gradient(ellipse 70% 75% at 50% 50%, #000 20%, rgba(0,0,0,.35) 75%); }
 .ol-wall li { min-height: 96px; padding: 14px; border-radius: 12px; background: #fff; border: 1px solid #ECE8E2; font-size: 13px; line-height: 1.4; color: var(--ink-3); }
-.ol-wall-count { position: absolute; left: 50%; top: 50%; translate: -50% -50%; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px;
-  padding: 28px 44px; border-radius: 50%; background: #F5F4F2; box-shadow: 0 0 70px 60px #F5F4F2; }
-.ol-wall-count span { font-family: var(--display); font-size: 40px; line-height: 1.1; font-weight: 500; letter-spacing: -.03em; color: var(--ink); max-width: 340px; }
 
 @media (max-width: 860px) {
+  .ol-split { grid-template-columns: 1fr; gap: 20px; }
+  .ol-split .fig { max-width: 400px; }
   .ol-audience { grid-template-columns: repeat(2, 1fr); }
   .ol-wall ul { grid-template-columns: repeat(4, 1fr); width: 130%; translate: -12% -4%; }
 }
@@ -448,6 +449,4 @@ body.lb-lock { overflow: hidden; }
   .ol-wall { height: 380px; }
   .ol-wall ul { grid-template-columns: repeat(3, 1fr); width: 160%; translate: -19% -2%; gap: 8px; padding: 12px; }
   .ol-wall li { min-height: 84px; padding: 10px; font-size: 11px; }
-  .ol-wall-count { padding: 20px 24px; }
-  .ol-wall-count span { font-size: 28px; max-width: 220px; }
-}
+    }
