@@ -112,8 +112,44 @@
       </div>
 
       <ul class="method-chips" aria-label="Research focus">
-        <li>Competitor analysis</li><li>Dashboard patterns</li><li>Meeting &amp; task tools</li><li>AI suggestions UX</li>
+        <li>Competitor analysis</li><li>Dashboard patterns</li><li>Meeting &amp; task tools</li><li>AI suggestions UX</li><li>AI prototyping</li>
       </ul>
+
+      <div class="step">
+        <h3>What the market taught us</h3>
+        <p>We studied how project management suites, meeting assistants and AI agent builders handle meetings, tasks and AI. Instead of copying any of them, we noted what works, what gets in the way and where the gaps are.</p>
+        <div class="findings">
+          <div>
+            <h4>Worth keeping</h4>
+            <ul>
+              <li>AI always visible and in context, never on a separate page</li>
+              <li>Quick actions, such as “Write a stand-up”</li>
+              <li>AI setup in a couple of guided steps</li>
+              <li>Several task views: table, board and timeline</li>
+              <li>Questions about a meeting, asked right next to it</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Worth avoiding</h4>
+            <ul>
+              <li>Too many layers and too much on one screen</li>
+              <li>AI output you can't edit or preview before it's shared</li>
+              <li>Empty home pages with no real data</li>
+              <li>Long, text-only onboarding</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Opportunities for PMEOS</h4>
+            <ul>
+              <li>Turn meetings into tasks, not just notes</li>
+              <li>Video and voice to text, with summaries</li>
+              <li>Modes for Agile, Scrum and other team setups</li>
+              <li>AI drafts, people decide the final format</li>
+              <li>A dedicated view for project admins</li>
+            </ul>
+          </div>
+        </div>
+      </div>
 
       <div class="insight">
         <span class="insight-label">Key insight</span>
@@ -135,11 +171,23 @@
 
       <div class="step">
         <h3>Information architecture</h3>
-        <p>PMEOS has three types of users with different access: a project admin, a team member (product owner, analyst, scrum master) and a viewer. We mapped what each of them sees, from meetings and planning to action items, analytics and settings.</p>
+        <p>PMEOS has three types of users with different access: a project admin, a team member (product owner, analyst, scrum master) and a viewer. We mapped what each of them sees, from meetings and planning to action items, analytics and settings. Viewers get the same structure in view-only mode, and only admins can connect Jira, the team mailbox and Teams.</p>
         <figure class="fig">
-          <div class="shot shot-dark"><img src="assets/projects/pmeos/architecture.webp" width="2063" height="1158" alt="Information architecture for three user roles" loading="lazy"></div>
-          <figcaption><b>Architecture.</b> One structure, three roles: admin, team member and viewer.</figcaption>
+          <div class="shot ol-flat"><img src="assets/projects/pmeos/architecture-map.webp" width="3600" height="1762" alt="PMEOS sitemap: seven main sections and their detail views for three user roles" loading="lazy"></div>
+          <figcaption><b>Architecture.</b> One structure, three roles: admin, team member and viewer</figcaption>
         </figure>
+      </div>
+
+      <div class="step">
+        <h3>An AI-generated first draft</h3>
+        <p>Before drawing anything by hand, I turned the sitemap and research findings into detailed prompts and generated a first draft of the key screens with AI. In a few hours we had a clickable picture of the whole product to discuss with the team: what belongs on each screen, what is missing and what is too much.</p>
+        <p>The drafts were never the final design. They helped us test the structure early and cheaply, and gave the final UI a clear starting point.</p>
+        <div class="ai-drafts">
+          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-overview.webp" width="1596" height="1120" alt="AI-generated draft of the overview page with upcoming meetings, action items and empty widget slots" loading="lazy"></div><figcaption><b>Overview.</b> Meetings, action items and room for widgets</figcaption></figure>
+          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-meetings.webp" width="1600" height="1126" alt="AI-generated draft of the meetings page with a weekly calendar strip and meeting cards" loading="lazy"></div><figcaption><b>Meetings.</b> A weekly strip with upcoming and past meetings</figcaption></figure>
+          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-standup.webp" width="1604" height="1132" alt="AI-generated draft of a stand-up meeting page with summary and action items table" loading="lazy"></div><figcaption><b>Stand-up.</b> Summary and action items in one place</figcaption></figure>
+          <figure class="fig"><div class="shot"><img src="assets/projects/pmeos/ai-draft-analytics.webp" width="1602" height="1126" alt="AI-generated draft of a project analytics dashboard with KPI cards and burnup charts" loading="lazy"></div><figcaption><b>Analytics.</b> KPIs and sprint charts</figcaption></figure>
+        </div>
       </div>
 
       <div class="step">
