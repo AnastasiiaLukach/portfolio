@@ -427,10 +427,12 @@ body.lb-lock { overflow: hidden; }
 
 .ol-audience { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .ol-audience > div { padding: 24px; border-radius: var(--r-lg); background: #fff; border: 1.5px solid var(--line); }
-.ol-audience h4 { font-family: var(--display); font-size: 20px; font-weight: 600; letter-spacing: -.02em; margin: 0; }
-.ol-audience p { margin: 4px 0 14px; font-size: var(--fs-sm); color: var(--ink-3); }
+.ol-audience h4 { font-family: var(--display); font-size: 20px; font-weight: 600; letter-spacing: -.02em; margin: 0 0 14px; }
 .ol-audience ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
-.ol-audience li { padding: 8px 12px; border-radius: 10px; background: #FAF6F0; font-size: var(--fs-sm); color: var(--ink-2); }
+.ol-audience li { padding: 8px 12px; border-radius: 10px; background: #FAF6F0; font-size: var(--fs-sm); line-height: 1.4; color: var(--ink-2); }
+.ol-audience .ol-aud-all { grid-column: 1 / -1; background: #FFF8EC; border-color: #F1DFBC; }
+.ol-aud-all ul { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 8px; }
+.ol-aud-all li { background: #fff; }
 
 /* journeys: a quiet wall of notes with the count in the middle */
 .ol-wall { position: relative; height: 460px; overflow: hidden; border-radius: var(--r-lg); background: #F5F4F2; border: 1.5px solid #E8E5E0; }
@@ -446,6 +448,7 @@ body.lb-lock { overflow: hidden; }
 }
 @media (max-width: 699px) {
   .ol-audience { grid-template-columns: 1fr; gap: 12px; }
+  .ol-aud-all ul { grid-template-columns: 1fr; }
   .ol-audience > div { padding: 22px 20px; }
   .ol-wall { height: 380px; }
   .ol-wall ul { grid-template-columns: repeat(3, 1fr); width: 160%; translate: -19% -2%; gap: 8px; padding: 12px; }
