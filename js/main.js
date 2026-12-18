@@ -35,11 +35,16 @@
     e.currentTarget.parentElement.hidden = true;
   });
 
-  /* ---------- skills: two groups on mobile, the rest on demand ---------- */
-  $('#skillsMore')?.addEventListener('click', (e) => {
-    $('#skillGroups').classList.remove('is-collapsed');
-    e.currentTarget.setAttribute('aria-expanded', 'true');
-    e.currentTarget.parentElement.hidden = true;
+  /* ---------- skills: three chips per group on mobile, the rest on demand ---------- */
+  $$('.skill-groups .chips').forEach((ul) => {
+    const extra = ul.children.length - 3;
+    if (extra < 1) return;
+    ul.classList.add('is-collapsed');
+    const li = document.createElement('li');
+    li.className = 'chips-more';
+    li.innerHTML = `<button type="button">+${extra} more</button>`;
+    li.querySelector('button').addEventListener('click', () => { ul.classList.remove('is-collapsed'); li.remove(); });
+    ul.appendChild(li);
   });
 
   /* ---------- magnetic buttons ---------- */

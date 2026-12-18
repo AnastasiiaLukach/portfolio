@@ -460,11 +460,11 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
 .chips li:hover { transform: translateY(-3px) rotate(-3deg); background: var(--accent); border-color: var(--accent); color: #fff; }
 .chips li:nth-child(2n):hover { rotate: 6deg; background: var(--ink); border-color: var(--ink); }
 .skill-langs { grid-column: 1 / -1; }
-.skills-more { display: none; margin-top: 16px; }
+.chips .chips-more { display: none; padding: 0; background: none; border-style: dashed; border-color: var(--accent-2); }
+.chips-more button { all: unset; display: block; padding: 9px 16px; color: var(--accent); font-weight: 600; cursor: pointer; }
 @media (max-width: 699px) {
-  .skill-groups.is-collapsed > div:nth-child(n+3) { display: none; }
-  .skills-more { display: flex; }
-  .skills-more[hidden] { display: none; }
+  .chips.is-collapsed li:nth-child(n+4):not(.chips-more) { display: none; }
+  .chips.is-collapsed .chips-more { display: block; }
 }
 
 /* ---------- contact ---------- */
