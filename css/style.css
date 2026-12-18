@@ -460,6 +460,12 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
 .chips li:hover { transform: translateY(-3px) rotate(-3deg); background: var(--accent); border-color: var(--accent); color: #fff; }
 .chips li:nth-child(2n):hover { rotate: 6deg; background: var(--ink); border-color: var(--ink); }
 .skill-langs { grid-column: 1 / -1; }
+.skills-more { display: none; margin-top: 16px; }
+@media (max-width: 699px) {
+  .skill-groups.is-collapsed > div:nth-child(n+3) { display: none; }
+  .skills-more { display: flex; }
+  .skills-more[hidden] { display: none; }
+}
 
 /* ---------- contact ---------- */
 .contact-card {

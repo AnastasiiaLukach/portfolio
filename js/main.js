@@ -35,6 +35,13 @@
     e.currentTarget.parentElement.hidden = true;
   });
 
+  /* ---------- skills: two groups on mobile, the rest on demand ---------- */
+  $('#skillsMore')?.addEventListener('click', (e) => {
+    $('#skillGroups').classList.remove('is-collapsed');
+    e.currentTarget.setAttribute('aria-expanded', 'true');
+    e.currentTarget.parentElement.hidden = true;
+  });
+
   /* ---------- magnetic buttons ---------- */
   if (finePointer && !reduceMotion) {
     $$('.magnetic').forEach((el) => {
