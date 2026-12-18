@@ -143,3 +143,52 @@
     place();
   });
 })();
+
+/* demo request form (Web3Forms), used on the NDA case */
+(() => {
+  const form = document.getElementById('demoForm');
+  if (!form) return;
+  const status = form.querySelector('.cf-status');
+  const btn = form.querySelector('.cf-submit');
+  const btnText = form.querySelector('.cf-submit-text');
+  const label = btnText.textContent;
+  const setStatus = (msg, err) => { status.textContent = msg; status.classList.toggle('is-error', !!err); };
+  form.addEventListener('input', (e) => e.target.closest('.cf-field')?.classList.remove('is-invalid'));
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    let ok = true;
+    form.querySelectorAll('input[required]').forEach((f) => {
+      const bad = !f.value.trim() || (f.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
+      f.closest('.cf-field').classList.toggle('is-invalid', bad);
+      if (bad) ok = false;
+    });
+    if (!ok) { setStatus('Please add your name and a valid email.', true); return; }
+    if (form.elements.botcheck.checked) return;
+    btn.disabled = true; btnText.textContent = 'Sending…'; setStatus('');
+    const data = {
+      access_key: form.dataset.key,
+      subject: 'Demo request: NDA case',
+      from_name: 'Portfolio demo request',
+      name: form.elements.name.value.trim(),
+      email: form.elements.email.value.trim(),
+      company: form.elements.company.value.trim() || '—',
+      message: 'Wants a demo of the NDA agreement platform case.',
+    };
+    try {
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(data),
+      });
+      const json = await res.json();
+      if (!json.success) throw new Error(json.message);
+      form.reset(); form.classList.add('is-sent');
+      btnText.textContent = 'Sent ✓';
+      setStatus('Thank you! I’ll email you to find a time.');
+      setTimeout(() => { form.classList.remove('is-sent'); btn.disabled = false; btnText.textContent = label; }, 6000);
+    } catch (err) {
+      btn.disabled = false; btnText.textContent = label;
+      setStatus('Something went wrong. Please try again in a moment.', true);
+    }
+  });
+})();
