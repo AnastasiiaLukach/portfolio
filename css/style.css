@@ -42,6 +42,7 @@
   --r-md: 20px;
   --r-lg: 32px;
   --r-xl: 44px;
+  --r-card: 24px;   /* text cards: smaller than media frames */
   --pill: 999px;
 
   --shadow-sm: 0 1px 2px rgba(26,25,23,.06), 0 4px 12px rgba(26,25,23,.06);
@@ -697,6 +698,12 @@ a.edu-row:hover .t-cert { background: var(--accent); color: #fff; }
 }
 @media (min-width: 700px) and (max-width: 760px) { .toolkit { scale: .8; } }
 @media (max-width: 860px) { .toggle summary .tri { align-self: start; margin-top: 13.5px; } }
+@media (max-width: 860px) {
+  :root { --r-xl: 36px; --r-lg: 28px; --r-card: 22px; }
+}
+@media (max-width: 699px) {
+  :root { --r-xl: 32px; --r-lg: 24px; --r-card: 20px; --r-md: 16px; }
+}
 @media (max-width: 699px) {
   .cf-row { grid-template-columns: 1fr; }
   .contact-form { margin-top: 28px; }
