@@ -26,6 +26,15 @@
     io.observe(el);
   });
 
+  /* ---------- projects: show the first five, the rest on demand ---------- */
+  $('#casesMore')?.addEventListener('click', (e) => {
+    const list = $('#cases');
+    list.classList.remove('is-collapsed');
+    $$('.case', list).slice(5).forEach((c, i) => c.style.setProperty('--d', `${Math.min(i, 3) * 0.08}s`));
+    e.currentTarget.setAttribute('aria-expanded', 'true');
+    e.currentTarget.parentElement.hidden = true;
+  });
+
   /* ---------- magnetic buttons ---------- */
   if (finePointer && !reduceMotion) {
     $$('.magnetic').forEach((el) => {

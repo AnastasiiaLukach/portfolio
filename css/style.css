@@ -257,6 +257,9 @@ h1, h2, h3, h4, p { margin: 0; }
 /* ---------- projects: one big card + two side tiles per case ---------- */
 #work { padding-top: 40px; }
 .cases { display: flex; flex-direction: column; gap: 20px; }
+.cases.is-collapsed > .case:nth-child(n+6) { display: none; }
+.cases-more { display: flex; justify-content: center; margin-top: 32px; }
+.cases-more[hidden] { display: none; }
 .case { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 20px; }
 .case:nth-child(even) { grid-template-columns: 220px minmax(0, 1fr); }
 .case:nth-child(even) .case-side { order: -1; }
