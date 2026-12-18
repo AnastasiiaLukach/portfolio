@@ -184,7 +184,7 @@
       if (!json.success) throw new Error(json.message);
       form.reset(); form.classList.add('is-sent');
       btnText.textContent = 'Sent ✓';
-      setStatus('Thank you! I’ll email you to find a time.');
+      setStatus('Thank you! I’ll get back to you to discuss a time.');
       setTimeout(() => { form.classList.remove('is-sent'); btn.disabled = false; btnText.textContent = label; }, 6000);
     } catch (err) {
       btn.disabled = false; btnText.textContent = label;

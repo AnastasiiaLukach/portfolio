@@ -356,6 +356,7 @@ main .st-title { grid-column: 1 / -1; max-width: none; margin: 0 0 4px; text-ali
 @media (max-width: 860px) {
   .case-intro { padding-top: 32px; }
   .title-star { width: 20px; right: -28px; }
+  .hl-tight { width: min-content; }
       .intro-card { padding: 28px 20px 20px; }
   .intro-meta { grid-template-columns: 1fr 1fr; }
   .bento-gal { grid-template-columns: 1fr; gap: 16px; }
@@ -424,7 +425,7 @@ body.lb-lock { overflow: hidden; }
 
 /* audience needs matrix */
 .ol-matrix { border-radius: var(--r-card); background: #fff; border: 1.5px solid var(--line); overflow: hidden; }
-.ol-matrix-scroll { overflow-x: auto; }
+.ol-matrix-scroll { overflow-x: auto; overscroll-behavior-x: none; }
 .ol-matrix table { width: 100%; min-width: 0; border-collapse: collapse; table-layout: fixed; font-size: var(--fs-sm); }
 .ol-matrix th, .ol-matrix td { padding: 14px 10px; border-bottom: 1px solid var(--line); }
 .ol-matrix thead th { padding-top: 20px; padding-bottom: 16px; font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: -.01em; color: var(--ink); text-align: center; vertical-align: bottom; line-height: 1.2; white-space: nowrap; }
@@ -524,6 +525,8 @@ body.lb-lock { overflow: hidden; }
 .demo-card { background: var(--ink); }
 .demo-card h2 { margin-bottom: 14px; }
 .demo-card .demo-sub { max-width: 560px; margin: 0; color: rgba(255,255,255,.8); }
+.demo-card .cf-status { color: rgba(255,255,255,.85); }
+.demo-card .cf-status.is-error { color: #FFD0D0; }
 .cf-label i { font-style: normal; font-weight: 500; opacity: .7; }
 @media (max-width: 860px) {
   .nda-cards, .nda-timeline { grid-template-columns: 1fr; }
