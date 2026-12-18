@@ -510,7 +510,8 @@ body.lb-lock { overflow: hidden; }
 .nda-cards p { margin: 0; font-size: var(--fs-sm); line-height: 1.55; color: var(--ink-2); }
 .nda-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
 .nda-grid { align-items: stretch; }
-.nda-tile { display: grid; place-items: center; padding: 36px; border-radius: var(--r-lg); background: var(--surface-2); }
+.nda-tile { display: grid; place-items: center; overflow: hidden; padding: 28px; border-radius: var(--r-lg); background: #FAFAFA; border: 1.5px solid var(--line); }
+.nda-tile.nda-bleed { padding-left: 0; padding-bottom: 0; }
 .nda-tile img { display: block; width: 100%; height: auto; }
 .nda-wide { padding: 40px 15%; }
 .nda-timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: ph; }
@@ -531,7 +532,7 @@ body.lb-lock { overflow: hidden; }
 }
 @media (max-width: 699px) {
   .nda-hero, .nda-wide { padding: 16px; }
-  .nda-tile { padding: 16px; }
+  .nda-tile { padding: 14px; }
   .nda-grid { grid-template-columns: 1fr; }
   .nda-note { grid-template-columns: 1fr; padding: 18px; }
   .nda-note .nda-link { grid-column: auto; }
