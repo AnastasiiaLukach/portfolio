@@ -144,7 +144,7 @@ h1, h2, h3, h4, p { margin: 0; }
 /* small decorative marks around the headline */
 .hero-deco { position: absolute; z-index: 1; pointer-events: none; }
 .deco-flower { width: 38px; top: -9px; right: 59px; }
-.deco-star { width: 30px; top: 108px; left: 60px; fill: var(--ink); }
+.deco-star { width: 30px; top: 150px; left: 0; fill: var(--ink); }
 @media (max-width: 860px) { .hero-deco { display: none; } }
 /* folder doodle (same style as the contact envelope) with a plain cursor on top */
 /* folder app-tile (same look as the toolkit tiles) with a retro cursor */
